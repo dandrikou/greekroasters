@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T03:51+00:00",
+ "generated_at": "2026-12-04T05:14+00:00",
  "roasters": [
   {
    "id": "kudu",
@@ -9,7 +9,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-03",
+   "last_checked": "2026-12-04",
    "error": null,
    "coffees": 26,
    "cheapest_per_kg": 31.6,
@@ -23,7 +23,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-03",
+   "last_checked": "2026-12-04",
    "error": null,
    "coffees": 16,
    "cheapest_per_kg": 36.67,
@@ -37,11 +37,11 @@
    "free_shipping_eur": 50,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-03",
+   "last_checked": "2026-12-04",
    "error": null,
    "coffees": 12,
-   "cheapest_per_kg": 38.16,
-   "median_per_kg": 52.68
+   "cheapest_per_kg": 38.8,
+   "median_per_kg": 52.8
   },
   {
    "id": "motiv",
@@ -51,7 +51,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-03",
+   "last_checked": "2026-12-04",
    "error": null,
    "coffees": 8,
    "cheapest_per_kg": 34.0,
@@ -65,7 +65,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-03",
+   "last_checked": "2026-12-04",
    "error": null,
    "coffees": 12,
    "cheapest_per_kg": 42.48,
@@ -79,7 +79,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-03",
+   "last_checked": "2026-12-04",
    "error": null,
    "coffees": 3,
    "cheapest_per_kg": 44.0,
@@ -93,7 +93,7 @@
    "free_shipping_eur": 35,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-03",
+   "last_checked": "2026-12-04",
    "error": null,
    "coffees": 22,
    "cheapest_per_kg": 34.8,
@@ -107,7 +107,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-03",
+   "last_checked": "2026-12-04",
    "error": null,
    "coffees": 18,
    "cheapest_per_kg": 40.0,
@@ -121,7 +121,7 @@
    "free_shipping_eur": 30,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-03",
+   "last_checked": "2026-12-04",
    "error": null,
    "coffees": 23,
    "cheapest_per_kg": 38.0,
@@ -135,7 +135,7 @@
    "free_shipping_eur": 65,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-03",
+   "last_checked": "2026-12-04",
    "error": null,
    "coffees": 10,
    "cheapest_per_kg": 32.0,
@@ -149,7 +149,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-03",
+   "last_checked": "2026-12-04",
    "error": null,
    "coffees": 9,
    "cheapest_per_kg": 44.84,
@@ -163,7 +163,7 @@
    "free_shipping_eur": 20,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-03",
+   "last_checked": "2026-12-04",
    "error": null,
    "coffees": 19,
    "cheapest_per_kg": 38.42,
@@ -177,7 +177,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-03",
+   "last_checked": "2026-12-04",
    "error": null,
    "coffees": 16,
    "cheapest_per_kg": 33.2,
@@ -205,7 +205,7 @@
    "free_shipping_eur": 35,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-03",
+   "last_checked": "2026-12-04",
    "error": null,
    "coffees": 16,
    "cheapest_per_kg": 46.0,
@@ -219,7 +219,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-03",
+   "last_checked": "2026-12-04",
    "error": null,
    "coffees": 16,
    "cheapest_per_kg": 36.0,
@@ -233,7 +233,7 @@
    "free_shipping_eur": null,
    "note": "Shop API returns errors, so product pages are read instead.",
    "source": "live",
-   "last_checked": "2026-12-03",
+   "last_checked": "2026-12-04",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 28.0,
@@ -247,7 +247,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-03",
+   "last_checked": "2026-12-04",
    "error": null,
    "coffees": 13,
    "cheapest_per_kg": 39.0,
@@ -261,7 +261,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-03",
+   "last_checked": "2026-12-04",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 33.92,
@@ -289,7 +289,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-03",
+   "last_checked": "2026-12-04",
    "error": null,
    "coffees": 9,
    "cheapest_per_kg": 36.0,
@@ -302,9 +302,9 @@
    "website": "https://www.valenio.coffee",
    "free_shipping_eur": null,
    "note": null,
-   "source": "previous",
-   "last_checked": "2026-12-01",
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.valenio.coffee/wp-json/wc/store/v1/products?per_page=100&page=1&category=specialty-coffee-beans",
+   "source": "live",
+   "last_checked": "2026-12-04",
+   "error": null,
    "coffees": 14,
    "cheapest_per_kg": 40.0,
    "median_per_kg": 68.0
@@ -317,7 +317,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-03",
+   "last_checked": "2026-12-04",
    "error": null,
    "coffees": 9,
    "cheapest_per_kg": 47.5,
@@ -331,11 +331,11 @@
    "free_shipping_eur": null,
    "note": "Café shop reselling international roasters (SEY, DAK, Coffee Collective and others).",
    "source": "live",
-   "last_checked": "2026-12-03",
+   "last_checked": "2026-12-04",
    "error": null,
-   "coffees": 10,
+   "coffees": 13,
    "cheapest_per_kg": 55.0,
-   "median_per_kg": 98.4
+   "median_per_kg": 96.0
   },
   {
    "id": "kolektiva",
@@ -345,7 +345,7 @@
    "free_shipping_eur": 50,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-03",
+   "last_checked": "2026-12-04",
    "error": null,
    "coffees": 22,
    "cheapest_per_kg": 34.15,
@@ -359,9 +359,9 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-03",
+   "last_checked": "2026-12-04",
    "error": null,
-   "coffees": 33,
+   "coffees": 34,
    "cheapest_per_kg": 37.24,
    "median_per_kg": 62.32
   },
@@ -373,7 +373,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-03",
+   "last_checked": "2026-12-04",
    "error": null,
    "coffees": 17,
    "cheapest_per_kg": 32.52,
@@ -386,11 +386,11 @@
    "website": "https://dabov.coffee",
    "free_shipping_eur": null,
    "note": "Bulgarian roaster, not Greek. Check shipping to Greece.",
-   "source": "live",
+   "source": "previous",
    "last_checked": "2026-12-03",
-   "error": null,
-   "coffees": 58,
-   "cheapest_per_kg": 49.0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://dabov.coffee/coffee",
+   "coffees": 50,
+   "cheapest_per_kg": 52.0,
    "median_per_kg": 69.0
   },
   {
@@ -401,7 +401,7 @@
    "free_shipping_eur": null,
    "note": "Drupal shop. Prices are the smallest (250 g) bag.",
    "source": "live",
-   "last_checked": "2026-12-03",
+   "last_checked": "2026-12-04",
    "error": null,
    "coffees": 12,
    "cheapest_per_kg": 25.0,
@@ -443,7 +443,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-03",
+   "last_checked": "2026-12-04",
    "error": null,
    "coffees": 6,
    "cheapest_per_kg": 38.8,
@@ -896,19 +896,19 @@
    "price_changed_on": null
   },
   {
-   "id": "spinos:nicaragua-finca-mierisch-el-limoncillo",
+   "id": "spinos:colombia",
    "roaster_id": "spinos",
    "roaster": "Spinos",
-   "name": "Nicaragua FINCA Mierisch El Limoncillo",
-   "origin": "Nicaragua",
+   "name": "Colombia",
+   "origin": "Colombia",
    "region": "",
    "type": "Single origin",
-   "process": "",
+   "process": "Washed",
    "notes": "",
    "taste": "Not stated",
    "roast": "Not stated",
    "roast_basis": "",
-   "url": "https://www.spinos.coffee/products/kafes/nicaragua-finca-mierisch-el-limoncillo",
+   "url": "https://www.spinos.coffee/products/kafes/colombia",
    "image": "https://www.spinos.coffee/sites/default/files/2021-11/spinos-coffee.png",
    "in_stock": true,
    "options": [
@@ -938,19 +938,19 @@
    "price_changed_on": null
   },
   {
-   "id": "spinos:colombia",
+   "id": "spinos:nicaragua-finca-mierisch-el-limoncillo",
    "roaster_id": "spinos",
    "roaster": "Spinos",
-   "name": "Colombia",
-   "origin": "Colombia",
+   "name": "Nicaragua FINCA Mierisch El Limoncillo",
+   "origin": "Nicaragua",
    "region": "",
    "type": "Single origin",
-   "process": "Washed",
+   "process": "",
    "notes": "",
    "taste": "Not stated",
    "roast": "Not stated",
    "roast_basis": "",
-   "url": "https://www.spinos.coffee/products/kafes/colombia",
+   "url": "https://www.spinos.coffee/products/kafes/nicaragua-finca-mierisch-el-limoncillo",
    "image": "https://www.spinos.coffee/sites/default/files/2021-11/spinos-coffee.png",
    "in_stock": true,
    "options": [
@@ -1641,12 +1641,12 @@
    "roast_basis": "",
    "url": "https://motiv.coffee/products/mexico-chiapas-swiss-water-decaf",
    "image": "https://cdn.shopify.com/s/files/1/1021/9097/3305/files/mexico-decaf.jpg?v=1793199652&width=480",
-   "in_stock": true,
+   "in_stock": false,
    "options": [
     {
      "size_g": 250,
      "price": 8.5,
-     "in_stock": true,
+     "in_stock": false,
      "per_kg": 34.0
     }
    ],
@@ -2155,7 +2155,7 @@
    "best_per_kg": 37.24,
    "cheapest_bag": 9.31,
    "first_seen": "2026-10-28",
-   "previous_per_kg": 32.28,
+   "previous_per_kg": 37.24,
    "price_changed_on": "2026-12-03"
   },
   {
@@ -2362,36 +2362,6 @@
    "price_changed_on": null
   },
   {
-   "id": "novelty:brazil-pico-mirante",
-   "roaster_id": "novelty",
-   "roaster": "Novelty Coffee",
-   "name": "Brazil - Pico Mirante 250g",
-   "origin": "Brazil",
-   "region": "Sul de Minas",
-   "type": "Single origin",
-   "process": "Natural",
-   "notes": "hazelnut praline, candied orange, stone fruit, chocolate",
-   "taste": "Balanced",
-   "roast": "Medium",
-   "roast_basis": "Inferred: espresso roast",
-   "url": "https://noveltycoffee.gr/products/brazil-topazio-natural-pico-mirante",
-   "image": "https://cdn.shopify.com/s/files/1/1001/4169/5321/files/pico.png?v=1792435129&width=480",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 9.54,
-     "in_stock": true,
-     "per_kg": 38.16
-    }
-   ],
-   "best_per_kg": 38.16,
-   "cheapest_bag": 9.54,
-   "first_seen": "2026-10-28",
-   "previous_per_kg": 38.16,
-   "price_changed_on": "2026-11-30"
-  },
-  {
    "id": "mokka:βραζιλ-α-brazil-fazenda-monte-alegre-bourbon",
    "roaster_id": "mokka",
    "roaster": "Mokka",
@@ -2516,6 +2486,36 @@
    "first_seen": "2026-10-28",
    "previous_per_kg": 38.59,
    "price_changed_on": "2026-10-28"
+  },
+  {
+   "id": "novelty:brazil-pico-mirante",
+   "roaster_id": "novelty",
+   "roaster": "Novelty Coffee",
+   "name": "Brazil - Pico Mirante 250g",
+   "origin": "Brazil",
+   "region": "Sul de Minas",
+   "type": "Single origin",
+   "process": "Natural",
+   "notes": "hazelnut praline, candied orange, stone fruit, chocolate",
+   "taste": "Balanced",
+   "roast": "Medium",
+   "roast_basis": "Inferred: espresso roast",
+   "url": "https://noveltycoffee.gr/products/brazil-topazio-natural-pico-mirante",
+   "image": "https://cdn.shopify.com/s/files/1/1001/4169/5321/files/pico.png?v=1792435129&width=480",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 9.7,
+     "in_stock": true,
+     "per_kg": 38.8
+    }
+   ],
+   "best_per_kg": 38.8,
+   "cheapest_bag": 9.7,
+   "first_seen": "2026-10-28",
+   "previous_per_kg": 38.16,
+   "price_changed_on": "2026-12-04"
   },
   {
    "id": "samba:espresso-exclusive-blend",
@@ -3400,16 +3400,16 @@
    "options": [
     {
      "size_g": 250,
-     "price": 10.36,
+     "price": 10.4,
      "in_stock": true,
-     "per_kg": 41.44
+     "per_kg": 41.6
     }
    ],
-   "best_per_kg": 41.44,
-   "cheapest_bag": 10.36,
+   "best_per_kg": 41.6,
+   "cheapest_bag": 10.4,
    "first_seen": "2026-10-28",
    "previous_per_kg": 41.44,
-   "price_changed_on": null
+   "price_changed_on": "2026-12-04"
   },
   {
    "id": "june:colombia-popayan-supremo",
@@ -3534,7 +3534,7 @@
    "best_per_kg": 41.8,
    "cheapest_bag": 10.45,
    "first_seen": "2026-10-28",
-   "previous_per_kg": 36.12,
+   "previous_per_kg": 41.8,
    "price_changed_on": "2026-12-03"
   },
   {
@@ -4379,7 +4379,7 @@
    "best_per_kg": 44.84,
    "cheapest_bag": 11.21,
    "first_seen": "2026-12-03",
-   "previous_per_kg": null,
+   "previous_per_kg": 44.84,
    "price_changed_on": null
   },
   {
@@ -4802,36 +4802,6 @@
    "price_changed_on": "2026-11-30"
   },
   {
-   "id": "novelty:nicaragua-agua-sarca",
-   "roaster_id": "novelty",
-   "roaster": "Novelty Coffee",
-   "name": "Nicaragua - Agua Sarca 250g",
-   "origin": "Nicaragua",
-   "region": "Dipilto, Nueva Segovia",
-   "type": "Single origin",
-   "process": "Anaerobic natural",
-   "notes": "cocoa, strawberry, passion fruit, watermelon, rose",
-   "taste": "Fruity / floral",
-   "roast": "Medium",
-   "roast_basis": "Inferred: espresso roast",
-   "url": "https://noveltycoffee.gr/products/nicaragua-agua-sarca-250g",
-   "image": "https://cdn.shopify.com/s/files/1/1001/4169/5321/files/11.png?v=1792434865&width=480",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 11.84,
-     "in_stock": true,
-     "per_kg": 47.36
-    }
-   ],
-   "best_per_kg": 47.36,
-   "cheapest_bag": 11.84,
-   "first_seen": "2026-10-28",
-   "previous_per_kg": 47.36,
-   "price_changed_on": null
-  },
-  {
    "id": "delmocca:espresso-decaffeine",
    "roaster_id": "delmocca",
    "roaster": "Del Mocca",
@@ -4924,8 +4894,38 @@
    "best_per_kg": 47.52,
    "cheapest_bag": 11.88,
    "first_seen": "2026-10-28",
-   "previous_per_kg": 36.12,
+   "previous_per_kg": 47.52,
    "price_changed_on": "2026-12-03"
+  },
+  {
+   "id": "novelty:nicaragua-agua-sarca",
+   "roaster_id": "novelty",
+   "roaster": "Novelty Coffee",
+   "name": "Nicaragua - Agua Sarca 250g",
+   "origin": "Nicaragua",
+   "region": "Dipilto, Nueva Segovia",
+   "type": "Single origin",
+   "process": "Anaerobic natural",
+   "notes": "cocoa, strawberry, passion fruit, watermelon, rose",
+   "taste": "Fruity / floral",
+   "roast": "Medium",
+   "roast_basis": "Inferred: espresso roast",
+   "url": "https://noveltycoffee.gr/products/nicaragua-agua-sarca-250g",
+   "image": "https://cdn.shopify.com/s/files/1/1001/4169/5321/files/11.png?v=1792434865&width=480",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 11.9,
+     "in_stock": true,
+     "per_kg": 47.6
+    }
+   ],
+   "best_per_kg": 47.6,
+   "cheapest_bag": 11.9,
+   "first_seen": "2026-10-28",
+   "previous_per_kg": 47.36,
+   "price_changed_on": "2026-12-04"
   },
   {
    "id": "earth:ethnic-blend",
@@ -5156,36 +5156,6 @@
    "price_changed_on": null
   },
   {
-   "id": "dabov:by-dabov",
-   "roaster_id": "dabov",
-   "roaster": "Dabov (Bulgaria)",
-   "name": "ÐÐ¾Ð»ÑÐ¼Ð±Ð¸Ñ by DABOV - ÑÐ¿ÐµÑÑÐ»ÑÐ¸ ÐºÐ°ÑÐµ",
-   "origin": "Colombia",
-   "region": "",
-   "type": "Single origin",
-   "process": "",
-   "notes": "brown sugar, hazelnut, fig",
-   "taste": "Chocolate / nutty",
-   "roast": "Medium",
-   "roast_basis": "Stated",
-   "url": "https://dabov.coffee/product/speshalti-kafe-colombia-by-dabov",
-   "image": "https://dabov.coffee/cdn/img/products/945/kolumbia-by-dabov-spesalti-kafe-691afb9d09f91.webp?width=1920&height=1920&v=1777634306",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 200,
-     "price": 9.8,
-     "in_stock": true,
-     "per_kg": 49.0
-    }
-   ],
-   "best_per_kg": 49.0,
-   "cheapest_bag": 9.8,
-   "first_seen": "2026-12-03",
-   "previous_per_kg": null,
-   "price_changed_on": null
-  },
-  {
    "id": "area51:decaf-co2",
    "roaster_id": "area51",
    "roaster": "Area 51",
@@ -5212,7 +5182,7 @@
    "best_per_kg": 49.76,
    "cheapest_bag": 12.44,
    "first_seen": "2026-12-03",
-   "previous_per_kg": null,
+   "previous_per_kg": 49.76,
    "price_changed_on": null
   },
   {
@@ -5608,7 +5578,7 @@
    "best_per_kg": 50.36,
    "cheapest_bag": 12.59,
    "first_seen": "2026-12-03",
-   "previous_per_kg": null,
+   "previous_per_kg": 50.36,
    "price_changed_on": null
   },
   {
@@ -6038,16 +6008,16 @@
    "options": [
     {
      "size_g": 250,
-     "price": 13.17,
+     "price": 13.2,
      "in_stock": true,
-     "per_kg": 52.68
+     "per_kg": 52.8
     }
    ],
-   "best_per_kg": 52.68,
-   "cheapest_bag": 13.17,
+   "best_per_kg": 52.8,
+   "cheapest_bag": 13.2,
    "first_seen": "2026-10-28",
    "previous_per_kg": 52.68,
-   "price_changed_on": null
+   "price_changed_on": "2026-12-04"
   },
   {
    "id": "novelty:rwanda-nyaruguru",
@@ -6068,16 +6038,16 @@
    "options": [
     {
      "size_g": 250,
-     "price": 13.41,
+     "price": 13.4,
      "in_stock": true,
-     "per_kg": 53.64
+     "per_kg": 53.6
     }
    ],
-   "best_per_kg": 53.64,
-   "cheapest_bag": 13.41,
+   "best_per_kg": 53.6,
+   "cheapest_bag": 13.4,
    "first_seen": "2026-10-28",
    "previous_per_kg": 53.64,
-   "price_changed_on": null
+   "price_changed_on": "2026-12-04"
   },
   {
    "id": "kudu:nicaragua-el-bosque",
@@ -6172,7 +6142,7 @@
    "best_per_kg": 54.0,
    "cheapest_bag": 15.0,
    "first_seen": "2026-11-01",
-   "previous_per_kg": 60.0,
+   "previous_per_kg": 54.0,
    "price_changed_on": "2026-12-03"
   },
   {
@@ -6425,36 +6395,6 @@
    "cheapest_bag": 13.8,
    "first_seen": "2026-10-28",
    "previous_per_kg": 55.2,
-   "price_changed_on": null
-  },
-  {
-   "id": "dabov:late-night-decaf",
-   "roaster_id": "dabov",
-   "roaster": "Dabov (Bulgaria)",
-   "name": "Late Night Decaf - Ð±ÐµÐ·ÐºÐ¾ÑÐµÐ¸Ð½Ð¾Ð²Ð¾ ÑÐ¿ÐµÑÑÐ»ÑÐ¸ ÐºÐ°ÑÐµ",
-   "origin": "Not stated",
-   "region": "",
-   "type": "Decaf",
-   "process": "Decaf",
-   "notes": "brown sugar, peach, red apple",
-   "taste": "Balanced",
-   "roast": "Medium-dark",
-   "roast_basis": "Stated",
-   "url": "https://dabov.coffee/product/speshalti-kafe-late-night-decaf",
-   "image": "https://dabov.coffee/cdn/img/products/1117/spesalti-kafe-late-night-decaf--6867ec6a77541.jpeg?width=1920&height=1920&v=1777634303",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 200,
-     "price": 11.15,
-     "in_stock": true,
-     "per_kg": 55.75
-    }
-   ],
-   "best_per_kg": 55.75,
-   "cheapest_bag": 11.15,
-   "first_seen": "2026-10-28",
-   "previous_per_kg": 55.75,
    "price_changed_on": null
   },
   {
@@ -6941,36 +6881,6 @@
    "cheapest_bag": 15.0,
    "first_seen": "2026-11-02",
    "previous_per_kg": 58.0,
-   "price_changed_on": null
-  },
-  {
-   "id": "dabov:by-dabov",
-   "roaster_id": "dabov",
-   "roaster": "Dabov (Bulgaria)",
-   "name": "ÐÑÐ°Ð·Ð¸Ð»Ð¸Ñ by DABOV - ÑÐ¿ÐµÑÑÐ»ÑÐ¸ ÐºÐ°ÑÐµ",
-   "origin": "Brazil",
-   "region": "",
-   "type": "Single origin",
-   "process": "",
-   "notes": "cocoa liqueur, almond, apricot",
-   "taste": "Chocolate / nutty",
-   "roast": "Medium",
-   "roast_basis": "Stated",
-   "url": "https://dabov.coffee/product/speshalti-kafe-braziliya-by-dabov",
-   "image": "https://dabov.coffee/cdn/img/products/830/brazilia-by-dabov-spesalti-kafe-691afe48e52f0.webp?width=1920&height=1920&v=1777634306",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 200,
-     "price": 11.6,
-     "in_stock": true,
-     "per_kg": 58.0
-    }
-   ],
-   "best_per_kg": 58.0,
-   "cheapest_bag": 11.6,
-   "first_seen": "2026-12-03",
-   "previous_per_kg": null,
    "price_changed_on": null
   },
   {
@@ -7784,16 +7694,16 @@
    "options": [
     {
      "size_g": 250,
-     "price": 15.59,
+     "price": 15.6,
      "in_stock": false,
-     "per_kg": 62.36
+     "per_kg": 62.4
     }
    ],
-   "best_per_kg": 62.36,
-   "cheapest_bag": 15.59,
+   "best_per_kg": 62.4,
+   "cheapest_bag": 15.6,
    "first_seen": "2026-11-28",
    "previous_per_kg": 62.36,
-   "price_changed_on": null
+   "price_changed_on": "2026-12-04"
   },
   {
    "id": "mokka:αιθιοπ-α-ethiopia-yirgacheffe-gr1-kochere-red-sundried-unwashed",
@@ -9014,20 +8924,20 @@
    "price_changed_on": null
   },
   {
-   "id": "sortie:honduras-finca-la-chosa",
+   "id": "sortie:colombia-las-flores-obligon",
    "roaster_id": "sortie",
    "roaster": "Sortie",
-   "name": "HONDURAS FINCA LA CHOSA",
-   "origin": "Honduras",
+   "name": "COLOMBIA LAS FLORES OBLIGON",
+   "origin": "Colombia",
    "region": "",
    "type": "Single origin",
    "process": "",
-   "notes": "Pineapple • Lime • Milk Chocolate • Papaya • Mango • Winey Notes",
+   "notes": "Tropical fruits • Bubblegum • Chocolate syrup",
    "taste": "Fruity / floral",
    "roast": "Not stated",
    "roast_basis": "",
-   "url": "https://sortiecoffee.gr/products/honduras-finca-la-chosa",
-   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/uuid_96C94193-AD12-4510-96A0-4A687965E3AC_code_001_library_3_type_1_mode_2_loc_true_cap_true.jpg?v=1796045254&width=480",
+   "url": "https://sortiecoffee.gr/products/colombia-las-flores-obligon",
+   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/uuid_C8FAAD5D-09C1-49EB-99F9-9AF26C69318D_code_001_library_3_type_1_mode_2_loc_true_cap_true.jpg?v=1796046980&width=480",
    "in_stock": true,
    "options": [
     {
@@ -9050,20 +8960,20 @@
    "price_changed_on": null
   },
   {
-   "id": "sortie:colombia-las-flores-obligon",
+   "id": "sortie:honduras-finca-la-chosa",
    "roaster_id": "sortie",
    "roaster": "Sortie",
-   "name": "COLOMBIA LAS FLORES OBLIGON",
-   "origin": "Colombia",
+   "name": "HONDURAS FINCA LA CHOSA",
+   "origin": "Honduras",
    "region": "",
    "type": "Single origin",
    "process": "",
-   "notes": "Tropical fruits • Bubblegum • Chocolate syrup",
+   "notes": "Pineapple • Lime • Milk Chocolate • Papaya • Mango • Winey Notes",
    "taste": "Fruity / floral",
    "roast": "Not stated",
    "roast_basis": "",
-   "url": "https://sortiecoffee.gr/products/colombia-las-flores-obligon",
-   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/uuid_C8FAAD5D-09C1-49EB-99F9-9AF26C69318D_code_001_library_3_type_1_mode_2_loc_true_cap_true.jpg?v=1796046980&width=480",
+   "url": "https://sortiecoffee.gr/products/honduras-finca-la-chosa",
+   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/uuid_96C94193-AD12-4510-96A0-4A687965E3AC_code_001_library_3_type_1_mode_2_loc_true_cap_true.jpg?v=1796045254&width=480",
    "in_stock": true,
    "options": [
     {
@@ -9204,42 +9114,6 @@
    "first_seen": "2026-11-01",
    "previous_per_kg": 70.0,
    "price_changed_on": "2026-12-01"
-  },
-  {
-   "id": "sortie:colombia-las-quebraditas-sudan-rume",
-   "roaster_id": "sortie",
-   "roaster": "Sortie",
-   "name": "COLOMBIA LAS QUEBRADITAS SUDAN RUME",
-   "origin": "Colombia",
-   "region": "",
-   "type": "Single origin",
-   "process": "",
-   "notes": "Vanilla dough • Coconut • Butter • Violet • Banana",
-   "taste": "Balanced",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://sortiecoffee.gr/products/colombia-las-quebraditas-sudan-rume",
-   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/uuid_5E98D879-A0AE-46CA-AF6A-4ADE0EE7A61B_code_001_library_3_type_1_mode_2_loc_true_cap_true.jpg?v=1796045980&width=480",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 21.0,
-     "in_stock": true,
-     "per_kg": 84.0
-    },
-    {
-     "size_g": 500,
-     "price": 35.0,
-     "in_stock": true,
-     "per_kg": 70.0
-    }
-   ],
-   "best_per_kg": 70.0,
-   "cheapest_bag": 21.0,
-   "first_seen": "2026-12-01",
-   "previous_per_kg": 70.0,
-   "price_changed_on": null
   },
   {
    "id": "underdog:mexico-libertad",
@@ -9805,66 +9679,6 @@
    "price_changed_on": null
   },
   {
-   "id": "dabov:washed",
-   "roaster_id": "dabov",
-   "roaster": "Dabov (Bulgaria)",
-   "name": "Ð¥Ð¾Ð½Ð´ÑÑÐ°Ñ ÐÐ°Ð±Ð°Ð¹ÐµÑÐ¾ - Washed",
-   "origin": "Honduras",
-   "region": "",
-   "type": "Single origin",
-   "process": "Washed",
-   "notes": "",
-   "taste": "Not stated",
-   "roast": "Light",
-   "roast_basis": "Stated",
-   "url": "https://dabov.coffee/product/honduras-kabayero",
-   "image": "https://dabov.coffee/cdn/img/products/1684/honduras-kabajero-6ac7877e8b788.jpeg?width=1920&height=1920&v=1791461247",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 200,
-     "price": 14.4,
-     "in_stock": true,
-     "per_kg": 72.0
-    }
-   ],
-   "best_per_kg": 72.0,
-   "cheapest_bag": 14.4,
-   "first_seen": "2026-12-03",
-   "previous_per_kg": null,
-   "price_changed_on": null
-  },
-  {
-   "id": "novelty:colombia-la-divisa",
-   "roaster_id": "novelty",
-   "roaster": "Novelty Coffee",
-   "name": "Colombia - La Divisa 250g",
-   "origin": "Colombia",
-   "region": "",
-   "type": "Single origin",
-   "process": "Anaerobic natural",
-   "notes": "red apple, grape, cherry, cinnamon",
-   "taste": "Fruity / floral",
-   "roast": "Light or Medium",
-   "roast_basis": "Omni roast or you choose",
-   "url": "https://noveltycoffee.gr/products/colombia-la-divisa-250g",
-   "image": "https://cdn.shopify.com/s/files/1/1001/4169/5321/files/8.png?v=1792434837&width=480",
-   "in_stock": false,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 18.05,
-     "in_stock": false,
-     "per_kg": 72.2
-    }
-   ],
-   "best_per_kg": 72.2,
-   "cheapest_bag": 18.05,
-   "first_seen": "2026-10-28",
-   "previous_per_kg": 72.2,
-   "price_changed_on": null
-  },
-  {
    "id": "earth:aricha-wubanchi-supernatural-ethiopia",
    "roaster_id": "earth",
    "roaster": "Earth Coffee",
@@ -9892,36 +9706,6 @@
    "cheapest_bag": 18.8,
    "first_seen": "2026-11-13",
    "previous_per_kg": 72.31,
-   "price_changed_on": null
-  },
-  {
-   "id": "novelty:ethiopia-beyou",
-   "roaster_id": "novelty",
-   "roaster": "Novelty Coffee",
-   "name": "Ethiopia - Beyou 250g",
-   "origin": "Ethiopia",
-   "region": "Gedeo, Gersay",
-   "type": "Single origin",
-   "process": "Supernatural (anaerobic)",
-   "notes": "jasmine, mango, grape, praline, berries",
-   "taste": "Fruity / floral",
-   "roast": "Light or Medium",
-   "roast_basis": "Omni roast or you choose",
-   "url": "https://noveltycoffee.gr/products/ethiopia-beyou-gersay-250g",
-   "image": "https://cdn.shopify.com/s/files/1/1001/4169/5321/files/bey.png?v=1792435016&width=480",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 18.17,
-     "in_stock": true,
-     "per_kg": 72.68
-    }
-   ],
-   "best_per_kg": 72.68,
-   "cheapest_bag": 18.17,
-   "first_seen": "2026-10-28",
-   "previous_per_kg": 72.68,
    "price_changed_on": null
   },
   {
@@ -9953,6 +9737,36 @@
    "first_seen": "2026-10-28",
    "previous_per_kg": 72.69,
    "price_changed_on": null
+  },
+  {
+   "id": "novelty:ethiopia-beyou",
+   "roaster_id": "novelty",
+   "roaster": "Novelty Coffee",
+   "name": "Ethiopia - Beyou 250g",
+   "origin": "Ethiopia",
+   "region": "Gedeo, Gersay",
+   "type": "Single origin",
+   "process": "Supernatural (anaerobic)",
+   "notes": "jasmine, mango, grape, praline, berries",
+   "taste": "Fruity / floral",
+   "roast": "Light or Medium",
+   "roast_basis": "Omni roast or you choose",
+   "url": "https://noveltycoffee.gr/products/ethiopia-beyou-gersay-250g",
+   "image": "https://cdn.shopify.com/s/files/1/1001/4169/5321/files/bey.png?v=1792435016&width=480",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 18.2,
+     "in_stock": true,
+     "per_kg": 72.8
+    }
+   ],
+   "best_per_kg": 72.8,
+   "cheapest_bag": 18.2,
+   "first_seen": "2026-10-28",
+   "previous_per_kg": 72.68,
+   "price_changed_on": "2026-12-04"
   },
   {
    "id": "mokka:γουατεμ-λα-guatemala-santa-felisa-geisha-orange-honey",
@@ -10073,6 +9887,36 @@
    "first_seen": "2026-10-28",
    "previous_per_kg": 75.0,
    "price_changed_on": null
+  },
+  {
+   "id": "novelty:colombia-la-divisa",
+   "roaster_id": "novelty",
+   "roaster": "Novelty Coffee",
+   "name": "Colombia - La Divisa 250g",
+   "origin": "Colombia",
+   "region": "",
+   "type": "Single origin",
+   "process": "Anaerobic natural",
+   "notes": "red apple, grape, cherry, cinnamon",
+   "taste": "Fruity / floral",
+   "roast": "Light or Medium",
+   "roast_basis": "Omni roast or you choose",
+   "url": "https://noveltycoffee.gr/products/colombia-la-divisa-250g",
+   "image": "https://cdn.shopify.com/s/files/1/1001/4169/5321/files/8.png?v=1792434837&width=480",
+   "in_stock": false,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 18.9,
+     "in_stock": false,
+     "per_kg": 75.6
+    }
+   ],
+   "best_per_kg": 75.6,
+   "cheapest_bag": 18.9,
+   "first_seen": "2026-10-28",
+   "previous_per_kg": 72.2,
+   "price_changed_on": "2026-12-04"
   },
   {
    "id": "mokka:αιθιοπ-α-ethiopia-yirgacheffe-gr1-beautiful-series-orange",
@@ -10397,6 +10241,42 @@
    "first_seen": "2026-10-29",
    "previous_per_kg": 78.0,
    "price_changed_on": null
+  },
+  {
+   "id": "sortie:colombia-las-quebraditas-sudan-rume",
+   "roaster_id": "sortie",
+   "roaster": "Sortie",
+   "name": "COLOMBIA LAS QUEBRADITAS SUDAN RUME",
+   "origin": "Colombia",
+   "region": "",
+   "type": "Single origin",
+   "process": "",
+   "notes": "Vanilla dough • Coconut • Butter • Violet • Banana",
+   "taste": "Balanced",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://sortiecoffee.gr/products/colombia-las-quebraditas-sudan-rume",
+   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/uuid_5E98D879-A0AE-46CA-AF6A-4ADE0EE7A61B_code_001_library_3_type_1_mode_2_loc_true_cap_true.jpg?v=1796045980&width=480",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 22.0,
+     "in_stock": true,
+     "per_kg": 88.0
+    },
+    {
+     "size_g": 500,
+     "price": 39.6,
+     "in_stock": true,
+     "per_kg": 79.2
+    }
+   ],
+   "best_per_kg": 79.2,
+   "cheapest_bag": 22.0,
+   "first_seen": "2026-12-01",
+   "previous_per_kg": 70.0,
+   "price_changed_on": "2026-12-04"
   },
   {
    "id": "underdog:indonesia-sarapan",
@@ -10827,7 +10707,7 @@
    "best_per_kg": 82.5,
    "cheapest_bag": 16.5,
    "first_seen": "2026-11-21",
-   "previous_per_kg": null,
+   "previous_per_kg": 82.5,
    "price_changed_on": null
   },
   {
@@ -11203,6 +11083,36 @@
    "price_changed_on": null
   },
   {
+   "id": "foyer:christmas-santa-rosa-1900-koppi",
+   "roaster_id": "foyer",
+   "roaster": "Foyer Espresso Bar",
+   "name": "Christmas Coffee Santa Rosa 1900 - KOPPI",
+   "origin": "Costa Rica",
+   "region": "",
+   "type": "Single origin",
+   "process": "Washed",
+   "notes": "Milk chocolate, Nougat, Dried fruits",
+   "taste": "Balanced",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://www.foyerespressobar.com/shop/p/christmas-coffee-santa-rosa-1900-koppi",
+   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/d7e1cdb4-2653-4b97-ace2-19ac8112375e/koppi-christmas-coffee-santa-rosa-1900.webp",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 22.0,
+     "in_stock": true,
+     "per_kg": 88.0
+    }
+   ],
+   "best_per_kg": 88.0,
+   "cheapest_bag": 22.0,
+   "first_seen": "2026-12-04",
+   "previous_per_kg": null,
+   "price_changed_on": null
+  },
+  {
    "id": "roosters:no-67-finca-la-maria",
    "roaster_id": "roosters",
    "roaster": "The Roosters",
@@ -11272,6 +11182,36 @@
    "cheapest_bag": 27.9,
    "first_seen": "2026-10-28",
    "previous_per_kg": 89.0,
+   "price_changed_on": null
+  },
+  {
+   "id": "foyer:ethiopia-halo-beriti-koppi",
+   "roaster_id": "foyer",
+   "roaster": "Foyer Espresso Bar",
+   "name": "Ethiopia Halo Beriti - KOPPI",
+   "origin": "Ethiopia",
+   "region": "",
+   "type": "Single origin",
+   "process": "Anaerobic",
+   "notes": "Yellow plums, Floral, Citrus peel",
+   "taste": "Fruity / floral",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://www.foyerespressobar.com/shop/p/ethiopia-halo-beriti-koppi",
+   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/dec12c9b-df16-48db-97f9-a434dbeb8be4/Ethiopia-HaloBeritibag.webp",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 23.0,
+     "in_stock": true,
+     "per_kg": 92.0
+    }
+   ],
+   "best_per_kg": 92.0,
+   "cheapest_bag": 23.0,
+   "first_seen": "2026-12-04",
+   "previous_per_kg": null,
    "price_changed_on": null
   },
   {
@@ -11485,15 +11425,75 @@
    "options": [
     {
      "size_g": 250,
-     "price": 23.79,
+     "price": 23.8,
      "in_stock": false,
-     "per_kg": 95.16
+     "per_kg": 95.2
     }
    ],
-   "best_per_kg": 95.16,
-   "cheapest_bag": 23.79,
+   "best_per_kg": 95.2,
+   "cheapest_bag": 23.8,
    "first_seen": "2026-11-28",
    "previous_per_kg": 95.16,
+   "price_changed_on": "2026-12-04"
+  },
+  {
+   "id": "foyer:kenya-thiririka-aa-koppi",
+   "roaster_id": "foyer",
+   "roaster": "Foyer Espresso Bar",
+   "name": "Kenya Thiririka AA - KOPPI",
+   "origin": "Kenya",
+   "region": "",
+   "type": "Single origin",
+   "process": "Washed",
+   "notes": "Blackberries, Stone fruit, Sweet citrus",
+   "taste": "Fruity / floral",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://www.foyerespressobar.com/shop/p/kenya-thiririka-aa-koppi",
+   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/a85ecd06-1739-4c54-9253-5a3c9508e708/Kenya-ThiririkaAA.webp",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 24.0,
+     "in_stock": true,
+     "per_kg": 96.0
+    }
+   ],
+   "best_per_kg": 96.0,
+   "cheapest_bag": 24.0,
+   "first_seen": "2026-12-04",
+   "previous_per_kg": null,
+   "price_changed_on": null
+  },
+  {
+   "id": "foyer:costa-rica-monte-copey-el-halcon-cherry-rested-honey-catuai-koppi",
+   "roaster_id": "foyer",
+   "roaster": "Foyer Espresso Bar",
+   "name": "Costa Rica Monte Copey \"El Halcon\" Cherry-rested Honey Catuai - KOPPI",
+   "origin": "Costa Rica",
+   "region": "",
+   "type": "Single origin",
+   "process": "Honey",
+   "notes": "Raspberries, Mango, Lychee",
+   "taste": "Fruity / floral",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://www.foyerespressobar.com/shop/p/costa-rica-monte-copey-el-halcon-cherry-rested-honey-catuai-koppi",
+   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/58bcd44f-6adb-4f4d-803e-cc587824f994/Costa_Rica_-_Monte_Copey_El_Halcon_Cherry-rested_honey_Catuai.webp",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 24.0,
+     "in_stock": true,
+     "per_kg": 96.0
+    }
+   ],
+   "best_per_kg": 96.0,
+   "cheapest_bag": 24.0,
+   "first_seen": "2026-12-04",
+   "previous_per_kg": null,
    "price_changed_on": null
   },
   {
@@ -11571,66 +11571,6 @@
    "roast_basis": "Stated",
    "url": "https://www.foyerespressobar.com/shop/p/echemo-ethiopia-tim-wendelboe-tn2cc-trjld-fj2m8-rm9ln-dz9xf",
    "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/fafebfb7-2502-44ce-b371-6ffc88bb8065/NacimientoPacasFilter-Webshop.webp",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 24.6,
-     "in_stock": true,
-     "per_kg": 98.4
-    }
-   ],
-   "best_per_kg": 98.4,
-   "cheapest_bag": 24.6,
-   "first_seen": "2026-11-18",
-   "previous_per_kg": 98.4,
-   "price_changed_on": null
-  },
-  {
-   "id": "foyer:ngerwe-kenya-christmas-edition-tim-wendelboe",
-   "roaster_id": "foyer",
-   "roaster": "Foyer Espresso Bar",
-   "name": "Ngerwe Kenya \"Christmas Edition\" - Tim Wendelboe",
-   "origin": "Kenya",
-   "region": "",
-   "type": "Single origin",
-   "process": "Washed",
-   "notes": "Blackcurrants, blackberries & rose hips",
-   "taste": "Fruity / floral",
-   "roast": "Light",
-   "roast_basis": "Stated",
-   "url": "https://www.foyerespressobar.com/shop/p/echemo-ethiopia-tim-wendelboe-tn2cc-trjld-fj2m8",
-   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/40952d38-aaf5-4e21-8b3a-cd6ce458a91b/ChristmasEdition-NgerweFilter-Webshop_78b9f246-2e70-4936-a317-7c78d2bbec3e.webp",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 24.6,
-     "in_stock": true,
-     "per_kg": 98.4
-    }
-   ],
-   "best_per_kg": 98.4,
-   "cheapest_bag": 24.6,
-   "first_seen": "2026-11-18",
-   "previous_per_kg": 98.4,
-   "price_changed_on": null
-  },
-  {
-   "id": "foyer:los-pirineos-pacamara-el-slavador-christmas-edition-tim-wendelboe",
-   "roaster_id": "foyer",
-   "roaster": "Foyer Espresso Bar",
-   "name": "Los Pirineos Pacamara El Slavador \"Christmas Edition\" - Tim Wendelboe",
-   "origin": "El Salvador",
-   "region": "",
-   "type": "Single origin",
-   "process": "Honey",
-   "notes": "Winey, stone fruits & cacao nibs",
-   "taste": "Balanced",
-   "roast": "Light",
-   "roast_basis": "Stated",
-   "url": "https://www.foyerespressobar.com/shop/p/echemo-ethiopia-tim-wendelboe-tn2cc-trjld",
-   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/67514d36-a91b-4d14-bd29-caa3b53c34ec/ChristmasEdition-PacamaraFilter-Webshop.webp",
    "in_stock": true,
    "options": [
     {
@@ -11794,6 +11734,36 @@
    "cheapest_bag": 20.0,
    "first_seen": "2026-10-29",
    "previous_per_kg": 100.0,
+   "price_changed_on": null
+  },
+  {
+   "id": "foyer:costa-rica-la-lia-red-honey-sl28-koppi",
+   "roaster_id": "foyer",
+   "roaster": "Foyer Espresso Bar",
+   "name": "Costa Rica La Lia Red Honey SL28 - KOPPI",
+   "origin": "Costa Rica",
+   "region": "",
+   "type": "Single origin",
+   "process": "Honey",
+   "notes": "Cranberries, Cherries, Raspberries",
+   "taste": "Fruity / floral",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://www.foyerespressobar.com/shop/p/costa-rica-la-lia-red-honey-sl28-koppi",
+   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/b677a3e5-07b5-42ed-acdb-ca9399d78bf6/CostaRica-LaLiaRedHoneySL28.webp",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 25.0,
+     "in_stock": true,
+     "per_kg": 100.0
+    }
+   ],
+   "best_per_kg": 100.0,
+   "cheapest_bag": 25.0,
+   "first_seen": "2026-12-04",
+   "previous_per_kg": null,
    "price_changed_on": null
   },
   {
@@ -12219,7 +12189,7 @@
    "best_per_kg": 117.73,
    "cheapest_bag": 17.66,
    "first_seen": "2026-12-03",
-   "previous_per_kg": null,
+   "previous_per_kg": 117.73,
    "price_changed_on": null
   },
   {
@@ -12241,16 +12211,16 @@
    "options": [
     {
      "size_g": 250,
-     "price": 29.45,
+     "price": 29.5,
      "in_stock": false,
-     "per_kg": 117.8
+     "per_kg": 118.0
     }
    ],
-   "best_per_kg": 117.8,
-   "cheapest_bag": 29.45,
+   "best_per_kg": 118.0,
+   "cheapest_bag": 29.5,
    "first_seen": "2026-11-28",
    "previous_per_kg": 117.8,
-   "price_changed_on": null
+   "price_changed_on": "2026-12-04"
   },
   {
    "id": "foyer:gesha-lohas-opal-colombia-loud-bean",
@@ -12687,7 +12657,7 @@
    "best_per_kg": 138.33,
    "cheapest_bag": 20.75,
    "first_seen": "2026-12-03",
-   "previous_per_kg": null,
+   "previous_per_kg": 138.33,
    "price_changed_on": null
   },
   {
@@ -14323,6 +14293,36 @@
    "price_changed_on": null
   },
   {
+   "id": "handpickers:granada-guatemala",
+   "roaster_id": "handpickers",
+   "roaster": "Handpickers",
+   "name": "Granada, Guatemala",
+   "origin": "Guatemala",
+   "region": "",
+   "type": "Single origin",
+   "process": "Natural",
+   "notes": "",
+   "taste": "Not stated",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://handpickerscoffee.gr/p/granada-guatemala",
+   "image": "https://handpickerscoffee.gr/wp-content/uploads/2026/12/granada-guatemala-2.jpg",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": null,
+     "price": 13.49,
+     "in_stock": true,
+     "per_kg": null
+    }
+   ],
+   "best_per_kg": null,
+   "cheapest_bag": 13.49,
+   "first_seen": "2026-12-04",
+   "previous_per_kg": null,
+   "price_changed_on": null
+  },
+  {
    "id": "handpickers:oma-gesha-village",
    "roaster_id": "handpickers",
    "roaster": "Handpickers",
@@ -14533,6 +14533,36 @@
    "price_changed_on": null
   },
   {
+   "id": "dabov:late-night-decaf",
+   "roaster_id": "dabov",
+   "roaster": "Dabov (Bulgaria)",
+   "name": "ÐÐ¾Ð·Ð¸ - ÑÐ¿ÐµÑÑÐ»ÑÐ¸ ÐºÐ°ÑÐµ - Late Night Decaf",
+   "origin": "Not stated",
+   "region": "",
+   "type": "Decaf",
+   "process": "",
+   "notes": "",
+   "taste": "Not stated",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://dabov.coffee/product/speshalti-kafe-dozi-late-night-decaf",
+   "image": "https://dabov.coffee/cdn/img/products/864/spesalti-kafe-dozi-late-night-decaf--6867e5d4f0250.jpeg?width=1920&height=1920&v=1777634304&pad_color=ffffff",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": null,
+     "price": 7.5,
+     "in_stock": true,
+     "per_kg": null
+    }
+   ],
+   "best_per_kg": null,
+   "cheapest_bag": 7.5,
+   "first_seen": "2026-10-28",
+   "previous_per_kg": 55.75,
+   "price_changed_on": null
+  },
+  {
    "id": "dabov:/product/speshalti-kafe-kopi-luvak-40g-1-kg",
    "roaster_id": "dabov",
    "roaster": "Dabov (Bulgaria)",
@@ -14596,7 +14626,7 @@
    "id": "dabov:nespresso-10-70",
    "roaster_id": "dabov",
    "roaster": "Dabov (Bulgaria)",
-   "name": "ÐÑÐ°Ð·Ð¸Ð»Ð¸Ñ â NespressoÂ® ÑÑÐ²Ð¼ÐµÑÑÐ¸Ð¼Ð¸ ÐÐ°Ð¿ÑÑÐ»Ð¸ (10Ð±Ñ. â 70Ð±Ñ.)",
+   "name": "ÐÐ¾Ð»ÑÐ¼Ð±Ð¸Ñ â NespressoÂ® ÑÑÐ²Ð¼ÐµÑÑÐ¸Ð¼Ð¸ ÐÐ°Ð¿ÑÑÐ»Ð¸ (10Ð±Ñ. â 70Ð±Ñ.)",
    "origin": "Not stated",
    "region": "",
    "type": "Single origin",
@@ -14605,44 +14635,14 @@
    "taste": "Not stated",
    "roast": "Medium",
    "roast_basis": "Inferred: espresso roast",
-   "url": "https://dabov.coffee/product/braziliya-nespresso-savmestimi-kapsuli-10br-70br",
-   "image": "https://dabov.coffee/cdn/img/products/977/brazilia-nespressor-savmestimi-kapsuli-10br--70br-68909aabe6495.jpeg?width=1920&height=1920&v=1777634307&pad_color=ffffff",
+   "url": "https://dabov.coffee/product/kolumbiya-nespresso-savmestimi-kapsuli-10br-70br",
+   "image": "https://dabov.coffee/cdn/img/products/974/kolumbia-nespressor-savmestimi-kapsuli-10br--70br-68909b05a447c.jpeg?width=1920&height=1920&v=1777634307&pad_color=ffffff",
    "in_stock": true,
    "options": [
     {
      "size_g": null,
      "price": 7.9,
      "in_stock": true,
-     "per_kg": null
-    }
-   ],
-   "best_per_kg": null,
-   "cheapest_bag": 7.9,
-   "first_seen": "2026-12-03",
-   "previous_per_kg": null,
-   "price_changed_on": null
-  },
-  {
-   "id": "dabov:nespresso-10-70",
-   "roaster_id": "dabov",
-   "roaster": "Dabov (Bulgaria)",
-   "name": "ÐÐµÐºÐ°Ñ ÐÐ¸Ð¾ â NespressoÂ® ÑÑÐ²Ð¼ÐµÑÑÐ¸Ð¼Ð¸ ÐÐ°Ð¿ÑÑÐ»Ð¸ (10Ð±Ñ. â 70Ð±Ñ.)",
-   "origin": "Not stated",
-   "region": "",
-   "type": "Single origin",
-   "process": "",
-   "notes": "",
-   "taste": "Not stated",
-   "roast": "Medium",
-   "roast_basis": "Inferred: espresso roast",
-   "url": "https://dabov.coffee/product/dekaf-bio-nespresso-savmestimi-kapsuli-10br-70br",
-   "image": "https://dabov.coffee/cdn/img/products/976/dekaf-bio-nespressor-savmestimi-kapsuli-10br--70br-6889c4fea2004.jpeg?width=1920&height=1920&v=1777634305&pad_color=ffffff",
-   "in_stock": false,
-   "options": [
-    {
-     "size_g": null,
-     "price": 7.9,
-     "in_stock": false,
      "per_kg": null
     }
    ],
@@ -14798,96 +14798,6 @@
    ],
    "best_per_kg": null,
    "cheapest_bag": 12.0,
-   "first_seen": "2026-12-03",
-   "previous_per_kg": null,
-   "price_changed_on": null
-  },
-  {
-   "id": "dabov:nespresso-10-70",
-   "roaster_id": "dabov",
-   "roaster": "Dabov (Bulgaria)",
-   "name": "ÐÑÐ¸Ð¾Ð¿Ð¸Ñ â NespressoÂ® ÑÑÐ²Ð¼ÐµÑÑÐ¸Ð¼Ð¸ ÐÐ°Ð¿ÑÑÐ»Ð¸ (10Ð±Ñ. â 70Ð±Ñ.)",
-   "origin": "Not stated",
-   "region": "",
-   "type": "Single origin",
-   "process": "",
-   "notes": "",
-   "taste": "Not stated",
-   "roast": "Medium",
-   "roast_basis": "Inferred: espresso roast",
-   "url": "https://dabov.coffee/product/etiopiya-nespresso-savmestimi-kapsuli-10br-70br",
-   "image": "https://dabov.coffee/cdn/img/products/975/etiopia-nespressor-savmestimi-kapsuli-10br--70br-68909adbccb5c.jpeg?width=1920&height=1920&v=1777634307&pad_color=ffffff",
-   "in_stock": false,
-   "options": [
-    {
-     "size_g": null,
-     "price": 7.9,
-     "in_stock": false,
-     "per_kg": null
-    }
-   ],
-   "best_per_kg": null,
-   "cheapest_bag": 7.9,
-   "first_seen": "2026-12-03",
-   "previous_per_kg": null,
-   "price_changed_on": null
-  },
-  {
-   "id": "dabov:nespresso-10-70",
-   "roaster_id": "dabov",
-   "roaster": "Dabov (Bulgaria)",
-   "name": "ÐÐµÐ½Ð¸Ñ â NespressoÂ® ÑÑÐ²Ð¼ÐµÑÑÐ¸Ð¼Ð¸ ÐÐ°Ð¿ÑÑÐ»Ð¸ (10Ð±Ñ. â 70Ð±Ñ.)",
-   "origin": "Not stated",
-   "region": "",
-   "type": "Single origin",
-   "process": "",
-   "notes": "",
-   "taste": "Not stated",
-   "roast": "Medium",
-   "roast_basis": "Inferred: espresso roast",
-   "url": "https://dabov.coffee/product/keniya-nespresso-savmestimi-kapsuli-10br-70br",
-   "image": "https://dabov.coffee/cdn/img/products/973/kenia-nespressor-savmestimi-kapsuli-10br--70br-68909b5a9f998.jpeg?width=1920&height=1920&v=1777634307&pad_color=ffffff",
-   "in_stock": false,
-   "options": [
-    {
-     "size_g": null,
-     "price": 7.9,
-     "in_stock": false,
-     "per_kg": null
-    }
-   ],
-   "best_per_kg": null,
-   "cheapest_bag": 7.9,
-   "first_seen": "2026-12-03",
-   "previous_per_kg": null,
-   "price_changed_on": null
-  },
-  {
-   "id": "dabov:nespresso-10-70",
-   "roaster_id": "dabov",
-   "roaster": "Dabov (Bulgaria)",
-   "name": "ÐÐ¾Ð»ÑÐ¼Ð±Ð¸Ñ â NespressoÂ® ÑÑÐ²Ð¼ÐµÑÑÐ¸Ð¼Ð¸ ÐÐ°Ð¿ÑÑÐ»Ð¸ (10Ð±Ñ. â 70Ð±Ñ.)",
-   "origin": "Not stated",
-   "region": "",
-   "type": "Single origin",
-   "process": "",
-   "notes": "",
-   "taste": "Not stated",
-   "roast": "Medium",
-   "roast_basis": "Inferred: espresso roast",
-   "url": "https://dabov.coffee/product/kolumbiya-nespresso-savmestimi-kapsuli-10br-70br",
-   "image": "https://dabov.coffee/cdn/img/products/974/kolumbia-nespressor-savmestimi-kapsuli-10br--70br-68909b05a447c.jpeg?width=1920&height=1920&v=1777634307&pad_color=ffffff",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": null,
-     "price": 7.9,
-     "in_stock": true,
-     "per_kg": null
-    }
-   ],
-   "best_per_kg": null,
-   "cheapest_bag": 7.9,
    "first_seen": "2026-12-03",
    "previous_per_kg": null,
    "price_changed_on": null
@@ -15370,36 +15280,6 @@
    "cheapest_bag": 34.77,
    "first_seen": "2026-12-03",
    "previous_per_kg": null,
-   "price_changed_on": null
-  },
-  {
-   "id": "dabov:late-night-decaf",
-   "roaster_id": "dabov",
-   "roaster": "Dabov (Bulgaria)",
-   "name": "ÐÐ¾Ð·Ð¸ - ÑÐ¿ÐµÑÑÐ»ÑÐ¸ ÐºÐ°ÑÐµ - Late Night Decaf",
-   "origin": "Not stated",
-   "region": "",
-   "type": "Decaf",
-   "process": "",
-   "notes": "",
-   "taste": "Not stated",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://dabov.coffee/product/speshalti-kafe-dozi-late-night-decaf",
-   "image": "https://dabov.coffee/cdn/img/products/864/spesalti-kafe-dozi-late-night-decaf--6867e5d4f0250.jpeg?width=1920&height=1920&v=1777634304&pad_color=ffffff",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": null,
-     "price": 7.5,
-     "in_stock": true,
-     "per_kg": null
-    }
-   ],
-   "best_per_kg": null,
-   "cheapest_bag": 7.5,
-   "first_seen": "2026-10-28",
-   "previous_per_kg": 55.75,
    "price_changed_on": null
   }
  ]
