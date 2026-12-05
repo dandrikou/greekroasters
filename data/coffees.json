@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T05:14+00:00",
+ "generated_at": "2026-12-05T13:21+00:00",
  "roasters": [
   {
    "id": "kudu",
@@ -9,7 +9,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-04",
+   "last_checked": "2026-12-05",
    "error": null,
    "coffees": 26,
    "cheapest_per_kg": 31.6,
@@ -23,7 +23,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-04",
+   "last_checked": "2026-12-05",
    "error": null,
    "coffees": 16,
    "cheapest_per_kg": 36.67,
@@ -37,9 +37,9 @@
    "free_shipping_eur": 50,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-04",
+   "last_checked": "2026-12-05",
    "error": null,
-   "coffees": 12,
+   "coffees": 13,
    "cheapest_per_kg": 38.8,
    "median_per_kg": 52.8
   },
@@ -51,7 +51,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-04",
+   "last_checked": "2026-12-05",
    "error": null,
    "coffees": 8,
    "cheapest_per_kg": 34.0,
@@ -65,9 +65,9 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-04",
+   "last_checked": "2026-12-05",
    "error": null,
-   "coffees": 12,
+   "coffees": 13,
    "cheapest_per_kg": 42.48,
    "median_per_kg": 54.0
   },
@@ -79,7 +79,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-04",
+   "last_checked": "2026-12-05",
    "error": null,
    "coffees": 3,
    "cheapest_per_kg": 44.0,
@@ -93,7 +93,7 @@
    "free_shipping_eur": 35,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-04",
+   "last_checked": "2026-12-05",
    "error": null,
    "coffees": 22,
    "cheapest_per_kg": 34.8,
@@ -107,7 +107,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-04",
+   "last_checked": "2026-12-05",
    "error": null,
    "coffees": 18,
    "cheapest_per_kg": 40.0,
@@ -121,7 +121,7 @@
    "free_shipping_eur": 30,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-04",
+   "last_checked": "2026-12-05",
    "error": null,
    "coffees": 23,
    "cheapest_per_kg": 38.0,
@@ -135,7 +135,7 @@
    "free_shipping_eur": 65,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-04",
+   "last_checked": "2026-12-05",
    "error": null,
    "coffees": 10,
    "cheapest_per_kg": 32.0,
@@ -149,9 +149,9 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-04",
+   "last_checked": "2026-12-05",
    "error": null,
-   "coffees": 9,
+   "coffees": 8,
    "cheapest_per_kg": 44.84,
    "median_per_kg": 50.36
   },
@@ -163,7 +163,7 @@
    "free_shipping_eur": 20,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-04",
+   "last_checked": "2026-12-05",
    "error": null,
    "coffees": 19,
    "cheapest_per_kg": 38.42,
@@ -177,7 +177,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-04",
+   "last_checked": "2026-12-05",
    "error": null,
    "coffees": 16,
    "cheapest_per_kg": 33.2,
@@ -205,7 +205,7 @@
    "free_shipping_eur": 35,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-04",
+   "last_checked": "2026-12-05",
    "error": null,
    "coffees": 16,
    "cheapest_per_kg": 46.0,
@@ -219,7 +219,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-04",
+   "last_checked": "2026-12-05",
    "error": null,
    "coffees": 16,
    "cheapest_per_kg": 36.0,
@@ -233,7 +233,7 @@
    "free_shipping_eur": null,
    "note": "Shop API returns errors, so product pages are read instead.",
    "source": "live",
-   "last_checked": "2026-12-04",
+   "last_checked": "2026-12-05",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 28.0,
@@ -247,7 +247,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-04",
+   "last_checked": "2026-12-05",
    "error": null,
    "coffees": 13,
    "cheapest_per_kg": 39.0,
@@ -261,7 +261,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-04",
+   "last_checked": "2026-12-05",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 33.92,
@@ -289,7 +289,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-04",
+   "last_checked": "2026-12-05",
    "error": null,
    "coffees": 9,
    "cheapest_per_kg": 36.0,
@@ -303,7 +303,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-04",
+   "last_checked": "2026-12-05",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 40.0,
@@ -317,7 +317,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-04",
+   "last_checked": "2026-12-05",
    "error": null,
    "coffees": 9,
    "cheapest_per_kg": 47.5,
@@ -331,11 +331,11 @@
    "free_shipping_eur": null,
    "note": "Café shop reselling international roasters (SEY, DAK, Coffee Collective and others).",
    "source": "live",
-   "last_checked": "2026-12-04",
+   "last_checked": "2026-12-05",
    "error": null,
-   "coffees": 13,
+   "coffees": 15,
    "cheapest_per_kg": 55.0,
-   "median_per_kg": 96.0
+   "median_per_kg": 92.0
   },
   {
    "id": "kolektiva",
@@ -345,7 +345,7 @@
    "free_shipping_eur": 50,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-04",
+   "last_checked": "2026-12-05",
    "error": null,
    "coffees": 22,
    "cheapest_per_kg": 34.15,
@@ -359,7 +359,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-04",
+   "last_checked": "2026-12-05",
    "error": null,
    "coffees": 34,
    "cheapest_per_kg": 37.24,
@@ -373,7 +373,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-04",
+   "last_checked": "2026-12-05",
    "error": null,
    "coffees": 17,
    "cheapest_per_kg": 32.52,
@@ -401,7 +401,7 @@
    "free_shipping_eur": null,
    "note": "Drupal shop. Prices are the smallest (250 g) bag.",
    "source": "live",
-   "last_checked": "2026-12-04",
+   "last_checked": "2026-12-05",
    "error": null,
    "coffees": 12,
    "cheapest_per_kg": 25.0,
@@ -443,7 +443,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-04",
+   "last_checked": "2026-12-05",
    "error": null,
    "coffees": 6,
    "cheapest_per_kg": 38.8,
@@ -675,7 +675,7 @@
    "roast": "Not stated",
    "roast_basis": "",
    "url": "https://spiri.gr/shop/kafes-ellinikos-espresso-filtrou/blends/outlaw/",
-   "image": "https://spiri.gr/wp-content/uploads/2024/02/OUTLAW.png",
+   "image": "https://spiri.gr/wp-content/uploads/2024/02/spiri-coffee-roasters.webp",
    "in_stock": true,
    "options": [
     {
@@ -2514,7 +2514,7 @@
    "best_per_kg": 38.8,
    "cheapest_bag": 9.7,
    "first_seen": "2026-10-28",
-   "previous_per_kg": 38.16,
+   "previous_per_kg": 38.8,
    "price_changed_on": "2026-12-04"
   },
   {
@@ -3408,7 +3408,7 @@
    "best_per_kg": 41.6,
    "cheapest_bag": 10.4,
    "first_seen": "2026-10-28",
-   "previous_per_kg": 41.44,
+   "previous_per_kg": 41.6,
    "price_changed_on": "2026-12-04"
   },
   {
@@ -4924,7 +4924,7 @@
    "best_per_kg": 47.6,
    "cheapest_bag": 11.9,
    "first_seen": "2026-10-28",
-   "previous_per_kg": 47.36,
+   "previous_per_kg": 47.6,
    "price_changed_on": "2026-12-04"
   },
   {
@@ -5582,36 +5582,6 @@
    "price_changed_on": null
   },
   {
-   "id": "area51:colombia",
-   "roaster_id": "area51",
-   "roaster": "Area 51",
-   "name": "Colombia",
-   "origin": "Colombia",
-   "region": "",
-   "type": "Single origin",
-   "process": "",
-   "notes": "",
-   "taste": "Not stated",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://area51coffeeroasters.com/προϊοντα/specialty-%ce%ba%ce%b1%cf%86%ce%b5%ce%b4%ce%b5%cf%82/%ce%ba%ce%bf%ce%ba%ce%ba%ce%bf%ce%b9/colombia-%ce%ba%ce%bf%ce%ba%ce%ba%ce%bf%ce%b9-%ce%ba%ce%b1%cf%86%ce%b5-250g/",
-   "image": "https://area51coffeeroasters.com/wp-content/uploads/1-AREA-51-Coffee-Pouch-Top.png",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 12.59,
-     "in_stock": true,
-     "per_kg": 50.36
-    }
-   ],
-   "best_per_kg": 50.36,
-   "cheapest_bag": 12.59,
-   "first_seen": "2026-11-12",
-   "previous_per_kg": 50.36,
-   "price_changed_on": null
-  },
-  {
    "id": "sortie:sortie-blend",
    "roaster_id": "sortie",
    "roaster": "Sortie",
@@ -6016,7 +5986,7 @@
    "best_per_kg": 52.8,
    "cheapest_bag": 13.2,
    "first_seen": "2026-10-28",
-   "previous_per_kg": 52.68,
+   "previous_per_kg": 52.8,
    "price_changed_on": "2026-12-04"
   },
   {
@@ -6046,7 +6016,7 @@
    "best_per_kg": 53.6,
    "cheapest_bag": 13.4,
    "first_seen": "2026-10-28",
-   "previous_per_kg": 53.64,
+   "previous_per_kg": 53.6,
    "price_changed_on": "2026-12-04"
   },
   {
@@ -7454,6 +7424,42 @@
    "price_changed_on": null
   },
   {
+   "id": "sortie:honduras-finca-la-chosa",
+   "roaster_id": "sortie",
+   "roaster": "Sortie",
+   "name": "HONDURAS FINCA LA CHOSA",
+   "origin": "Honduras",
+   "region": "",
+   "type": "Single origin",
+   "process": "",
+   "notes": "Pineapple • Lime • Milk Chocolate • Papaya • Mango • Winey Notes",
+   "taste": "Fruity / floral",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://sortiecoffee.gr/products/honduras-finca-la-chosa",
+   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/uuid_96C94193-AD12-4510-96A0-4A687965E3AC_code_001_library_3_type_1_mode_2_loc_true_cap_true.jpg?v=1796045254&width=480",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 17.0,
+     "in_stock": true,
+     "per_kg": 68.0
+    },
+    {
+     "size_g": 500,
+     "price": 30.6,
+     "in_stock": true,
+     "per_kg": 61.2
+    }
+   ],
+   "best_per_kg": 61.2,
+   "cheapest_bag": 17.0,
+   "first_seen": "2026-12-01",
+   "previous_per_kg": 68.4,
+   "price_changed_on": "2026-12-05"
+  },
+  {
    "id": "kolektiva:trip-to-guatemala-bolsa-de-las-mayas",
    "roaster_id": "kolektiva",
    "roaster": "Roasters Kolektiva",
@@ -7702,7 +7708,7 @@
    "best_per_kg": 62.4,
    "cheapest_bag": 15.6,
    "first_seen": "2026-11-28",
-   "previous_per_kg": 62.36,
+   "previous_per_kg": 62.4,
    "price_changed_on": "2026-12-04"
   },
   {
@@ -7944,6 +7950,36 @@
    "first_seen": "2026-10-29",
    "previous_per_kg": 64.0,
    "price_changed_on": "2026-10-29"
+  },
+  {
+   "id": "foyer:jazz-fruits-ethiopia-dak",
+   "roaster_id": "foyer",
+   "roaster": "Foyer Espresso Bar",
+   "name": "Jazz Fruits Ethiopia - DAK",
+   "origin": "Ethiopia",
+   "region": "",
+   "type": "Single origin",
+   "process": "Natural",
+   "notes": "",
+   "taste": "Not stated",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://www.foyerespressobar.com/shop/p/jazz-fruits-ethiopia-dak",
+   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/35e36322-d469-4cdd-8a1b-006bb622c16b/Jazz-Fruits_Right-Main-Image_1000x1306_r931sn.webp",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 16.0,
+     "in_stock": true,
+     "per_kg": 64.0
+    }
+   ],
+   "best_per_kg": 64.0,
+   "cheapest_bag": 16.0,
+   "first_seen": "2026-12-05",
+   "previous_per_kg": null,
+   "price_changed_on": null
   },
   {
    "id": "dabov:/product/specialty-coffee-honduras-finca-el-puente",
@@ -8924,10 +8960,76 @@
    "price_changed_on": null
   },
   {
-   "id": "sortie:colombia-las-flores-obligon",
+   "id": "foyer:rwanda-the-alchemist-dak",
+   "roaster_id": "foyer",
+   "roaster": "Foyer Espresso Bar",
+   "name": "Rwanda - The Alchemist DAK",
+   "origin": "Rwanda",
+   "region": "",
+   "type": "Single origin",
+   "process": "Natural",
+   "notes": "",
+   "taste": "Not stated",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://www.foyerespressobar.com/shop/p/65mmvamyyaa41br5trni8dvxb7ca2x",
+   "image": "https://static1.squarespace.com/static/5e8dfa499db7b95a5c76529d/5e9385ab72f3495f04f520de/662e4f2565c223704266119c/1796452039913/",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 17.0,
+     "in_stock": true,
+     "per_kg": 68.0
+    }
+   ],
+   "best_per_kg": 68.0,
+   "cheapest_bag": 17.0,
+   "first_seen": "2026-12-05",
+   "previous_per_kg": null,
+   "price_changed_on": null
+  },
+  {
+   "id": "sortie:colombia-finca-penas-blancas",
    "roaster_id": "sortie",
    "roaster": "Sortie",
-   "name": "COLOMBIA LAS FLORES OBLIGON",
+   "name": "COLOMBIA FINCA PENAS BLANCAS",
+   "origin": "Colombia",
+   "region": "",
+   "type": "Single origin",
+   "process": "",
+   "notes": "Starfruit • Yellow fruits • Juicy mouthfeel",
+   "taste": "Fruity / floral",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://sortiecoffee.gr/products/colombia-finca-penas-blancas-caturra",
+   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/colombia_finca_penas_caturra.heic?v=1796408048&width=480",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 19.0,
+     "in_stock": true,
+     "per_kg": 76.0
+    },
+    {
+     "size_g": 500,
+     "price": 34.2,
+     "in_stock": true,
+     "per_kg": 68.4
+    }
+   ],
+   "best_per_kg": 68.4,
+   "cheapest_bag": 19.0,
+   "first_seen": "2026-12-05",
+   "previous_per_kg": null,
+   "price_changed_on": null
+  },
+  {
+   "id": "sortie:colombia-las-flores",
+   "roaster_id": "sortie",
+   "roaster": "Sortie",
+   "name": "COLOMBIA LAS FLORES",
    "origin": "Colombia",
    "region": "",
    "type": "Single origin",
@@ -8955,44 +9057,8 @@
    ],
    "best_per_kg": 68.4,
    "cheapest_bag": 19.0,
-   "first_seen": "2026-12-01",
-   "previous_per_kg": 68.4,
-   "price_changed_on": null
-  },
-  {
-   "id": "sortie:honduras-finca-la-chosa",
-   "roaster_id": "sortie",
-   "roaster": "Sortie",
-   "name": "HONDURAS FINCA LA CHOSA",
-   "origin": "Honduras",
-   "region": "",
-   "type": "Single origin",
-   "process": "",
-   "notes": "Pineapple • Lime • Milk Chocolate • Papaya • Mango • Winey Notes",
-   "taste": "Fruity / floral",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://sortiecoffee.gr/products/honduras-finca-la-chosa",
-   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/uuid_96C94193-AD12-4510-96A0-4A687965E3AC_code_001_library_3_type_1_mode_2_loc_true_cap_true.jpg?v=1796045254&width=480",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 19.0,
-     "in_stock": true,
-     "per_kg": 76.0
-    },
-    {
-     "size_g": 500,
-     "price": 34.2,
-     "in_stock": true,
-     "per_kg": 68.4
-    }
-   ],
-   "best_per_kg": 68.4,
-   "cheapest_bag": 19.0,
-   "first_seen": "2026-12-01",
-   "previous_per_kg": 68.4,
+   "first_seen": "2026-12-05",
+   "previous_per_kg": null,
    "price_changed_on": null
   },
   {
@@ -9765,7 +9831,7 @@
    "best_per_kg": 72.8,
    "cheapest_bag": 18.2,
    "first_seen": "2026-10-28",
-   "previous_per_kg": 72.68,
+   "previous_per_kg": 72.8,
    "price_changed_on": "2026-12-04"
   },
   {
@@ -9915,7 +9981,7 @@
    "best_per_kg": 75.6,
    "cheapest_bag": 18.9,
    "first_seen": "2026-10-28",
-   "previous_per_kg": 72.2,
+   "previous_per_kg": 75.6,
    "price_changed_on": "2026-12-04"
   },
   {
@@ -10042,6 +10108,36 @@
    "cheapest_bag": 19.0,
    "first_seen": "2026-11-01",
    "previous_per_kg": 76.0,
+   "price_changed_on": null
+  },
+  {
+   "id": "foyer:plum-butter-dak",
+   "roaster_id": "foyer",
+   "roaster": "Foyer Espresso Bar",
+   "name": "Plum Butter - DAK",
+   "origin": "Uganda",
+   "region": "",
+   "type": "Single origin",
+   "process": "Natural",
+   "notes": "Cacao, Dark Plum, Grape Cordial",
+   "taste": "Balanced",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://www.foyerespressobar.com/shop/p/plum-butter-dak",
+   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/a21abad5-68c8-445c-8080-41bc2d120e7c/Plum-Butter_Render_Front_89x89-2048x1434.png",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 19.0,
+     "in_stock": true,
+     "per_kg": 76.0
+    }
+   ],
+   "best_per_kg": 76.0,
+   "cheapest_bag": 19.0,
+   "first_seen": "2026-12-05",
+   "previous_per_kg": null,
    "price_changed_on": null
   },
   {
@@ -10243,10 +10339,10 @@
    "price_changed_on": null
   },
   {
-   "id": "sortie:colombia-las-quebraditas-sudan-rume",
+   "id": "sortie:colombia-las-quebraditas",
    "roaster_id": "sortie",
    "roaster": "Sortie",
-   "name": "COLOMBIA LAS QUEBRADITAS SUDAN RUME",
+   "name": "COLOMBIA LAS QUEBRADITAS",
    "origin": "Colombia",
    "region": "",
    "type": "Single origin",
@@ -10256,7 +10352,7 @@
    "roast": "Not stated",
    "roast_basis": "",
    "url": "https://sortiecoffee.gr/products/colombia-las-quebraditas-sudan-rume",
-   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/uuid_5E98D879-A0AE-46CA-AF6A-4ADE0EE7A61B_code_001_library_3_type_1_mode_2_loc_true_cap_true.jpg?v=1796045980&width=480",
+   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/colombia-sudan.jpg_colombia_finca_penas_caturra.heic?v=1796408186&width=480",
    "in_stock": true,
    "options": [
     {
@@ -10274,9 +10370,9 @@
    ],
    "best_per_kg": 79.2,
    "cheapest_bag": 22.0,
-   "first_seen": "2026-12-01",
-   "previous_per_kg": 70.0,
-   "price_changed_on": "2026-12-04"
+   "first_seen": "2026-12-05",
+   "previous_per_kg": null,
+   "price_changed_on": null
   },
   {
    "id": "underdog:indonesia-sarapan",
@@ -10678,6 +10774,36 @@
    "cheapest_bag": 16.0,
    "first_seen": "2026-11-01",
    "previous_per_kg": 80.0,
+   "price_changed_on": null
+  },
+  {
+   "id": "novelty:ethiopia-wubanchi",
+   "roaster_id": "novelty",
+   "roaster": "Novelty Coffee",
+   "name": "Ethiopia - Wubanchi 250g",
+   "origin": "Ethiopia",
+   "region": "",
+   "type": "Single origin",
+   "process": "Anaerobic",
+   "notes": "",
+   "taste": "Not stated",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://noveltycoffee.gr/products/ethiopia-wubanchi-250g",
+   "image": "https://cdn.shopify.com/s/files/1/1001/4169/5321/files/wuba.png?v=1792435287&width=480",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 20.1,
+     "in_stock": true,
+     "per_kg": 80.4
+    }
+   ],
+   "best_per_kg": 80.4,
+   "cheapest_bag": 20.1,
+   "first_seen": "2026-12-05",
+   "previous_per_kg": null,
    "price_changed_on": null
   },
   {
@@ -11109,7 +11235,7 @@
    "best_per_kg": 88.0,
    "cheapest_bag": 22.0,
    "first_seen": "2026-12-04",
-   "previous_per_kg": null,
+   "previous_per_kg": 88.0,
    "price_changed_on": null
   },
   {
@@ -11211,6 +11337,36 @@
    "best_per_kg": 92.0,
    "cheapest_bag": 23.0,
    "first_seen": "2026-12-04",
+   "previous_per_kg": 92.0,
+   "price_changed_on": null
+  },
+  {
+   "id": "foyer:cream-donut-colombia-dak",
+   "roaster_id": "foyer",
+   "roaster": "Foyer Espresso Bar",
+   "name": "Cream Donut Colombia - DAK",
+   "origin": "Colombia",
+   "region": "",
+   "type": "Single origin",
+   "process": "Natural",
+   "notes": "Cherry Filled Doughnut, Chocolate Milk, Vanilla",
+   "taste": "Chocolate / nutty",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://www.foyerespressobar.com/shop/p/cream-donut-colombia-dak",
+   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/28caf594-2c6e-4d17-b18f-7a1451f4e023/Cream-Donut_Render_Front_89x89-2048x1434.png",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 23.0,
+     "in_stock": true,
+     "per_kg": 92.0
+    }
+   ],
+   "best_per_kg": 92.0,
+   "cheapest_bag": 23.0,
+   "first_seen": "2026-12-05",
    "previous_per_kg": null,
    "price_changed_on": null
   },
@@ -11433,7 +11589,7 @@
    "best_per_kg": 95.2,
    "cheapest_bag": 23.8,
    "first_seen": "2026-11-28",
-   "previous_per_kg": 95.16,
+   "previous_per_kg": 95.2,
    "price_changed_on": "2026-12-04"
   },
   {
@@ -11463,7 +11619,7 @@
    "best_per_kg": 96.0,
    "cheapest_bag": 24.0,
    "first_seen": "2026-12-04",
-   "previous_per_kg": null,
+   "previous_per_kg": 96.0,
    "price_changed_on": null
   },
   {
@@ -11493,36 +11649,6 @@
    "best_per_kg": 96.0,
    "cheapest_bag": 24.0,
    "first_seen": "2026-12-04",
-   "previous_per_kg": null,
-   "price_changed_on": null
-  },
-  {
-   "id": "foyer:pillow-talk-colombia-decaf-dak",
-   "roaster_id": "foyer",
-   "roaster": "Foyer Espresso Bar",
-   "name": "Pillow Talk Colombia Decaf - DAK",
-   "origin": "Colombia",
-   "region": "",
-   "type": "Decaf",
-   "process": "",
-   "notes": "Raspberry, Rosemary, Honey",
-   "taste": "Balanced",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://www.foyerespressobar.com/shop/p/pillow-talk-colombia-decaf-dak",
-   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/0709b41f-f883-446f-97e8-171a4b85b9a5/Pillow_Talk_Filter_Front-Main-Image_2048x1434.png",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 24.0,
-     "in_stock": true,
-     "per_kg": 96.0
-    }
-   ],
-   "best_per_kg": 96.0,
-   "cheapest_bag": 24.0,
-   "first_seen": "2026-11-03",
    "previous_per_kg": 96.0,
    "price_changed_on": null
   },
@@ -11554,36 +11680,6 @@
    "cheapest_bag": 19.3,
    "first_seen": "2026-10-28",
    "previous_per_kg": 96.5,
-   "price_changed_on": null
-  },
-  {
-   "id": "foyer:nacimiento-pacas-honduras-tim-wendelboe",
-   "roaster_id": "foyer",
-   "roaster": "Foyer Espresso Bar",
-   "name": "Nacimiento Pacas Honduras - Tim Wendelboe",
-   "origin": "Honduras",
-   "region": "",
-   "type": "Single origin",
-   "process": "Washed",
-   "notes": "Red berries, herbal & chocolate",
-   "taste": "Balanced",
-   "roast": "Light",
-   "roast_basis": "Stated",
-   "url": "https://www.foyerespressobar.com/shop/p/echemo-ethiopia-tim-wendelboe-tn2cc-trjld-fj2m8-rm9ln-dz9xf",
-   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/fafebfb7-2502-44ce-b371-6ffc88bb8065/NacimientoPacasFilter-Webshop.webp",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 24.6,
-     "in_stock": true,
-     "per_kg": 98.4
-    }
-   ],
-   "best_per_kg": 98.4,
-   "cheapest_bag": 24.6,
-   "first_seen": "2026-11-18",
-   "previous_per_kg": 98.4,
    "price_changed_on": null
   },
   {
@@ -11763,7 +11859,7 @@
    "best_per_kg": 100.0,
    "cheapest_bag": 25.0,
    "first_seen": "2026-12-04",
-   "previous_per_kg": null,
+   "previous_per_kg": 100.0,
    "price_changed_on": null
   },
   {
@@ -11891,36 +11987,6 @@
    "first_seen": "2026-10-28",
    "previous_per_kg": 102.83,
    "price_changed_on": "2026-10-28"
-  },
-  {
-   "id": "foyer:loud-bean-bolivia-los-rodriguez",
-   "roaster_id": "foyer",
-   "roaster": "Foyer Espresso Bar",
-   "name": "Loud Bean - Bolivia Los Rodriguez",
-   "origin": "Bolivia",
-   "region": "",
-   "type": "Single origin",
-   "process": "Natural",
-   "notes": "",
-   "taste": "Not stated",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://www.foyerespressobar.com/shop/p/1rxat9etf3j9ulhiozuios6kh8zgle",
-   "image": "https://static1.squarespace.com/static/5e8dfa499db7b95a5c76529d/5e9385ab72f3495f04f520de/6b06c209fb01400e4e7397ee/1795685118557/",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 200,
-     "price": 21.0,
-     "in_stock": true,
-     "per_kg": 105.0
-    }
-   ],
-   "best_per_kg": 105.0,
-   "cheapest_bag": 21.0,
-   "first_seen": "2026-11-25",
-   "previous_per_kg": 105.0,
-   "price_changed_on": null
   },
   {
    "id": "earth:las-quebraditas-sl-28-colombia",
@@ -12219,7 +12285,7 @@
    "best_per_kg": 118.0,
    "cheapest_bag": 29.5,
    "first_seen": "2026-11-28",
-   "previous_per_kg": 117.8,
+   "previous_per_kg": 118.0,
    "price_changed_on": "2026-12-04"
   },
   {
@@ -12718,6 +12784,36 @@
    "cheapest_bag": 28.0,
    "first_seen": "2026-11-18",
    "previous_per_kg": 140.0,
+   "price_changed_on": null
+  },
+  {
+   "id": "foyer:macaron-colombia-dak",
+   "roaster_id": "foyer",
+   "roaster": "Foyer Espresso Bar",
+   "name": "Macaron Colombia - DAK",
+   "origin": "Colombia",
+   "region": "",
+   "type": "Single origin",
+   "process": "Anaerobic",
+   "notes": "Buttercream, Raspberry, Strawberry Jam",
+   "taste": "Balanced",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://www.foyerespressobar.com/shop/p/macaron-colombia-dak",
+   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/9c2a8139-c106-44e6-82fe-c597521c72b2/Macaron_Render_Front_89x89-2048x1434.png",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 200,
+     "price": 28.0,
+     "in_stock": true,
+     "per_kg": 140.0
+    }
+   ],
+   "best_per_kg": 140.0,
+   "cheapest_bag": 28.0,
+   "first_seen": "2026-12-05",
+   "previous_per_kg": null,
    "price_changed_on": null
   },
   {
