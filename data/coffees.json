@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T13:21+00:00",
+ "generated_at": "2026-12-06T13:27+00:00",
  "roasters": [
   {
    "id": "kudu",
@@ -9,7 +9,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-05",
+   "last_checked": "2026-12-06",
    "error": null,
    "coffees": 26,
    "cheapest_per_kg": 31.6,
@@ -23,7 +23,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-05",
+   "last_checked": "2026-12-06",
    "error": null,
    "coffees": 16,
    "cheapest_per_kg": 36.67,
@@ -37,7 +37,7 @@
    "free_shipping_eur": 50,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-05",
+   "last_checked": "2026-12-06",
    "error": null,
    "coffees": 13,
    "cheapest_per_kg": 38.8,
@@ -51,7 +51,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-05",
+   "last_checked": "2026-12-06",
    "error": null,
    "coffees": 8,
    "cheapest_per_kg": 34.0,
@@ -65,7 +65,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-05",
+   "last_checked": "2026-12-06",
    "error": null,
    "coffees": 13,
    "cheapest_per_kg": 42.48,
@@ -79,7 +79,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-05",
+   "last_checked": "2026-12-06",
    "error": null,
    "coffees": 3,
    "cheapest_per_kg": 44.0,
@@ -92,9 +92,9 @@
    "website": "https://www.sambacafe.gr",
    "free_shipping_eur": 35,
    "note": null,
-   "source": "live",
+   "source": "previous",
    "last_checked": "2026-12-05",
-   "error": null,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sambacafe.gr/wp-json/wc/store/v1/products?per_page=100&page=1&category=coffee",
    "coffees": 22,
    "cheapest_per_kg": 34.8,
    "median_per_kg": 68.0
@@ -107,7 +107,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-05",
+   "last_checked": "2026-12-06",
    "error": null,
    "coffees": 18,
    "cheapest_per_kg": 40.0,
@@ -121,7 +121,7 @@
    "free_shipping_eur": 30,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-05",
+   "last_checked": "2026-12-06",
    "error": null,
    "coffees": 23,
    "cheapest_per_kg": 38.0,
@@ -135,7 +135,7 @@
    "free_shipping_eur": 65,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-05",
+   "last_checked": "2026-12-06",
    "error": null,
    "coffees": 10,
    "cheapest_per_kg": 32.0,
@@ -149,7 +149,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-05",
+   "last_checked": "2026-12-06",
    "error": null,
    "coffees": 8,
    "cheapest_per_kg": 44.84,
@@ -163,7 +163,7 @@
    "free_shipping_eur": 20,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-05",
+   "last_checked": "2026-12-06",
    "error": null,
    "coffees": 19,
    "cheapest_per_kg": 38.42,
@@ -177,7 +177,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-05",
+   "last_checked": "2026-12-06",
    "error": null,
    "coffees": 16,
    "cheapest_per_kg": 33.2,
@@ -205,7 +205,7 @@
    "free_shipping_eur": 35,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-05",
+   "last_checked": "2026-12-06",
    "error": null,
    "coffees": 16,
    "cheapest_per_kg": 46.0,
@@ -219,7 +219,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-05",
+   "last_checked": "2026-12-06",
    "error": null,
    "coffees": 16,
    "cheapest_per_kg": 36.0,
@@ -233,7 +233,7 @@
    "free_shipping_eur": null,
    "note": "Shop API returns errors, so product pages are read instead.",
    "source": "live",
-   "last_checked": "2026-12-05",
+   "last_checked": "2026-12-06",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 28.0,
@@ -247,7 +247,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-05",
+   "last_checked": "2026-12-06",
    "error": null,
    "coffees": 13,
    "cheapest_per_kg": 39.0,
@@ -261,7 +261,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-05",
+   "last_checked": "2026-12-06",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 33.92,
@@ -289,7 +289,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-05",
+   "last_checked": "2026-12-06",
    "error": null,
    "coffees": 9,
    "cheapest_per_kg": 36.0,
@@ -303,7 +303,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-05",
+   "last_checked": "2026-12-06",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 40.0,
@@ -317,7 +317,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-05",
+   "last_checked": "2026-12-06",
    "error": null,
    "coffees": 9,
    "cheapest_per_kg": 47.5,
@@ -331,10 +331,10 @@
    "free_shipping_eur": null,
    "note": "Café shop reselling international roasters (SEY, DAK, Coffee Collective and others).",
    "source": "live",
-   "last_checked": "2026-12-05",
+   "last_checked": "2026-12-06",
    "error": null,
-   "coffees": 15,
-   "cheapest_per_kg": 55.0,
+   "coffees": 11,
+   "cheapest_per_kg": 64.0,
    "median_per_kg": 92.0
   },
   {
@@ -345,7 +345,7 @@
    "free_shipping_eur": 50,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-05",
+   "last_checked": "2026-12-06",
    "error": null,
    "coffees": 22,
    "cheapest_per_kg": 34.15,
@@ -359,7 +359,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-05",
+   "last_checked": "2026-12-06",
    "error": null,
    "coffees": 34,
    "cheapest_per_kg": 37.24,
@@ -373,7 +373,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-05",
+   "last_checked": "2026-12-06",
    "error": null,
    "coffees": 17,
    "cheapest_per_kg": 32.52,
@@ -401,7 +401,7 @@
    "free_shipping_eur": null,
    "note": "Drupal shop. Prices are the smallest (250 g) bag.",
    "source": "live",
-   "last_checked": "2026-12-05",
+   "last_checked": "2026-12-06",
    "error": null,
    "coffees": 12,
    "cheapest_per_kg": 25.0,
@@ -443,7 +443,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-05",
+   "last_checked": "2026-12-06",
    "error": null,
    "coffees": 6,
    "cheapest_per_kg": 38.8,
@@ -6248,36 +6248,6 @@
    "price_changed_on": null
   },
   {
-   "id": "foyer:san-miguel-guatemala-loud-bean",
-   "roaster_id": "foyer",
-   "roaster": "Foyer Espresso Bar",
-   "name": "San Miguel Guatemala - Loud Bean",
-   "origin": "Guatemala",
-   "region": "",
-   "type": "Single origin",
-   "process": "Washed",
-   "notes": "",
-   "taste": "Not stated",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://www.foyerespressobar.com/shop/p/san-miguel-guatemala-loud-bean",
-   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/316af5c4-8d41-4eb9-89b4-3114d9811c88/ffda1d6e-5cd5-41c2-a740-009500b26c34-Photoroom.png",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 200,
-     "price": 11.0,
-     "in_stock": true,
-     "per_kg": 55.0
-    }
-   ],
-   "best_per_kg": 55.0,
-   "cheapest_bag": 11.0,
-   "first_seen": "2026-11-03",
-   "previous_per_kg": 55.0,
-   "price_changed_on": null
-  },
-  {
    "id": "dabov:unity",
    "roaster_id": "dabov",
    "roaster": "Dabov (Bulgaria)",
@@ -7456,7 +7426,7 @@
    "best_per_kg": 61.2,
    "cheapest_bag": 17.0,
    "first_seen": "2026-12-01",
-   "previous_per_kg": 68.4,
+   "previous_per_kg": 61.2,
    "price_changed_on": "2026-12-05"
   },
   {
@@ -7978,7 +7948,7 @@
    "best_per_kg": 64.0,
    "cheapest_bag": 16.0,
    "first_seen": "2026-12-05",
-   "previous_per_kg": null,
+   "previous_per_kg": 64.0,
    "price_changed_on": null
   },
   {
@@ -8986,7 +8956,7 @@
    "best_per_kg": 68.0,
    "cheapest_bag": 17.0,
    "first_seen": "2026-12-05",
-   "previous_per_kg": null,
+   "previous_per_kg": 68.0,
    "price_changed_on": null
   },
   {
@@ -9022,7 +8992,7 @@
    "best_per_kg": 68.4,
    "cheapest_bag": 19.0,
    "first_seen": "2026-12-05",
-   "previous_per_kg": null,
+   "previous_per_kg": 68.4,
    "price_changed_on": null
   },
   {
@@ -9058,7 +9028,7 @@
    "best_per_kg": 68.4,
    "cheapest_bag": 19.0,
    "first_seen": "2026-12-05",
-   "previous_per_kg": null,
+   "previous_per_kg": 68.4,
    "price_changed_on": null
   },
   {
@@ -10137,7 +10107,7 @@
    "best_per_kg": 76.0,
    "cheapest_bag": 19.0,
    "first_seen": "2026-12-05",
-   "previous_per_kg": null,
+   "previous_per_kg": 76.0,
    "price_changed_on": null
   },
   {
@@ -10371,7 +10341,7 @@
    "best_per_kg": 79.2,
    "cheapest_bag": 22.0,
    "first_seen": "2026-12-05",
-   "previous_per_kg": null,
+   "previous_per_kg": 79.2,
    "price_changed_on": null
   },
   {
@@ -10803,7 +10773,7 @@
    "best_per_kg": 80.4,
    "cheapest_bag": 20.1,
    "first_seen": "2026-12-05",
-   "previous_per_kg": null,
+   "previous_per_kg": 80.4,
    "price_changed_on": null
   },
   {
@@ -11311,36 +11281,6 @@
    "price_changed_on": null
   },
   {
-   "id": "foyer:ethiopia-halo-beriti-koppi",
-   "roaster_id": "foyer",
-   "roaster": "Foyer Espresso Bar",
-   "name": "Ethiopia Halo Beriti - KOPPI",
-   "origin": "Ethiopia",
-   "region": "",
-   "type": "Single origin",
-   "process": "Anaerobic",
-   "notes": "Yellow plums, Floral, Citrus peel",
-   "taste": "Fruity / floral",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://www.foyerespressobar.com/shop/p/ethiopia-halo-beriti-koppi",
-   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/dec12c9b-df16-48db-97f9-a434dbeb8be4/Ethiopia-HaloBeritibag.webp",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 23.0,
-     "in_stock": true,
-     "per_kg": 92.0
-    }
-   ],
-   "best_per_kg": 92.0,
-   "cheapest_bag": 23.0,
-   "first_seen": "2026-12-04",
-   "previous_per_kg": 92.0,
-   "price_changed_on": null
-  },
-  {
    "id": "foyer:cream-donut-colombia-dak",
    "roaster_id": "foyer",
    "roaster": "Foyer Espresso Bar",
@@ -11367,7 +11307,7 @@
    "best_per_kg": 92.0,
    "cheapest_bag": 23.0,
    "first_seen": "2026-12-05",
-   "previous_per_kg": null,
+   "previous_per_kg": 92.0,
    "price_changed_on": null
   },
   {
@@ -11593,66 +11533,6 @@
    "price_changed_on": "2026-12-04"
   },
   {
-   "id": "foyer:kenya-thiririka-aa-koppi",
-   "roaster_id": "foyer",
-   "roaster": "Foyer Espresso Bar",
-   "name": "Kenya Thiririka AA - KOPPI",
-   "origin": "Kenya",
-   "region": "",
-   "type": "Single origin",
-   "process": "Washed",
-   "notes": "Blackberries, Stone fruit, Sweet citrus",
-   "taste": "Fruity / floral",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://www.foyerespressobar.com/shop/p/kenya-thiririka-aa-koppi",
-   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/a85ecd06-1739-4c54-9253-5a3c9508e708/Kenya-ThiririkaAA.webp",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 24.0,
-     "in_stock": true,
-     "per_kg": 96.0
-    }
-   ],
-   "best_per_kg": 96.0,
-   "cheapest_bag": 24.0,
-   "first_seen": "2026-12-04",
-   "previous_per_kg": 96.0,
-   "price_changed_on": null
-  },
-  {
-   "id": "foyer:costa-rica-monte-copey-el-halcon-cherry-rested-honey-catuai-koppi",
-   "roaster_id": "foyer",
-   "roaster": "Foyer Espresso Bar",
-   "name": "Costa Rica Monte Copey \"El Halcon\" Cherry-rested Honey Catuai - KOPPI",
-   "origin": "Costa Rica",
-   "region": "",
-   "type": "Single origin",
-   "process": "Honey",
-   "notes": "Raspberries, Mango, Lychee",
-   "taste": "Fruity / floral",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://www.foyerespressobar.com/shop/p/costa-rica-monte-copey-el-halcon-cherry-rested-honey-catuai-koppi",
-   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/58bcd44f-6adb-4f4d-803e-cc587824f994/Costa_Rica_-_Monte_Copey_El_Halcon_Cherry-rested_honey_Catuai.webp",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 24.0,
-     "in_stock": true,
-     "per_kg": 96.0
-    }
-   ],
-   "best_per_kg": 96.0,
-   "cheapest_bag": 24.0,
-   "first_seen": "2026-12-04",
-   "previous_per_kg": 96.0,
-   "price_changed_on": null
-  },
-  {
    "id": "kolektiva:trip-to-mexico-sinai-cup-of-excellence-no-3-winner",
    "roaster_id": "kolektiva",
    "roaster": "Roasters Kolektiva",
@@ -11680,6 +11560,36 @@
    "cheapest_bag": 19.3,
    "first_seen": "2026-10-28",
    "previous_per_kg": 96.5,
+   "price_changed_on": null
+  },
+  {
+   "id": "foyer:nacimiento-pacas-honduras-tim-wendelboe",
+   "roaster_id": "foyer",
+   "roaster": "Foyer Espresso Bar",
+   "name": "Nacimiento Pacas Honduras - Tim Wendelboe",
+   "origin": "Honduras",
+   "region": "",
+   "type": "Single origin",
+   "process": "Washed",
+   "notes": "Red berries, herbal & chocolate",
+   "taste": "Balanced",
+   "roast": "Light",
+   "roast_basis": "Stated",
+   "url": "https://www.foyerespressobar.com/shop/p/echemo-ethiopia-tim-wendelboe-tn2cc-trjld-fj2m8-rm9ln-dz9xf",
+   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/fafebfb7-2502-44ce-b371-6ffc88bb8065/NacimientoPacasFilter-Webshop.webp",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 24.6,
+     "in_stock": true,
+     "per_kg": 98.4
+    }
+   ],
+   "best_per_kg": 98.4,
+   "cheapest_bag": 24.6,
+   "first_seen": "2026-12-06",
+   "previous_per_kg": null,
    "price_changed_on": null
   },
   {
@@ -11829,36 +11739,6 @@
    "best_per_kg": 100.0,
    "cheapest_bag": 20.0,
    "first_seen": "2026-10-29",
-   "previous_per_kg": 100.0,
-   "price_changed_on": null
-  },
-  {
-   "id": "foyer:costa-rica-la-lia-red-honey-sl28-koppi",
-   "roaster_id": "foyer",
-   "roaster": "Foyer Espresso Bar",
-   "name": "Costa Rica La Lia Red Honey SL28 - KOPPI",
-   "origin": "Costa Rica",
-   "region": "",
-   "type": "Single origin",
-   "process": "Honey",
-   "notes": "Cranberries, Cherries, Raspberries",
-   "taste": "Fruity / floral",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://www.foyerespressobar.com/shop/p/costa-rica-la-lia-red-honey-sl28-koppi",
-   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/b677a3e5-07b5-42ed-acdb-ca9399d78bf6/CostaRica-LaLiaRedHoneySL28.webp",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 25.0,
-     "in_stock": true,
-     "per_kg": 100.0
-    }
-   ],
-   "best_per_kg": 100.0,
-   "cheapest_bag": 25.0,
-   "first_seen": "2026-12-04",
    "previous_per_kg": 100.0,
    "price_changed_on": null
   },
@@ -12813,7 +12693,7 @@
    "best_per_kg": 140.0,
    "cheapest_bag": 28.0,
    "first_seen": "2026-12-05",
-   "previous_per_kg": null,
+   "previous_per_kg": 140.0,
    "price_changed_on": null
   },
   {
