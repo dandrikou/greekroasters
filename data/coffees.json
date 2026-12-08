@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T15:13+00:00",
+ "generated_at": "2026-12-08T15:33+00:00",
  "roasters": [
   {
    "id": "kudu",
@@ -9,7 +9,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-08",
    "error": null,
    "coffees": 26,
    "cheapest_per_kg": 31.6,
@@ -23,9 +23,9 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-08",
    "error": null,
-   "coffees": 16,
+   "coffees": 14,
    "cheapest_per_kg": 37.69,
    "median_per_kg": 59.62
   },
@@ -37,11 +37,11 @@
    "free_shipping_eur": 50,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-08",
    "error": null,
-   "coffees": 13,
+   "coffees": 14,
    "cheapest_per_kg": 38.8,
-   "median_per_kg": 52.8
+   "median_per_kg": 53.6
   },
   {
    "id": "motiv",
@@ -51,7 +51,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-08",
    "error": null,
    "coffees": 8,
    "cheapest_per_kg": 34.0,
@@ -65,7 +65,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-08",
    "error": null,
    "coffees": 13,
    "cheapest_per_kg": 42.48,
@@ -79,7 +79,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-08",
    "error": null,
    "coffees": 3,
    "cheapest_per_kg": 44.0,
@@ -93,7 +93,7 @@
    "free_shipping_eur": 35,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-08",
    "error": null,
    "coffees": 22,
    "cheapest_per_kg": 34.8,
@@ -107,7 +107,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-08",
    "error": null,
    "coffees": 18,
    "cheapest_per_kg": 40.0,
@@ -121,7 +121,7 @@
    "free_shipping_eur": 30,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-08",
    "error": null,
    "coffees": 23,
    "cheapest_per_kg": 38.0,
@@ -135,7 +135,7 @@
    "free_shipping_eur": 65,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-08",
    "error": null,
    "coffees": 10,
    "cheapest_per_kg": 32.0,
@@ -149,7 +149,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-08",
    "error": null,
    "coffees": 8,
    "cheapest_per_kg": 44.84,
@@ -163,7 +163,7 @@
    "free_shipping_eur": 20,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-08",
    "error": null,
    "coffees": 19,
    "cheapest_per_kg": 38.42,
@@ -177,7 +177,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-08",
    "error": null,
    "coffees": 16,
    "cheapest_per_kg": 33.2,
@@ -205,7 +205,7 @@
    "free_shipping_eur": 35,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-08",
    "error": null,
    "coffees": 16,
    "cheapest_per_kg": 46.0,
@@ -219,7 +219,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-08",
    "error": null,
    "coffees": 16,
    "cheapest_per_kg": 36.0,
@@ -233,7 +233,7 @@
    "free_shipping_eur": null,
    "note": "Shop API returns errors, so product pages are read instead.",
    "source": "live",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-08",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 28.0,
@@ -247,7 +247,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-08",
    "error": null,
    "coffees": 13,
    "cheapest_per_kg": 39.0,
@@ -261,7 +261,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-08",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 33.92,
@@ -289,7 +289,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-08",
    "error": null,
    "coffees": 9,
    "cheapest_per_kg": 36.0,
@@ -303,7 +303,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-08",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 40.0,
@@ -317,7 +317,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-08",
    "error": null,
    "coffees": 9,
    "cheapest_per_kg": 47.5,
@@ -331,11 +331,11 @@
    "free_shipping_eur": null,
    "note": "Café shop reselling international roasters (SEY, DAK, Coffee Collective and others).",
    "source": "live",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-08",
    "error": null,
    "coffees": 11,
    "cheapest_per_kg": 64.0,
-   "median_per_kg": 92.0
+   "median_per_kg": 88.0
   },
   {
    "id": "kolektiva",
@@ -345,7 +345,7 @@
    "free_shipping_eur": 50,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-08",
    "error": null,
    "coffees": 22,
    "cheapest_per_kg": 34.15,
@@ -359,7 +359,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-08",
    "error": null,
    "coffees": 34,
    "cheapest_per_kg": 37.24,
@@ -373,11 +373,11 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-08",
    "error": null,
    "coffees": 17,
    "cheapest_per_kg": 32.52,
-   "median_per_kg": 55.2
+   "median_per_kg": 50.0
   },
   {
    "id": "dabov",
@@ -401,7 +401,7 @@
    "free_shipping_eur": null,
    "note": "Drupal shop. Prices are the smallest (250 g) bag.",
    "source": "live",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-08",
    "error": null,
    "coffees": 12,
    "cheapest_per_kg": 25.0,
@@ -443,7 +443,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-08",
    "error": null,
    "coffees": 6,
    "cheapest_per_kg": 38.8,
@@ -2030,36 +2030,6 @@
    "cheapest_bag": 9.8,
    "first_seen": "2026-10-28",
    "previous_per_kg": 36.3,
-   "price_changed_on": null
-  },
-  {
-   "id": "earth:don-pilo-guatemala",
-   "roaster_id": "earth",
-   "roaster": "Earth Coffee",
-   "name": "Don Pilo, Guatemala",
-   "origin": "Guatemala",
-   "region": "Huehuetenango",
-   "type": "Single origin",
-   "process": "Washed",
-   "notes": "floral, blueberry, milk chocolate",
-   "taste": "Fruity / floral",
-   "roast": "Light or Medium",
-   "roast_basis": "Omni roast or you choose",
-   "url": "https://www.earthcoffeeco.shop/products/don-pilo-guatemala",
-   "image": "https://cdn.shopify.com/s/files/1/0760/3945/5054/files/EarthCoffeeBag250_C.png?v=1781821234&width=480",
-   "in_stock": false,
-   "options": [
-    {
-     "size_g": 270,
-     "price": 9.9,
-     "in_stock": false,
-     "per_kg": 36.67
-    }
-   ],
-   "best_per_kg": 36.67,
-   "cheapest_bag": 9.9,
-   "first_seen": "2026-10-28",
-   "previous_per_kg": 36.67,
    "price_changed_on": null
   },
   {
@@ -4054,36 +4024,6 @@
    "price_changed_on": null
   },
   {
-   "id": "earth:granada-guatemala",
-   "roaster_id": "earth",
-   "roaster": "Earth Coffee",
-   "name": "Granada, Guatemala",
-   "origin": "Guatemala",
-   "region": "",
-   "type": "Single origin",
-   "process": "Natural",
-   "notes": "",
-   "taste": "Not stated",
-   "roast": "Light or Medium",
-   "roast_basis": "Omni roast or you choose",
-   "url": "https://www.earthcoffeeco.shop/products/granada-guatemala",
-   "image": "https://cdn.shopify.com/s/files/1/0760/3945/5054/files/Earth.Bag.250.C.png?v=1781880150&width=480",
-   "in_stock": false,
-   "options": [
-    {
-     "size_g": 270,
-     "price": 11.9,
-     "in_stock": false,
-     "per_kg": 44.07
-    }
-   ],
-   "best_per_kg": 44.07,
-   "cheapest_bag": 11.9,
-   "first_seen": "2026-10-28",
-   "previous_per_kg": 44.07,
-   "price_changed_on": null
-  },
-  {
    "id": "taresso:colombia-decaf",
    "roaster_id": "taresso",
    "roaster": "Taresso",
@@ -5489,6 +5429,36 @@
    "cheapest_bag": 12.5,
    "first_seen": "2026-10-28",
    "previous_per_kg": 50.0,
+   "price_changed_on": null
+  },
+  {
+   "id": "mokka:κολομβ-α-colombia-san-vicente-caturra-washed",
+   "roaster_id": "mokka",
+   "roaster": "Mokka",
+   "name": "Κολομβία - Colombia - San Vicente - Caturra - Washed",
+   "origin": "Colombia",
+   "region": "",
+   "type": "Single origin",
+   "process": "Washed",
+   "notes": "",
+   "taste": "Not stated",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://mokka.coffee/en/p/%ce%ba%ce%bf%ce%bb%ce%bf%ce%bc%ce%b2%ce%af%ce%b1-colombia-san-vicente-caturra-washed/",
+   "image": "https://mokka.coffee/wp-content/uploads/2026/12/Colombia-San_Vicente-Caturra-Washed.png",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 12.5,
+     "in_stock": true,
+     "per_kg": 50.0
+    }
+   ],
+   "best_per_kg": 50.0,
+   "cheapest_bag": 12.5,
+   "first_seen": "2026-12-08",
+   "previous_per_kg": null,
    "price_changed_on": null
   },
   {
@@ -9985,36 +9955,6 @@
    "price_changed_on": null
   },
   {
-   "id": "mokka:αιθιοπ-α-ethiopia-yirgacheffe-gr1-beautiful-series-red",
-   "roaster_id": "mokka",
-   "roaster": "Mokka",
-   "name": "Αιθιοπία - Ethiopia - Yirgacheffe Gr1 - Beautiful Series Red",
-   "origin": "Ethiopia",
-   "region": "",
-   "type": "Single origin",
-   "process": "",
-   "notes": "",
-   "taste": "Not stated",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://mokka.coffee/en/p/%ce%b1%ce%b9%ce%b8%ce%b9%ce%bf%cf%80%ce%af%ce%b1-ethiopia-yirgacheffe-gr1-beautiful-series-red/",
-   "image": "https://mokka.coffee/wp-content/uploads/2026/10/Ethiopia-Helena_Georgalis-Ethiopia_Yirgacheffe_GR1_Beautiful_Series-Red.png",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 18.9,
-     "in_stock": true,
-     "per_kg": 75.6
-    }
-   ],
-   "best_per_kg": 75.6,
-   "cheapest_bag": 18.9,
-   "first_seen": "2026-10-28",
-   "previous_per_kg": 75.6,
-   "price_changed_on": null
-  },
-  {
    "id": "sortie:rwanda-ab-coproca",
    "roaster_id": "sortie",
    "roaster": "Sortie",
@@ -11059,36 +10999,6 @@
    "price_changed_on": null
   },
   {
-   "id": "earth:gaharo-hill-burundi",
-   "roaster_id": "earth",
-   "roaster": "Earth Coffee",
-   "name": "Gaharo Hill, Burundi",
-   "origin": "Burundi",
-   "region": "Kayanza",
-   "type": "Single origin",
-   "process": "Natural",
-   "notes": "",
-   "taste": "Not stated",
-   "roast": "Light or Medium",
-   "roast_basis": "Omni roast or you choose",
-   "url": "https://www.earthcoffeeco.shop/products/gaharo-hill",
-   "image": "https://cdn.shopify.com/s/files/1/0760/3945/5054/files/Earth.Bag.250.C.png?v=1781880150&width=480",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 21.7,
-     "in_stock": true,
-     "per_kg": 86.8
-    }
-   ],
-   "best_per_kg": 86.8,
-   "cheapest_bag": 21.7,
-   "first_seen": "2026-10-28",
-   "previous_per_kg": 86.8,
-   "price_changed_on": null
-  },
-  {
    "id": "handpickers:papayo-jungle-colombia",
    "roaster_id": "handpickers",
    "roaster": "Handpickers",
@@ -11295,12 +11205,12 @@
    "roast_basis": "",
    "url": "https://www.foyerespressobar.com/shop/p/cream-donut-colombia-dak",
    "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/28caf594-2c6e-4d17-b18f-7a1451f4e023/Cream-Donut_Render_Front_89x89-2048x1434.png",
-   "in_stock": true,
+   "in_stock": false,
    "options": [
     {
      "size_g": 250,
      "price": 23.0,
-     "in_stock": true,
+     "in_stock": false,
      "per_kg": 92.0
     }
    ],
@@ -11473,6 +11383,36 @@
    "price_changed_on": null
   },
   {
+   "id": "earth:gaharo-hill-burundi",
+   "roaster_id": "earth",
+   "roaster": "Earth Coffee",
+   "name": "Gaharo Hill, Burundi",
+   "origin": "Burundi",
+   "region": "Kayanza",
+   "type": "Single origin",
+   "process": "Natural",
+   "notes": "",
+   "taste": "Not stated",
+   "roast": "Light or Medium",
+   "roast_basis": "Omni roast or you choose",
+   "url": "https://www.earthcoffeeco.shop/products/gaharo-hill",
+   "image": "https://cdn.shopify.com/s/files/1/0760/3945/5054/files/Earth.Bag.250.C.png?v=1781880150&width=480",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 23.7,
+     "in_stock": true,
+     "per_kg": 94.8
+    }
+   ],
+   "best_per_kg": 94.8,
+   "cheapest_bag": 23.7,
+   "first_seen": "2026-10-28",
+   "previous_per_kg": 86.8,
+   "price_changed_on": "2026-12-08"
+  },
+  {
    "id": "conte:apple-explosion",
    "roaster_id": "conte",
    "roaster": "Conte",
@@ -11620,6 +11560,36 @@
    "cheapest_bag": 24.6,
    "first_seen": "2026-11-18",
    "previous_per_kg": 98.4,
+   "price_changed_on": null
+  },
+  {
+   "id": "novelty:colombia-el-paraiso",
+   "roaster_id": "novelty",
+   "roaster": "Novelty Coffee",
+   "name": "Colombia - El Paraiso 250g",
+   "origin": "Colombia",
+   "region": "",
+   "type": "Single origin",
+   "process": "Washed",
+   "notes": "",
+   "taste": "Not stated",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://noveltycoffee.gr/products/colombia-el-paraiso-250g",
+   "image": "https://cdn.shopify.com/s/files/1/1001/4169/5321/files/Colombia-ElParaiso.png?v=1795784725&width=480",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 24.7,
+     "in_stock": true,
+     "per_kg": 98.8
+    }
+   ],
+   "best_per_kg": 98.8,
+   "cheapest_bag": 24.7,
+   "first_seen": "2026-12-08",
+   "previous_per_kg": null,
    "price_changed_on": null
   },
   {
