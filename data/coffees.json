@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T17:57+00:00",
+ "generated_at": "2026-12-10T19:40+00:00",
  "roasters": [
   {
    "id": "kudu",
@@ -9,7 +9,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "error": null,
    "coffees": 26,
    "cheapest_per_kg": 31.6,
@@ -23,7 +23,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 37.69,
@@ -37,7 +37,7 @@
    "free_shipping_eur": 50,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 38.8,
@@ -51,7 +51,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "error": null,
    "coffees": 8,
    "cheapest_per_kg": 34.0,
@@ -65,7 +65,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "error": null,
    "coffees": 13,
    "cheapest_per_kg": 42.48,
@@ -79,7 +79,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "error": null,
    "coffees": 3,
    "cheapest_per_kg": 44.0,
@@ -93,7 +93,7 @@
    "free_shipping_eur": 35,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "error": null,
    "coffees": 22,
    "cheapest_per_kg": 34.8,
@@ -107,7 +107,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "error": null,
    "coffees": 18,
    "cheapest_per_kg": 40.0,
@@ -121,7 +121,7 @@
    "free_shipping_eur": 30,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "error": null,
    "coffees": 28,
    "cheapest_per_kg": 38.0,
@@ -135,7 +135,7 @@
    "free_shipping_eur": 65,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "error": null,
    "coffees": 10,
    "cheapest_per_kg": 32.0,
@@ -149,7 +149,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "error": null,
    "coffees": 8,
    "cheapest_per_kg": 44.84,
@@ -163,7 +163,7 @@
    "free_shipping_eur": 20,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "error": null,
    "coffees": 19,
    "cheapest_per_kg": 38.42,
@@ -177,11 +177,11 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "error": null,
-   "coffees": 16,
+   "coffees": 17,
    "cheapest_per_kg": 33.2,
-   "median_per_kg": 46.45
+   "median_per_kg": 44.65
   },
   {
    "id": "omsom",
@@ -205,11 +205,11 @@
    "free_shipping_eur": 35,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "error": null,
    "coffees": 15,
    "cheapest_per_kg": 46.0,
-   "median_per_kg": 70.0
+   "median_per_kg": 82.5
   },
   {
    "id": "cafeistas",
@@ -219,9 +219,9 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "error": null,
-   "coffees": 16,
+   "coffees": 17,
    "cheapest_per_kg": 36.0,
    "median_per_kg": 50.0
   },
@@ -233,7 +233,7 @@
    "free_shipping_eur": null,
    "note": "Shop API returns errors, so product pages are read instead.",
    "source": "live",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 28.0,
@@ -247,7 +247,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "error": null,
    "coffees": 13,
    "cheapest_per_kg": 39.0,
@@ -261,7 +261,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 33.92,
@@ -289,7 +289,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "error": null,
    "coffees": 9,
    "cheapest_per_kg": 36.0,
@@ -303,7 +303,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "error": null,
    "coffees": 15,
    "cheapest_per_kg": 40.0,
@@ -317,7 +317,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "error": null,
    "coffees": 9,
    "cheapest_per_kg": 47.5,
@@ -331,9 +331,9 @@
    "free_shipping_eur": null,
    "note": "Café shop reselling international roasters (SEY, DAK, Coffee Collective and others).",
    "source": "live",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "error": null,
-   "coffees": 10,
+   "coffees": 7,
    "cheapest_per_kg": 64.0,
    "median_per_kg": 88.0
   },
@@ -345,7 +345,7 @@
    "free_shipping_eur": 50,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "error": null,
    "coffees": 22,
    "cheapest_per_kg": 34.15,
@@ -359,7 +359,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "error": null,
    "coffees": 34,
    "cheapest_per_kg": 37.24,
@@ -373,7 +373,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "error": null,
    "coffees": 17,
    "cheapest_per_kg": 32.52,
@@ -401,7 +401,7 @@
    "free_shipping_eur": null,
    "note": "Drupal shop. Prices are the smallest (250 g) bag.",
    "source": "live",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "error": null,
    "coffees": 12,
    "cheapest_per_kg": 25.0,
@@ -443,7 +443,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "error": null,
    "coffees": 6,
    "cheapest_per_kg": 38.8,
@@ -896,19 +896,19 @@
    "price_changed_on": null
   },
   {
-   "id": "spinos:colombia",
+   "id": "spinos:nicaragua-finca-mierisch-el-limoncillo",
    "roaster_id": "spinos",
    "roaster": "Spinos",
-   "name": "Colombia",
-   "origin": "Colombia",
+   "name": "Nicaragua FINCA Mierisch El Limoncillo",
+   "origin": "Nicaragua",
    "region": "",
    "type": "Single origin",
-   "process": "Washed",
+   "process": "",
    "notes": "",
    "taste": "Not stated",
    "roast": "Not stated",
    "roast_basis": "",
-   "url": "https://www.spinos.coffee/products/kafes/colombia",
+   "url": "https://www.spinos.coffee/products/kafes/nicaragua-finca-mierisch-el-limoncillo",
    "image": "https://www.spinos.coffee/sites/default/files/2021-11/spinos-coffee.png",
    "in_stock": true,
    "options": [
@@ -938,19 +938,19 @@
    "price_changed_on": null
   },
   {
-   "id": "spinos:nicaragua-finca-mierisch-el-limoncillo",
+   "id": "spinos:colombia",
    "roaster_id": "spinos",
    "roaster": "Spinos",
-   "name": "Nicaragua FINCA Mierisch El Limoncillo",
-   "origin": "Nicaragua",
+   "name": "Colombia",
+   "origin": "Colombia",
    "region": "",
    "type": "Single origin",
-   "process": "",
+   "process": "Washed",
    "notes": "",
    "taste": "Not stated",
    "roast": "Not stated",
    "roast_basis": "",
-   "url": "https://www.spinos.coffee/products/kafes/nicaragua-finca-mierisch-el-limoncillo",
+   "url": "https://www.spinos.coffee/products/kafes/colombia",
    "image": "https://www.spinos.coffee/sites/default/files/2021-11/spinos-coffee.png",
    "in_stock": true,
    "options": [
@@ -1492,6 +1492,42 @@
    "cheapest_bag": 9.1,
    "first_seen": "2026-10-28",
    "previous_per_kg": 33.2,
+   "price_changed_on": null
+  },
+  {
+   "id": "roosters:no-73-xmas-blend-limited-edition",
+   "roaster_id": "roosters",
+   "roaster": "The Roosters",
+   "name": "No 73 – Xmas Blend (Limited Edition)",
+   "origin": "Blend",
+   "region": "",
+   "type": "Blend",
+   "process": "Washed",
+   "notes": "Chocolate, dried berries, orange zest, cinnamon, syrupy vanilla",
+   "taste": "Balanced",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://theroosters.gr/product/no-73-xmas-blend-limited-edition/",
+   "image": "https://theroosters.gr/wp-content/uploads/2024/10/4-2.png",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 9.2,
+     "in_stock": true,
+     "per_kg": 36.8
+    },
+    {
+     "size_g": 1000,
+     "price": 33.3,
+     "in_stock": true,
+     "per_kg": 33.3
+    }
+   ],
+   "best_per_kg": 33.3,
+   "cheapest_bag": 9.2,
+   "first_seen": "2026-12-10",
+   "previous_per_kg": null,
    "price_changed_on": null
   },
   {
@@ -5156,6 +5192,36 @@
    "price_changed_on": "2026-12-01"
   },
   {
+   "id": "cafeistas:finca-frailes-costa-rica",
+   "roaster_id": "cafeistas",
+   "roaster": "Cafeistas",
+   "name": "finca frailes – costa rica – 250g – coffee",
+   "origin": "Costa Rica",
+   "region": "",
+   "type": "Single origin",
+   "process": "Anaerobic",
+   "notes": "",
+   "taste": "Not stated",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://cafeistas.com/en/product/finca-frailes-costa-rica-250g-coffee/",
+   "image": "https://cafeistas.com/wp-content/uploads/2026/11/COSTA-RICA-FINCA-FRAILES-BASIC-NEW-300x300.png",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 12.5,
+     "in_stock": true,
+     "per_kg": 50.0
+    }
+   ],
+   "best_per_kg": 50.0,
+   "cheapest_bag": 12.5,
+   "first_seen": "2026-12-10",
+   "previous_per_kg": null,
+   "price_changed_on": null
+  },
+  {
    "id": "cafeistas:karimikui-kenya",
    "roaster_id": "cafeistas",
    "roaster": "Cafeistas",
@@ -7060,7 +7126,7 @@
    "best_per_kg": 60.0,
    "cheapest_bag": 15.0,
    "first_seen": "2026-12-09",
-   "previous_per_kg": null,
+   "previous_per_kg": 60.0,
    "price_changed_on": null
   },
   {
@@ -7090,7 +7156,7 @@
    "best_per_kg": 60.0,
    "cheapest_bag": 15.0,
    "first_seen": "2026-12-09",
-   "previous_per_kg": null,
+   "previous_per_kg": 60.0,
    "price_changed_on": null
   },
   {
@@ -7120,7 +7186,7 @@
    "best_per_kg": 60.0,
    "cheapest_bag": 15.0,
    "first_seen": "2026-12-09",
-   "previous_per_kg": null,
+   "previous_per_kg": 60.0,
    "price_changed_on": null
   },
   {
@@ -7150,7 +7216,7 @@
    "best_per_kg": 60.0,
    "cheapest_bag": 15.0,
    "first_seen": "2026-12-09",
-   "previous_per_kg": null,
+   "previous_per_kg": 60.0,
    "price_changed_on": null
   },
   {
@@ -7180,7 +7246,7 @@
    "best_per_kg": 60.0,
    "cheapest_bag": 15.0,
    "first_seen": "2026-12-09",
-   "previous_per_kg": null,
+   "previous_per_kg": 60.0,
    "price_changed_on": null
   },
   {
@@ -10141,66 +10207,6 @@
    "price_changed_on": null
   },
   {
-   "id": "foyer:plum-butter-dak",
-   "roaster_id": "foyer",
-   "roaster": "Foyer Espresso Bar",
-   "name": "Plum Butter - DAK",
-   "origin": "Uganda",
-   "region": "",
-   "type": "Single origin",
-   "process": "Natural",
-   "notes": "Cacao, Dark Plum, Grape Cordial",
-   "taste": "Balanced",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://www.foyerespressobar.com/shop/p/plum-butter-dak",
-   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/a21abad5-68c8-445c-8080-41bc2d120e7c/Plum-Butter_Render_Front_89x89-2048x1434.png",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 19.0,
-     "in_stock": true,
-     "per_kg": 76.0
-    }
-   ],
-   "best_per_kg": 76.0,
-   "cheapest_bag": 19.0,
-   "first_seen": "2026-12-05",
-   "previous_per_kg": 76.0,
-   "price_changed_on": null
-  },
-  {
-   "id": "foyer:ethiopia-lemon-spritz-dak",
-   "roaster_id": "foyer",
-   "roaster": "Foyer Espresso Bar",
-   "name": "Ethiopia Lemon Spritz - DAK",
-   "origin": "Ethiopia",
-   "region": "",
-   "type": "Single origin",
-   "process": "Washed",
-   "notes": "",
-   "taste": "Not stated",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://www.foyerespressobar.com/shop/p/ethiopia-lemon-spritz-dak",
-   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/fa6b651c-bdd9-4011-9afb-c9e42de7bd44/a8798afa-7c8a-4750-8089-1de0c5ab3c81.png",
-   "in_stock": false,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 19.0,
-     "in_stock": false,
-     "per_kg": 76.0
-    }
-   ],
-   "best_per_kg": 76.0,
-   "cheapest_bag": 19.0,
-   "first_seen": "2026-11-01",
-   "previous_per_kg": 76.0,
-   "price_changed_on": null
-  },
-  {
    "id": "handpickers:rocket-flower-colombia",
    "roaster_id": "handpickers",
    "roaster": "Handpickers",
@@ -10851,12 +10857,12 @@
    "roast_basis": "",
    "url": "https://www.contecoffeeroasters.com/en/coffeeshop/espresso-en/the-christmas-roast-2/",
    "image": "https://www.contecoffeeroasters.com/wp-content/uploads/2026/11/IMG_9178-1-600x600.jpeg",
-   "in_stock": false,
+   "in_stock": true,
    "options": [
     {
      "size_g": 200,
      "price": 16.5,
-     "in_stock": false,
+     "in_stock": true,
      "per_kg": 82.5
     }
    ],
@@ -11311,36 +11317,6 @@
    "price_changed_on": null
   },
   {
-   "id": "foyer:cream-donut-colombia-dak",
-   "roaster_id": "foyer",
-   "roaster": "Foyer Espresso Bar",
-   "name": "Cream Donut Colombia - DAK",
-   "origin": "Colombia",
-   "region": "",
-   "type": "Single origin",
-   "process": "Natural",
-   "notes": "Cherry Filled Doughnut, Chocolate Milk, Vanilla",
-   "taste": "Chocolate / nutty",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://www.foyerespressobar.com/shop/p/cream-donut-colombia-dak",
-   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/28caf594-2c6e-4d17-b18f-7a1451f4e023/Cream-Donut_Render_Front_89x89-2048x1434.png",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 23.0,
-     "in_stock": true,
-     "per_kg": 92.0
-    }
-   ],
-   "best_per_kg": 92.0,
-   "cheapest_bag": 23.0,
-   "first_seen": "2026-12-05",
-   "previous_per_kg": 92.0,
-   "price_changed_on": null
-  },
-  {
    "id": "taresso:guatemala-sydra-finca-la-hermosa",
    "roaster_id": "taresso",
    "roaster": "Taresso",
@@ -11414,7 +11390,7 @@
    "roast": "Not stated",
    "roast_basis": "",
    "url": "https://www.contecoffeeroasters.com/en/coffeeshop/origins-en/rocket-flower-2/",
-   "image": "https://www.contecoffeeroasters.com/wp-content/uploads/2026/09/Copia-de-WhatsApp-Image-2024-07-18-at-6.17.07-PM-1-1-600x600.jpeg",
+   "image": "https://www.contecoffeeroasters.com/wp-content/uploads/2026/09/IMG_2388-600x600.jpeg",
    "in_stock": true,
    "options": [
     {
@@ -11829,7 +11805,7 @@
    "best_per_kg": 100.0,
    "cheapest_bag": 25.0,
    "first_seen": "2026-12-09",
-   "previous_per_kg": null,
+   "previous_per_kg": 100.0,
    "price_changed_on": null
   },
   {
