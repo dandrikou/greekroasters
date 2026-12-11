@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:40+00:00",
+ "generated_at": "2026-12-11T20:53+00:00",
  "roasters": [
   {
    "id": "kudu",
@@ -9,7 +9,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-11",
    "error": null,
    "coffees": 26,
    "cheapest_per_kg": 31.6,
@@ -23,11 +23,11 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-11",
    "error": null,
-   "coffees": 14,
+   "coffees": 15,
    "cheapest_per_kg": 37.69,
-   "median_per_kg": 59.62
+   "median_per_kg": 62.59
   },
   {
    "id": "novelty",
@@ -37,7 +37,7 @@
    "free_shipping_eur": 50,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-11",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 38.8,
@@ -51,7 +51,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-11",
    "error": null,
    "coffees": 8,
    "cheapest_per_kg": 34.0,
@@ -65,7 +65,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-11",
    "error": null,
    "coffees": 13,
    "cheapest_per_kg": 42.48,
@@ -79,7 +79,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-11",
    "error": null,
    "coffees": 3,
    "cheapest_per_kg": 44.0,
@@ -93,7 +93,7 @@
    "free_shipping_eur": 35,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-11",
    "error": null,
    "coffees": 22,
    "cheapest_per_kg": 34.8,
@@ -107,7 +107,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-11",
    "error": null,
    "coffees": 18,
    "cheapest_per_kg": 40.0,
@@ -121,7 +121,7 @@
    "free_shipping_eur": 30,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-11",
    "error": null,
    "coffees": 28,
    "cheapest_per_kg": 38.0,
@@ -135,7 +135,7 @@
    "free_shipping_eur": 65,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-11",
    "error": null,
    "coffees": 10,
    "cheapest_per_kg": 32.0,
@@ -149,7 +149,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-11",
    "error": null,
    "coffees": 8,
    "cheapest_per_kg": 44.84,
@@ -163,7 +163,7 @@
    "free_shipping_eur": 20,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-11",
    "error": null,
    "coffees": 19,
    "cheapest_per_kg": 38.42,
@@ -177,7 +177,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-11",
    "error": null,
    "coffees": 17,
    "cheapest_per_kg": 33.2,
@@ -205,11 +205,11 @@
    "free_shipping_eur": 35,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-11",
    "error": null,
-   "coffees": 15,
+   "coffees": 16,
    "cheapest_per_kg": 46.0,
-   "median_per_kg": 82.5
+   "median_per_kg": 70.0
   },
   {
    "id": "cafeistas",
@@ -219,7 +219,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-11",
    "error": null,
    "coffees": 17,
    "cheapest_per_kg": 36.0,
@@ -233,7 +233,7 @@
    "free_shipping_eur": null,
    "note": "Shop API returns errors, so product pages are read instead.",
    "source": "live",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-11",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 28.0,
@@ -247,10 +247,10 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-11",
    "error": null,
-   "coffees": 13,
-   "cheapest_per_kg": 39.0,
+   "coffees": 14,
+   "cheapest_per_kg": 35.0,
    "median_per_kg": 64.0
   },
   {
@@ -261,7 +261,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-11",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 33.92,
@@ -289,7 +289,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-11",
    "error": null,
    "coffees": 9,
    "cheapest_per_kg": 36.0,
@@ -303,7 +303,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-11",
    "error": null,
    "coffees": 15,
    "cheapest_per_kg": 40.0,
@@ -317,7 +317,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-11",
    "error": null,
    "coffees": 9,
    "cheapest_per_kg": 47.5,
@@ -331,7 +331,7 @@
    "free_shipping_eur": null,
    "note": "Café shop reselling international roasters (SEY, DAK, Coffee Collective and others).",
    "source": "live",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-11",
    "error": null,
    "coffees": 7,
    "cheapest_per_kg": 64.0,
@@ -345,9 +345,9 @@
    "free_shipping_eur": 50,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-11",
    "error": null,
-   "coffees": 22,
+   "coffees": 24,
    "cheapest_per_kg": 34.15,
    "median_per_kg": 61.6
   },
@@ -359,7 +359,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-11",
    "error": null,
    "coffees": 34,
    "cheapest_per_kg": 37.24,
@@ -373,7 +373,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-11",
    "error": null,
    "coffees": 17,
    "cheapest_per_kg": 32.52,
@@ -401,7 +401,7 @@
    "free_shipping_eur": null,
    "note": "Drupal shop. Prices are the smallest (250 g) bag.",
    "source": "live",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-11",
    "error": null,
    "coffees": 12,
    "cheapest_per_kg": 25.0,
@@ -443,7 +443,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-11",
    "error": null,
    "coffees": 6,
    "cheapest_per_kg": 38.8,
@@ -1527,7 +1527,7 @@
    "best_per_kg": 33.3,
    "cheapest_bag": 9.2,
    "first_seen": "2026-12-10",
-   "previous_per_kg": null,
+   "previous_per_kg": 33.3,
    "price_changed_on": null
   },
   {
@@ -1859,6 +1859,72 @@
    "first_seen": "2026-10-28",
    "previous_per_kg": 34.8,
    "price_changed_on": null
+  },
+  {
+   "id": "monogram:oikos-manolikakis-signature-blend",
+   "roaster_id": "monogram",
+   "roaster": "Monogram Roasters",
+   "name": "Oikos MANOLIKAKIS Signature Blend",
+   "origin": "Blend",
+   "region": "",
+   "type": "Blend",
+   "process": "",
+   "notes": "",
+   "taste": "Not stated",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://www.monogramroasters.gr/product/manolikakis-signature-blend/",
+   "image": "https://www.monogramroasters.gr/wp-content/uploads/2025/12/espresso_signatureBlend0326-600x600.png",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 1000,
+     "price": 35.0,
+     "in_stock": true,
+     "per_kg": 35.0
+    }
+   ],
+   "best_per_kg": 35.0,
+   "cheapest_bag": 35.0,
+   "first_seen": "2026-12-11",
+   "previous_per_kg": null,
+   "price_changed_on": null
+  },
+  {
+   "id": "monogram:acma-bucaramanga-colombia",
+   "roaster_id": "monogram",
+   "roaster": "Monogram Roasters",
+   "name": "ACMA Bucaramanga, Colombia",
+   "origin": "Colombia",
+   "region": "",
+   "type": "Single origin",
+   "process": "Washed",
+   "notes": "Brown sugar, Butter, Citrus",
+   "taste": "Chocolate / nutty",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://www.monogramroasters.gr/product/acma-bucaramanga-colombia/",
+   "image": "https://www.monogramroasters.gr/wp-content/uploads/2023/03/ACMA1-600x600.jpg",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 10.0,
+     "in_stock": true,
+     "per_kg": 40.0
+    },
+    {
+     "size_g": 1000,
+     "price": 35.0,
+     "in_stock": true,
+     "per_kg": 35.0
+    }
+   ],
+   "best_per_kg": 35.0,
+   "cheapest_bag": 10.0,
+   "first_seen": "2026-10-29",
+   "previous_per_kg": 39.0,
+   "price_changed_on": "2026-12-11"
   },
   {
    "id": "spiri:decaf-colombia-tumbaga",
@@ -2656,42 +2722,6 @@
    "price_changed_on": null
   },
   {
-   "id": "monogram:acma-bucaramanga-colombia",
-   "roaster_id": "monogram",
-   "roaster": "Monogram Roasters",
-   "name": "ACMA Bucaramanga, Colombia",
-   "origin": "Colombia",
-   "region": "",
-   "type": "Single origin",
-   "process": "Washed",
-   "notes": "Brown sugar, Butter, Citrus",
-   "taste": "Chocolate / nutty",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://www.monogramroasters.gr/product/acma-bucaramanga-colombia/",
-   "image": "https://www.monogramroasters.gr/wp-content/uploads/2023/03/ACMA1-600x600.jpg",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 10.0,
-     "in_stock": true,
-     "per_kg": 40.0
-    },
-    {
-     "size_g": 1000,
-     "price": 39.0,
-     "in_stock": true,
-     "per_kg": 39.0
-    }
-   ],
-   "best_per_kg": 39.0,
-   "cheapest_bag": 10.0,
-   "first_seen": "2026-10-29",
-   "previous_per_kg": 39.0,
-   "price_changed_on": null
-  },
-  {
    "id": "kolektiva:trip-to-brazil-toucan",
    "roaster_id": "kolektiva",
    "roaster": "Roasters Kolektiva",
@@ -2887,7 +2917,7 @@
    "id": "monogram:oikos-manolikakis-filter-grounds",
    "roaster_id": "monogram",
    "roaster": "Monogram Roasters",
-   "name": "Oikos MANOLIKAKIS Filter coffee Grounds",
+   "name": "Oikos MANOLIKAKIS Filter Coffee Grounds",
    "origin": "Not stated",
    "region": "",
    "type": "Single origin",
@@ -2896,8 +2926,8 @@
    "taste": "Not stated",
    "roast": "Light",
    "roast_basis": "Inferred: filter roast",
-   "url": "https://www.monogramroasters.gr/product/manolikakis-filter-coffee-grounds/",
-   "image": "https://www.monogramroasters.gr/wp-content/uploads/2025/12/filter_1080x1080px-600x600.png",
+   "url": "https://www.monogramroasters.gr/product/oikos-manolikakis-filter-grounds/",
+   "image": "https://www.monogramroasters.gr/wp-content/uploads/2026/12/arabica100_filter-NEW-600x600.png",
    "in_stock": true,
    "options": [
     {
@@ -5218,7 +5248,7 @@
    "best_per_kg": 50.0,
    "cheapest_bag": 12.5,
    "first_seen": "2026-12-10",
-   "previous_per_kg": null,
+   "previous_per_kg": 50.0,
    "price_changed_on": null
   },
   {
@@ -8786,6 +8816,36 @@
    "price_changed_on": null
   },
   {
+   "id": "conte:supernatural",
+   "roaster_id": "conte",
+   "roaster": "Conte",
+   "name": "SUPERNATURAL",
+   "origin": "Ethiopia",
+   "region": "",
+   "type": "Single origin",
+   "process": "Anaerobic",
+   "notes": "Peach, orange wine, kiwi, strawberry, dark chocolate, honey",
+   "taste": "Fruity / floral",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://www.contecoffeeroasters.com/en/coffeeshop/origins-en/supernatural-2/",
+   "image": "https://www.contecoffeeroasters.com/wp-content/uploads/2026/09/flw-02.jpg",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 200,
+     "price": 13.5,
+     "in_stock": true,
+     "per_kg": 67.5
+    }
+   ],
+   "best_per_kg": 67.5,
+   "cheapest_bag": 13.5,
+   "first_seen": "2026-12-11",
+   "previous_per_kg": null,
+   "price_changed_on": null
+  },
+  {
    "id": "hue:decaf-colombia",
    "roaster_id": "hue",
    "roaster": "Hue Roastery",
@@ -11949,12 +12009,12 @@
    "roast_basis": "Omni roast or you choose",
    "url": "https://www.earthcoffeeco.shop/products/las-quebraditas-sl-28-colombia",
    "image": "https://cdn.shopify.com/s/files/1/0760/3945/5054/files/EarthCoffeeBag250_C.png?v=1781821234&width=480",
-   "in_stock": false,
+   "in_stock": true,
    "options": [
     {
      "size_g": 270,
      "price": 28.5,
-     "in_stock": false,
+     "in_stock": true,
      "per_kg": 105.56
     }
    ],
@@ -11963,6 +12023,36 @@
    "first_seen": "2026-10-28",
    "previous_per_kg": 105.56,
    "price_changed_on": "2026-11-14"
+  },
+  {
+   "id": "earth:las-quebraditas-sudan-rume-colombia",
+   "roaster_id": "earth",
+   "roaster": "Earth Coffee",
+   "name": "Las Quebraditas Sudan Rume, Colombia",
+   "origin": "Colombia",
+   "region": "",
+   "type": "Single origin",
+   "process": "Natural",
+   "notes": "",
+   "taste": "Not stated",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://www.earthcoffeeco.shop/products/las-quebraditas-sudan-rume-colombia",
+   "image": "https://cdn.shopify.com/s/files/1/0760/3945/5054/files/EarthCoffeeBag250_C.png?v=1781821234&width=480",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 270,
+     "price": 28.5,
+     "in_stock": true,
+     "per_kg": 105.56
+    }
+   ],
+   "best_per_kg": 105.56,
+   "cheapest_bag": 28.5,
+   "first_seen": "2026-12-11",
+   "previous_per_kg": null,
+   "price_changed_on": null
   },
   {
    "id": "darg:ethiopia-yirgacheffe-gargari-gutity",
@@ -13213,6 +13303,36 @@
    "price_changed_on": null
   },
   {
+   "id": "kolektiva:cheers-for-two-2-καφ-δες-2-κο-πες",
+   "roaster_id": "kolektiva",
+   "roaster": "Roasters Kolektiva",
+   "name": "Cheers for Two (2 Καφέδες & 2 Κούπες)",
+   "origin": "Brazil",
+   "region": "",
+   "type": "Single origin",
+   "process": "",
+   "notes": "",
+   "taste": "Not stated",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://roasters-kolektiva.com/product/cheers-for-two-2-kafedes-2-koupes/",
+   "image": "https://roasters-kolektiva.com/wp-content/uploads/2026/12/5-407x407.jpg",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 200,
+     "price": 30.0,
+     "in_stock": true,
+     "per_kg": 150.0
+    }
+   ],
+   "best_per_kg": 150.0,
+   "cheapest_bag": 30.0,
+   "first_seen": "2026-12-11",
+   "previous_per_kg": null,
+   "price_changed_on": null
+  },
+  {
    "id": "taresso:guatemala-orange-gesha-finca-la-hermosa",
    "roaster_id": "taresso",
    "roaster": "Taresso",
@@ -14211,6 +14331,36 @@
    "best_per_kg": null,
    "cheapest_bag": 11.8,
    "first_seen": "2026-10-28",
+   "previous_per_kg": null,
+   "price_changed_on": null
+  },
+  {
+   "id": "kolektiva:the-journey-3-καφ-δες",
+   "roaster_id": "kolektiva",
+   "roaster": "Roasters Kolektiva",
+   "name": "The Coffee Journey (3 Καφέδες)",
+   "origin": "Not stated",
+   "region": "",
+   "type": "Single origin",
+   "process": "",
+   "notes": "",
+   "taste": "Not stated",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://roasters-kolektiva.com/product/the-coffee-journey-3-kafedes/",
+   "image": "https://roasters-kolektiva.com/wp-content/uploads/2026/12/1-407x407.jpg",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": null,
+     "price": 26.0,
+     "in_stock": true,
+     "per_kg": null
+    }
+   ],
+   "best_per_kg": null,
+   "cheapest_bag": 26.0,
+   "first_seen": "2026-12-11",
    "previous_per_kg": null,
    "price_changed_on": null
   },
