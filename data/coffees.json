@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T00:23+00:00",
+ "generated_at": "2026-12-16T15:26+00:00",
  "roasters": [
   {
    "id": "kudu",
@@ -95,7 +95,7 @@
    "source": "live",
    "last_checked": "2026-12-16",
    "error": null,
-   "coffees": 22,
+   "coffees": 21,
    "cheapest_per_kg": 34.8,
    "median_per_kg": 68.0
   },
@@ -110,7 +110,7 @@
    "last_checked": "2026-12-16",
    "error": null,
    "coffees": 18,
-   "cheapest_per_kg": 65.0,
+   "cheapest_per_kg": 40.0,
    "median_per_kg": 80.0
   },
   {
@@ -333,9 +333,9 @@
    "source": "live",
    "last_checked": "2026-12-16",
    "error": null,
-   "coffees": 8,
-   "cheapest_per_kg": 68.0,
-   "median_per_kg": 120.0
+   "coffees": 13,
+   "cheapest_per_kg": 58.33,
+   "median_per_kg": 98.4
   },
   {
    "id": "kolektiva",
@@ -2848,6 +2848,42 @@
    "price_changed_on": "2026-12-01"
   },
   {
+   "id": "underdog:brazil-full-bloom",
+   "roaster_id": "underdog",
+   "roaster": "The Underdog",
+   "name": "Brazil, Full Bloom, 200 g",
+   "origin": "Brazil",
+   "region": "Cerrado",
+   "type": "Single origin",
+   "process": "Natural",
+   "notes": "raisin, milk chocolate, vanilla",
+   "taste": "Balanced",
+   "roast": "Medium",
+   "roast_basis": "Inferred: espresso roast",
+   "url": "https://www.underdog.gr/shop/full-bloom-brazil-200-g/",
+   "image": "https://www.underdog.gr/wp-content/uploads/FULL-scaled.jpg",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 200,
+     "price": 14.0,
+     "in_stock": true,
+     "per_kg": 70.0
+    },
+    {
+     "size_g": 1000,
+     "price": 40.0,
+     "in_stock": true,
+     "per_kg": 40.0
+    }
+   ],
+   "best_per_kg": 40.0,
+   "cheapest_bag": 14.0,
+   "first_seen": "2026-10-28",
+   "previous_per_kg": 70.0,
+   "price_changed_on": "2026-12-16"
+  },
+  {
    "id": "cafeistas:aracacu-brazil",
    "roaster_id": "cafeistas",
    "roaster": "Cafeistas",
@@ -5212,7 +5248,7 @@
    "best_per_kg": 50.0,
    "cheapest_bag": 12.5,
    "first_seen": "2026-12-16",
-   "previous_per_kg": null,
+   "previous_per_kg": 50.0,
    "price_changed_on": null
   },
   {
@@ -5260,12 +5296,12 @@
    "roast_basis": "",
    "url": "https://cafeistas.com/en/product/karimikui-kenya-250g-coffee/",
    "image": "https://cafeistas.com/wp-content/uploads/2026/06/KENYA-KARIMIKUI-BASIC-1-300x300.png",
-   "in_stock": true,
+   "in_stock": false,
    "options": [
     {
      "size_g": 250,
      "price": 12.5,
-     "in_stock": true,
+     "in_stock": false,
      "per_kg": 50.0
     }
    ],
@@ -6914,6 +6950,36 @@
    "price_changed_on": null
   },
   {
+   "id": "foyer:el-trebol-decaf-colombia-amoc",
+   "roaster_id": "foyer",
+   "roaster": "Foyer Espresso Bar",
+   "name": "El Trebol decaf Colombia - AMOC",
+   "origin": "Colombia",
+   "region": "",
+   "type": "Decaf",
+   "process": "Washed",
+   "notes": "",
+   "taste": "Not stated",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://www.foyerespressobar.com/shop/p/el-trebol-decaf-colombia-amoc",
+   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/6e73e954-7d23-403e-bd55-bb55781df167/DECAF-EL-TREBOLpng-705x705.png.webp",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 240,
+     "price": 14.0,
+     "in_stock": true,
+     "per_kg": 58.33
+    }
+   ],
+   "best_per_kg": 58.33,
+   "cheapest_bag": 14.0,
+   "first_seen": "2026-12-16",
+   "previous_per_kg": null,
+   "price_changed_on": null
+  },
+  {
    "id": "handpickers:gitesi-imbuto-314-rwanda",
    "roaster_id": "handpickers",
    "roaster": "Handpickers",
@@ -7001,36 +7067,6 @@
    "cheapest_bag": 11.8,
    "first_seen": "2026-12-03",
    "previous_per_kg": null,
-   "price_changed_on": null
-  },
-  {
-   "id": "samba:el-panal-guatemala",
-   "roaster_id": "samba",
-   "roaster": "Samba",
-   "name": "El Panal Guatemala",
-   "origin": "Guatemala",
-   "region": "Huehuetenango",
-   "type": "Single origin",
-   "process": "Natural",
-   "notes": "mixed berries, lotus flower, tamarind, butterscotch, caramel",
-   "taste": "Fruity / floral",
-   "roast": "Medium",
-   "roast_basis": "Inferred: espresso roast",
-   "url": "https://www.sambacafe.gr/product/el-panal-guatemala/",
-   "image": "https://www.sambacafe.gr/wp-content/uploads/2025/12/el-panal-site-900X900-300x300.png",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 14.8,
-     "in_stock": true,
-     "per_kg": 59.2
-    }
-   ],
-   "best_per_kg": 59.2,
-   "cheapest_bag": 14.8,
-   "first_seen": "2026-10-28",
-   "previous_per_kg": 59.2,
    "price_changed_on": null
   },
   {
@@ -8780,6 +8816,36 @@
    "price_changed_on": null
   },
   {
+   "id": "foyer:brazil-sao-domingos-amoc",
+   "roaster_id": "foyer",
+   "roaster": "Foyer Espresso Bar",
+   "name": "Brazil Sao Domingos - AMOC",
+   "origin": "Brazil",
+   "region": "",
+   "type": "Single origin",
+   "process": "Natural",
+   "notes": "",
+   "taste": "Not stated",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://www.foyerespressobar.com/shop/p/brazil-sao-domingos-amoc",
+   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/9af2246c-d212-4445-8126-997d8be890c7/001.png.webp",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 240,
+     "price": 16.0,
+     "in_stock": true,
+     "per_kg": 66.67
+    }
+   ],
+   "best_per_kg": 66.67,
+   "cheapest_bag": 16.0,
+   "first_seen": "2026-12-16",
+   "previous_per_kg": null,
+   "price_changed_on": null
+  },
+  {
    "id": "conte:supernatural",
    "roaster_id": "conte",
    "roaster": "Conte",
@@ -9208,7 +9274,7 @@
    "best_per_kg": 68.4,
    "cheapest_bag": 19.0,
    "first_seen": "2026-12-16",
-   "previous_per_kg": null,
+   "previous_per_kg": 68.4,
    "price_changed_on": null
   },
   {
@@ -9420,36 +9486,6 @@
    "first_seen": "2026-10-28",
    "previous_per_kg": 70.0,
    "price_changed_on": null
-  },
-  {
-   "id": "underdog:brazil-full-bloom",
-   "roaster_id": "underdog",
-   "roaster": "The Underdog",
-   "name": "Brazil, Full Bloom, 200 g",
-   "origin": "Brazil",
-   "region": "Cerrado",
-   "type": "Single origin",
-   "process": "Natural",
-   "notes": "raisin, milk chocolate, vanilla",
-   "taste": "Balanced",
-   "roast": "Medium",
-   "roast_basis": "Inferred: espresso roast",
-   "url": "https://www.underdog.gr/shop/full-bloom-brazil-200-g/",
-   "image": "https://www.underdog.gr/wp-content/uploads/FULL-scaled.jpg",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 200,
-     "price": 14.0,
-     "in_stock": true,
-     "per_kg": 70.0
-    }
-   ],
-   "best_per_kg": 70.0,
-   "cheapest_bag": 14.0,
-   "first_seen": "2026-10-28",
-   "previous_per_kg": 40.0,
-   "price_changed_on": "2026-12-16"
   },
   {
    "id": "conte:black-cherry-cola",
@@ -10429,6 +10465,36 @@
    "price_changed_on": null
   },
   {
+   "id": "foyer:chiroso-colombia-amoc",
+   "roaster_id": "foyer",
+   "roaster": "Foyer Espresso Bar",
+   "name": "Chiroso Colombia - AMOC",
+   "origin": "Colombia",
+   "region": "",
+   "type": "Single origin",
+   "process": "Anaerobic",
+   "notes": "",
+   "taste": "Not stated",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://www.foyerespressobar.com/shop/p/chiroso-colombia-amoc",
+   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/02e2beb9-8a5f-498d-a15c-3eb285eaa5d5/057.png.webp",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 240,
+     "price": 19.0,
+     "in_stock": true,
+     "per_kg": 79.17
+    }
+   ],
+   "best_per_kg": 79.17,
+   "cheapest_bag": 19.0,
+   "first_seen": "2026-12-16",
+   "previous_per_kg": null,
+   "price_changed_on": null
+  },
+  {
    "id": "sortie:colombia-las-quebraditas",
    "roaster_id": "sortie",
    "roaster": "Sortie",
@@ -10927,6 +10993,36 @@
    "price_changed_on": null
   },
   {
+   "id": "foyer:pink-bourbon-colombia-amoc",
+   "roaster_id": "foyer",
+   "roaster": "Foyer Espresso Bar",
+   "name": "Pink Bourbon Colombia - AMOC",
+   "origin": "Colombia",
+   "region": "",
+   "type": "Single origin",
+   "process": "Anaerobic",
+   "notes": "",
+   "taste": "Not stated",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://www.foyerespressobar.com/shop/p/pink-bourbon-colombia-amoc",
+   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/5bf343b7-16d0-4bcd-aac2-f9d02cccfcbc/058.png.webp",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 240,
+     "price": 20.0,
+     "in_stock": true,
+     "per_kg": 83.33
+    }
+   ],
+   "best_per_kg": 83.33,
+   "cheapest_bag": 20.0,
+   "first_seen": "2026-12-16",
+   "previous_per_kg": null,
+   "price_changed_on": null
+  },
+  {
    "id": "roosters:no-68-buenavista",
    "roaster_id": "roosters",
    "roaster": "The Roosters",
@@ -11337,7 +11433,7 @@
    "best_per_kg": 89.0,
    "cheapest_bag": 17.8,
    "first_seen": "2026-12-16",
-   "previous_per_kg": null,
+   "previous_per_kg": 89.0,
    "price_changed_on": null
   },
   {
@@ -11709,7 +11805,7 @@
    "best_per_kg": 99.0,
    "cheapest_bag": 19.8,
    "first_seen": "2026-12-16",
-   "previous_per_kg": null,
+   "previous_per_kg": 99.0,
    "price_changed_on": null
   },
   {
@@ -12591,7 +12687,7 @@
    "best_per_kg": 134.0,
    "cheapest_bag": 26.8,
    "first_seen": "2026-12-16",
-   "previous_per_kg": null,
+   "previous_per_kg": 134.0,
    "price_changed_on": null
   },
   {
@@ -12694,6 +12790,36 @@
    "cheapest_bag": 27.0,
    "first_seen": "2026-11-01",
    "previous_per_kg": 135.0,
+   "price_changed_on": null
+  },
+  {
+   "id": "foyer:rosado-colombia-amoc",
+   "roaster_id": "foyer",
+   "roaster": "Foyer Espresso Bar",
+   "name": "Rosado Colombia - AMOC",
+   "origin": "Colombia",
+   "region": "",
+   "type": "Single origin",
+   "process": "Anaerobic",
+   "notes": "",
+   "taste": "Not stated",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://www.foyerespressobar.com/shop/p/rosado-colombia-amoc",
+   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/91a03aae-b209-46bd-9651-65083bbf494a/ROSADO.png.webp",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 100,
+     "price": 13.5,
+     "in_stock": true,
+     "per_kg": 135.0
+    }
+   ],
+   "best_per_kg": 135.0,
+   "cheapest_bag": 13.5,
+   "first_seen": "2026-12-16",
+   "previous_per_kg": null,
    "price_changed_on": null
   },
   {
@@ -13387,36 +13513,6 @@
    "price_changed_on": null
   },
   {
-   "id": "foyer:nestor-lasso-sidra-colombia-tanat",
-   "roaster_id": "foyer",
-   "roaster": "Foyer Espresso Bar",
-   "name": "Nestor Lasso Sidra Colombia - Tanat",
-   "origin": "Colombia",
-   "region": "",
-   "type": "Single origin",
-   "process": "Anaerobic",
-   "notes": "Apricot - Peach - Raspberry",
-   "taste": "Fruity / floral",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://www.foyerespressobar.com/shop/p/nestor-lasso-sidra-colombia-tanat",
-   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/0c3f62d5-1ae3-449c-9cda-1d4047cb5f39/PAQUETWEB-sidranatexteNL.webp",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 200,
-     "price": 31.9,
-     "in_stock": true,
-     "per_kg": 159.5
-    }
-   ],
-   "best_per_kg": 159.5,
-   "cheapest_bag": 31.9,
-   "first_seen": "2026-12-16",
-   "previous_per_kg": null,
-   "price_changed_on": null
-  },
-  {
    "id": "kross:burundi-gaharo-hill",
    "roaster_id": "kross",
    "roaster": "Kross",
@@ -13576,6 +13672,36 @@
    "cheapest_bag": 20.0,
    "first_seen": "2026-11-01",
    "previous_per_kg": 200.0,
+   "price_changed_on": null
+  },
+  {
+   "id": "foyer:typica-mejorado-colombia-amoc",
+   "roaster_id": "foyer",
+   "roaster": "Foyer Espresso Bar",
+   "name": "Typica Mejorado Colombia - AMOC",
+   "origin": "Colombia",
+   "region": "",
+   "type": "Single origin",
+   "process": "Anaerobic",
+   "notes": "",
+   "taste": "Not stated",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://www.foyerespressobar.com/shop/p/typica-mejorado-colombia-amoc",
+   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/b60aa97a-f5f6-426e-a007-15a903c82df6/template-typica-mejorado-edison.png.webp",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 100,
+     "price": 20.0,
+     "in_stock": true,
+     "per_kg": 200.0
+    }
+   ],
+   "best_per_kg": 200.0,
+   "cheapest_bag": 20.0,
+   "first_seen": "2026-12-16",
+   "previous_per_kg": null,
    "price_changed_on": null
   },
   {
