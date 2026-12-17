@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T15:26+00:00",
+ "generated_at": "2026-12-17T11:02+00:00",
  "roasters": [
   {
    "id": "kudu",
@@ -9,11 +9,11 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "error": null,
-   "coffees": 26,
+   "coffees": 28,
    "cheapest_per_kg": 31.6,
-   "median_per_kg": 56.0
+   "median_per_kg": 56.8
   },
   {
    "id": "earth",
@@ -23,7 +23,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "error": null,
    "coffees": 15,
    "cheapest_per_kg": 37.69,
@@ -37,7 +37,7 @@
    "free_shipping_eur": 50,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 38.8,
@@ -51,7 +51,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "error": null,
    "coffees": 8,
    "cheapest_per_kg": 34.0,
@@ -65,7 +65,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "error": null,
    "coffees": 13,
    "cheapest_per_kg": 42.48,
@@ -79,7 +79,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "error": null,
    "coffees": 3,
    "cheapest_per_kg": 44.0,
@@ -93,7 +93,7 @@
    "free_shipping_eur": 35,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "error": null,
    "coffees": 21,
    "cheapest_per_kg": 34.8,
@@ -107,7 +107,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "error": null,
    "coffees": 18,
    "cheapest_per_kg": 40.0,
@@ -121,7 +121,7 @@
    "free_shipping_eur": 30,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "error": null,
    "coffees": 28,
    "cheapest_per_kg": 38.0,
@@ -135,7 +135,7 @@
    "free_shipping_eur": 65,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "error": null,
    "coffees": 10,
    "cheapest_per_kg": 32.0,
@@ -149,9 +149,9 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "error": null,
-   "coffees": 8,
+   "coffees": 9,
    "cheapest_per_kg": 44.84,
    "median_per_kg": 50.36
   },
@@ -163,7 +163,7 @@
    "free_shipping_eur": 20,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "error": null,
    "coffees": 19,
    "cheapest_per_kg": 38.42,
@@ -177,11 +177,11 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "error": null,
-   "coffees": 17,
+   "coffees": 16,
    "cheapest_per_kg": 33.2,
-   "median_per_kg": 44.65
+   "median_per_kg": 46.45
   },
   {
    "id": "omsom",
@@ -205,7 +205,7 @@
    "free_shipping_eur": 35,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "error": null,
    "coffees": 15,
    "cheapest_per_kg": 46.0,
@@ -219,7 +219,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "error": null,
    "coffees": 18,
    "cheapest_per_kg": 36.0,
@@ -233,7 +233,7 @@
    "free_shipping_eur": null,
    "note": "Shop API returns errors, so product pages are read instead.",
    "source": "live",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 28.0,
@@ -247,7 +247,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 35.0,
@@ -261,7 +261,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 33.92,
@@ -289,7 +289,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "error": null,
    "coffees": 9,
    "cheapest_per_kg": 36.0,
@@ -303,7 +303,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "error": null,
    "coffees": 15,
    "cheapest_per_kg": 40.0,
@@ -317,9 +317,9 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "error": null,
-   "coffees": 9,
+   "coffees": 12,
    "cheapest_per_kg": 47.5,
    "median_per_kg": 80.0
   },
@@ -331,11 +331,11 @@
    "free_shipping_eur": null,
    "note": "Café shop reselling international roasters (SEY, DAK, Coffee Collective and others).",
    "source": "live",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "error": null,
    "coffees": 13,
-   "cheapest_per_kg": 58.33,
-   "median_per_kg": 98.4
+   "cheapest_per_kg": 66.67,
+   "median_per_kg": 99.0
   },
   {
    "id": "kolektiva",
@@ -345,7 +345,7 @@
    "free_shipping_eur": 50,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "error": null,
    "coffees": 24,
    "cheapest_per_kg": 34.15,
@@ -359,11 +359,11 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "error": null,
-   "coffees": 34,
+   "coffees": 33,
    "cheapest_per_kg": 37.24,
-   "median_per_kg": 62.32
+   "median_per_kg": 61.92
   },
   {
    "id": "mokka",
@@ -373,7 +373,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "error": null,
    "coffees": 17,
    "cheapest_per_kg": 32.52,
@@ -401,7 +401,7 @@
    "free_shipping_eur": null,
    "note": "Drupal shop. Prices are the smallest (250 g) bag.",
    "source": "live",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "error": null,
    "coffees": 12,
    "cheapest_per_kg": 25.0,
@@ -443,7 +443,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "error": null,
    "coffees": 6,
    "cheapest_per_kg": 38.8,
@@ -1492,42 +1492,6 @@
    "cheapest_bag": 9.1,
    "first_seen": "2026-10-28",
    "previous_per_kg": 33.2,
-   "price_changed_on": null
-  },
-  {
-   "id": "roosters:no-73-xmas-blend-limited-edition",
-   "roaster_id": "roosters",
-   "roaster": "The Roosters",
-   "name": "No 73 – Xmas Blend (Limited Edition)",
-   "origin": "Blend",
-   "region": "",
-   "type": "Blend",
-   "process": "Washed",
-   "notes": "Chocolate, dried berries, orange zest, cinnamon, syrupy vanilla",
-   "taste": "Balanced",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://theroosters.gr/product/no-73-xmas-blend-limited-edition/",
-   "image": "https://theroosters.gr/wp-content/uploads/2024/10/4-2.png",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 9.2,
-     "in_stock": true,
-     "per_kg": 36.8
-    },
-    {
-     "size_g": 1000,
-     "price": 33.3,
-     "in_stock": true,
-     "per_kg": 33.3
-    }
-   ],
-   "best_per_kg": 33.3,
-   "cheapest_bag": 9.2,
-   "first_seen": "2026-12-10",
-   "previous_per_kg": 33.3,
    "price_changed_on": null
   },
   {
@@ -2880,7 +2844,7 @@
    "best_per_kg": 40.0,
    "cheapest_bag": 14.0,
    "first_seen": "2026-10-28",
-   "previous_per_kg": 70.0,
+   "previous_per_kg": 40.0,
    "price_changed_on": "2026-12-16"
   },
   {
@@ -5678,6 +5642,36 @@
    "price_changed_on": null
   },
   {
+   "id": "area51:colombia",
+   "roaster_id": "area51",
+   "roaster": "Area 51",
+   "name": "Colombia",
+   "origin": "Colombia",
+   "region": "",
+   "type": "Single origin",
+   "process": "",
+   "notes": "",
+   "taste": "Not stated",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://area51coffeeroasters.com/προϊοντα/specialty-%ce%ba%ce%b1%cf%86%ce%b5%ce%b4%ce%b5%cf%82/%ce%ba%ce%bf%ce%ba%ce%ba%ce%bf%ce%b9/colombia-%ce%ba%ce%bf%ce%ba%ce%ba%ce%bf%ce%b9-%ce%ba%ce%b1%cf%86%ce%b5-250g/",
+   "image": "https://area51coffeeroasters.com/wp-content/uploads/1-AREA-51-Coffee-Pouch-Top.png",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 12.59,
+     "in_stock": true,
+     "per_kg": 50.36
+    }
+   ],
+   "best_per_kg": 50.36,
+   "cheapest_bag": 12.59,
+   "first_seen": "2026-12-17",
+   "previous_per_kg": null,
+   "price_changed_on": null
+  },
+  {
    "id": "sortie:sortie-blend",
    "roaster_id": "sortie",
    "roaster": "Sortie",
@@ -6210,6 +6204,42 @@
    "first_seen": "2026-11-01",
    "previous_per_kg": 54.0,
    "price_changed_on": "2026-12-03"
+  },
+  {
+   "id": "sortie:rwanda-ab-coproca",
+   "roaster_id": "sortie",
+   "roaster": "Sortie",
+   "name": "RWANDA AB COPROCA",
+   "origin": "Rwanda",
+   "region": "",
+   "type": "Single origin",
+   "process": "",
+   "notes": "Butterscotch caramel • Dried fruits • Raisin • Tangerine",
+   "taste": "Balanced",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://sortiecoffee.gr/products/rwanda-ab-coproca",
+   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/rwanda-ab.jpgguatemala.heic?v=1792219090&width=480",
+   "in_stock": false,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 19.0,
+     "in_stock": false,
+     "per_kg": 76.0
+    },
+    {
+     "size_g": 500,
+     "price": 27.0,
+     "in_stock": false,
+     "per_kg": 54.0
+    }
+   ],
+   "best_per_kg": 54.0,
+   "cheapest_bag": 19.0,
+   "first_seen": "2026-11-01",
+   "previous_per_kg": 76.0,
+   "price_changed_on": "2026-12-17"
   },
   {
    "id": "roosters:no-72-yirgacheffe-lalesa",
@@ -6964,19 +6994,19 @@
    "roast_basis": "",
    "url": "https://www.foyerespressobar.com/shop/p/el-trebol-decaf-colombia-amoc",
    "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/6e73e954-7d23-403e-bd55-bb55781df167/DECAF-EL-TREBOLpng-705x705.png.webp",
-   "in_stock": true,
+   "in_stock": false,
    "options": [
     {
      "size_g": 240,
      "price": 14.0,
-     "in_stock": true,
+     "in_stock": false,
      "per_kg": 58.33
     }
    ],
    "best_per_kg": 58.33,
    "cheapest_bag": 14.0,
    "first_seen": "2026-12-16",
-   "previous_per_kg": null,
+   "previous_per_kg": 58.33,
    "price_changed_on": null
   },
   {
@@ -7520,6 +7550,42 @@
    "price_changed_on": null
   },
   {
+   "id": "hue:lerida-catuai-washed",
+   "roaster_id": "hue",
+   "roaster": "Hue Roastery",
+   "name": "Lerida Catuai Washed",
+   "origin": "Panama",
+   "region": "",
+   "type": "Single origin",
+   "process": "Washed",
+   "notes": "",
+   "taste": "Not stated",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://hueroastery.com/product/lerida-catuai-washed/",
+   "image": "https://hueroastery.com/wp-content/uploads/2026/12/lerida-catuai-washed-900x900.webp",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 200,
+     "price": 12.0,
+     "in_stock": true,
+     "per_kg": 60.0
+    },
+    {
+     "size_g": 1000,
+     "price": 60.0,
+     "in_stock": true,
+     "per_kg": 60.0
+    }
+   ],
+   "best_per_kg": 60.0,
+   "cheapest_bag": 12.0,
+   "first_seen": "2026-12-17",
+   "previous_per_kg": null,
+   "price_changed_on": null
+  },
+  {
    "id": "handpickers:magarissa-reripa-3-ethiopia",
    "roaster_id": "handpickers",
    "roaster": "Handpickers",
@@ -8048,6 +8114,36 @@
    "price_changed_on": null
   },
   {
+   "id": "kudu:ethiopia-dumerso-gr1",
+   "roaster_id": "kudu",
+   "roaster": "Kudu",
+   "name": "Ethiopia Dumerso Gr1 (250g)",
+   "origin": "Ethiopia",
+   "region": "",
+   "type": "Single origin",
+   "process": "",
+   "notes": "",
+   "taste": "Not stated",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://kudu.gr/products/ethiopia-dumerso-gr1-250g",
+   "image": "https://cdn.shopify.com/s/files/1/0350/5553/4217/files/ethiopia_dumerso_gr1.jpg?v=1797428652&width=480",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 16.0,
+     "in_stock": true,
+     "per_kg": 64.0
+    }
+   ],
+   "best_per_kg": 64.0,
+   "cheapest_bag": 16.0,
+   "first_seen": "2026-12-17",
+   "previous_per_kg": null,
+   "price_changed_on": null
+  },
+  {
    "id": "monogram:diamante-el-salvador",
    "roaster_id": "monogram",
    "roaster": "Monogram Roasters",
@@ -8272,36 +8368,6 @@
    "roast_basis": "",
    "url": "https://handpickerscoffee.gr/p/bubble-gum-colombia",
    "image": "https://handpickerscoffee.gr/wp-content/uploads/2026/05/bubble-gum-colombia.jpg",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 16.15,
-     "in_stock": true,
-     "per_kg": 64.6
-    }
-   ],
-   "best_per_kg": 64.6,
-   "cheapest_bag": 16.15,
-   "first_seen": "2026-10-28",
-   "previous_per_kg": 64.6,
-   "price_changed_on": null
-  },
-  {
-   "id": "handpickers:las-huacas-costa-rica",
-   "roaster_id": "handpickers",
-   "roaster": "Handpickers",
-   "name": "Las Huacas, Costa Rica",
-   "origin": "Costa Rica",
-   "region": "",
-   "type": "Single origin",
-   "process": "Anaerobic",
-   "notes": "watermelon, mango, vanilla",
-   "taste": "Balanced",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://handpickerscoffee.gr/p/las-huacas-costa-rica-2",
-   "image": "https://handpickerscoffee.gr/wp-content/uploads/2026/05/las-huacas-costa-rica.jpg",
    "in_stock": true,
    "options": [
     {
@@ -8842,7 +8908,7 @@
    "best_per_kg": 66.67,
    "cheapest_bag": 16.0,
    "first_seen": "2026-12-16",
-   "previous_per_kg": null,
+   "previous_per_kg": 66.67,
    "price_changed_on": null
   },
   {
@@ -9366,6 +9432,36 @@
    "first_seen": "2026-10-28",
    "previous_per_kg": 70.0,
    "price_changed_on": "2026-12-01"
+  },
+  {
+   "id": "kudu:ethiopia-gediyo-reserve-gr1",
+   "roaster_id": "kudu",
+   "roaster": "Kudu",
+   "name": "Ethiopia Gediyo Reserve Gr1 (250g)",
+   "origin": "Ethiopia",
+   "region": "",
+   "type": "Single origin",
+   "process": "",
+   "notes": "",
+   "taste": "Not stated",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://kudu.gr/products/ethiopia-gediyo-reserve-gr1-250g",
+   "image": "https://cdn.shopify.com/s/files/1/0350/5553/4217/files/Ethiopia-gediyo-reserve-gr1.jpg?v=1793011018&width=480",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 17.5,
+     "in_stock": true,
+     "per_kg": 70.0
+    }
+   ],
+   "best_per_kg": 70.0,
+   "cheapest_bag": 17.5,
+   "first_seen": "2026-12-17",
+   "previous_per_kg": null,
+   "price_changed_on": null
   },
   {
    "id": "motiv:kenya-rung-eto-kii-washed",
@@ -9991,6 +10087,42 @@
    "price_changed_on": null
   },
   {
+   "id": "hue:clemente-corea-sl28",
+   "roaster_id": "hue",
+   "roaster": "Hue Roastery",
+   "name": "Clemente Corea Sl28",
+   "origin": "Kenya",
+   "region": "",
+   "type": "Single origin",
+   "process": "Washed",
+   "notes": "",
+   "taste": "Not stated",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://hueroastery.com/product/clemente-corea-sl28/",
+   "image": "https://hueroastery.com/wp-content/uploads/2026/12/Clemente-corea-Sl28-900x900.webp",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 200,
+     "price": 14.5,
+     "in_stock": true,
+     "per_kg": 72.5
+    },
+    {
+     "size_g": 1000,
+     "price": 72.5,
+     "in_stock": true,
+     "per_kg": 72.5
+    }
+   ],
+   "best_per_kg": 72.5,
+   "cheapest_bag": 14.5,
+   "first_seen": "2026-12-17",
+   "previous_per_kg": null,
+   "price_changed_on": null
+  },
+  {
    "id": "earth:kigeyo-rwanda",
    "roaster_id": "earth",
    "roaster": "Earth Coffee",
@@ -10231,42 +10363,6 @@
    "price_changed_on": null
   },
   {
-   "id": "sortie:rwanda-ab-coproca",
-   "roaster_id": "sortie",
-   "roaster": "Sortie",
-   "name": "RWANDA AB COPROCA",
-   "origin": "Rwanda",
-   "region": "",
-   "type": "Single origin",
-   "process": "",
-   "notes": "Butterscotch caramel • Dried fruits • Raisin • Tangerine",
-   "taste": "Balanced",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://sortiecoffee.gr/products/rwanda-ab-coproca",
-   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/rwanda-ab.jpgguatemala.heic?v=1792219090&width=480",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 19.0,
-     "in_stock": true,
-     "per_kg": 76.0
-    },
-    {
-     "size_g": 500,
-     "price": 27.0,
-     "in_stock": false,
-     "per_kg": 54.0
-    }
-   ],
-   "best_per_kg": 76.0,
-   "cheapest_bag": 19.0,
-   "first_seen": "2026-11-01",
-   "previous_per_kg": 76.0,
-   "price_changed_on": "2026-11-30"
-  },
-  {
    "id": "valenio:costa-rica-limited-filter-espresso",
    "roaster_id": "valenio",
    "roaster": "Valenio",
@@ -10491,7 +10587,7 @@
    "best_per_kg": 79.17,
    "cheapest_bag": 19.0,
    "first_seen": "2026-12-16",
-   "previous_per_kg": null,
+   "previous_per_kg": 79.17,
    "price_changed_on": null
   },
   {
@@ -11019,7 +11115,7 @@
    "best_per_kg": 83.33,
    "cheapest_bag": 20.0,
    "first_seen": "2026-12-16",
-   "previous_per_kg": null,
+   "previous_per_kg": 83.33,
    "price_changed_on": null
   },
   {
@@ -12819,7 +12915,7 @@
    "best_per_kg": 135.0,
    "cheapest_bag": 13.5,
    "first_seen": "2026-12-16",
-   "previous_per_kg": null,
+   "previous_per_kg": 135.0,
    "price_changed_on": null
   },
   {
@@ -13543,6 +13639,42 @@
    "price_changed_on": null
   },
   {
+   "id": "hue:volcan-azul-gesha",
+   "roaster_id": "hue",
+   "roaster": "Hue Roastery",
+   "name": "Volcan Azul Gesha",
+   "origin": "Costa Rica",
+   "region": "",
+   "type": "Single origin",
+   "process": "Anaerobic",
+   "notes": "",
+   "taste": "Not stated",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://hueroastery.com/product/volcan-azul-gesha/",
+   "image": "https://hueroastery.com/wp-content/uploads/2026/12/Volcan-Azul-gesha-900x900.webp",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 100,
+     "price": 16.0,
+     "in_stock": true,
+     "per_kg": 160.0
+    },
+    {
+     "size_g": 1000,
+     "price": 160.0,
+     "in_stock": true,
+     "per_kg": 160.0
+    }
+   ],
+   "best_per_kg": 160.0,
+   "cheapest_bag": 16.0,
+   "first_seen": "2026-12-17",
+   "previous_per_kg": null,
+   "price_changed_on": null
+  },
+  {
    "id": "kross:ethiopia-gersay-beyou-immersion-bags",
    "roaster_id": "kross",
    "roaster": "Kross",
@@ -13701,7 +13833,7 @@
    "best_per_kg": 200.0,
    "cheapest_bag": 20.0,
    "first_seen": "2026-12-16",
-   "previous_per_kg": null,
+   "previous_per_kg": 200.0,
    "price_changed_on": null
   },
   {
