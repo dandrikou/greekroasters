@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T11:02+00:00",
+ "generated_at": "2026-12-18T10:36+00:00",
  "roasters": [
   {
    "id": "kudu",
@@ -9,7 +9,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-18",
    "error": null,
    "coffees": 28,
    "cheapest_per_kg": 31.6,
@@ -23,7 +23,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-18",
    "error": null,
    "coffees": 15,
    "cheapest_per_kg": 37.69,
@@ -37,7 +37,7 @@
    "free_shipping_eur": 50,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-18",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 38.8,
@@ -51,7 +51,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-18",
    "error": null,
    "coffees": 8,
    "cheapest_per_kg": 34.0,
@@ -65,7 +65,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-18",
    "error": null,
    "coffees": 13,
    "cheapest_per_kg": 42.48,
@@ -79,7 +79,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-18",
    "error": null,
    "coffees": 3,
    "cheapest_per_kg": 44.0,
@@ -93,7 +93,7 @@
    "free_shipping_eur": 35,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-18",
    "error": null,
    "coffees": 21,
    "cheapest_per_kg": 34.8,
@@ -107,7 +107,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-18",
    "error": null,
    "coffees": 18,
    "cheapest_per_kg": 40.0,
@@ -121,7 +121,7 @@
    "free_shipping_eur": 30,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-18",
    "error": null,
    "coffees": 28,
    "cheapest_per_kg": 38.0,
@@ -135,7 +135,7 @@
    "free_shipping_eur": 65,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-18",
    "error": null,
    "coffees": 10,
    "cheapest_per_kg": 32.0,
@@ -149,7 +149,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-18",
    "error": null,
    "coffees": 9,
    "cheapest_per_kg": 44.84,
@@ -163,7 +163,7 @@
    "free_shipping_eur": 20,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-18",
    "error": null,
    "coffees": 19,
    "cheapest_per_kg": 38.42,
@@ -177,7 +177,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-18",
    "error": null,
    "coffees": 16,
    "cheapest_per_kg": 33.2,
@@ -205,10 +205,10 @@
    "free_shipping_eur": 35,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-18",
    "error": null,
    "coffees": 15,
-   "cheapest_per_kg": 46.0,
+   "cheapest_per_kg": 52.0,
    "median_per_kg": 70.0
   },
   {
@@ -219,7 +219,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-18",
    "error": null,
    "coffees": 18,
    "cheapest_per_kg": 36.0,
@@ -233,7 +233,7 @@
    "free_shipping_eur": null,
    "note": "Shop API returns errors, so product pages are read instead.",
    "source": "live",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-18",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 28.0,
@@ -247,7 +247,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-18",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 35.0,
@@ -261,7 +261,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-18",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 33.92,
@@ -289,7 +289,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-18",
    "error": null,
    "coffees": 9,
    "cheapest_per_kg": 36.0,
@@ -303,7 +303,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-18",
    "error": null,
    "coffees": 15,
    "cheapest_per_kg": 40.0,
@@ -317,7 +317,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-18",
    "error": null,
    "coffees": 12,
    "cheapest_per_kg": 47.5,
@@ -331,11 +331,11 @@
    "free_shipping_eur": null,
    "note": "Café shop reselling international roasters (SEY, DAK, Coffee Collective and others).",
    "source": "live",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-18",
    "error": null,
-   "coffees": 13,
-   "cheapest_per_kg": 66.67,
-   "median_per_kg": 99.0
+   "coffees": 19,
+   "cheapest_per_kg": 50.0,
+   "median_per_kg": 83.33
   },
   {
    "id": "kolektiva",
@@ -345,7 +345,7 @@
    "free_shipping_eur": 50,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-18",
    "error": null,
    "coffees": 24,
    "cheapest_per_kg": 34.15,
@@ -359,7 +359,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-18",
    "error": null,
    "coffees": 33,
    "cheapest_per_kg": 37.24,
@@ -373,9 +373,9 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-18",
    "error": null,
-   "coffees": 17,
+   "coffees": 16,
    "cheapest_per_kg": 32.52,
    "median_per_kg": 50.0
   },
@@ -401,7 +401,7 @@
    "free_shipping_eur": null,
    "note": "Drupal shop. Prices are the smallest (250 g) bag.",
    "source": "live",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-18",
    "error": null,
    "coffees": 12,
    "cheapest_per_kg": 25.0,
@@ -443,7 +443,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-18",
    "error": null,
    "coffees": 6,
    "cheapest_per_kg": 38.8,
@@ -4539,36 +4539,6 @@
    "price_changed_on": null
   },
   {
-   "id": "conte:india-attikan-estate",
-   "roaster_id": "conte",
-   "roaster": "Conte",
-   "name": "INDIA ATTIKAN ESTATE",
-   "origin": "India",
-   "region": "",
-   "type": "Single origin",
-   "process": "Anaerobic",
-   "notes": "Caramel, Floral, Tangerine",
-   "taste": "Balanced",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://www.contecoffeeroasters.com/en/coffeeshop/origins-en/india-attikan-estate-250gr-2/",
-   "image": "https://www.contecoffeeroasters.com/wp-content/uploads/2026/01/1-600x600.png",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 11.5,
-     "in_stock": true,
-     "per_kg": 46.0
-    }
-   ],
-   "best_per_kg": 46.0,
-   "cheapest_bag": 11.5,
-   "first_seen": "2026-10-28",
-   "previous_per_kg": 46.0,
-   "price_changed_on": null
-  },
-  {
    "id": "kolektiva:trip-to-brazil-sitio-dois",
    "roaster_id": "kolektiva",
    "roaster": "Roasters Kolektiva",
@@ -5432,6 +5402,36 @@
    "price_changed_on": null
   },
   {
+   "id": "foyer:amparo-brazil-loud-bean",
+   "roaster_id": "foyer",
+   "roaster": "Foyer Espresso Bar",
+   "name": "Amparo Brazil - Loud Bean",
+   "origin": "Brazil",
+   "region": "",
+   "type": "Single origin",
+   "process": "Natural",
+   "notes": "",
+   "taste": "Not stated",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://www.foyerespressobar.com/shop/p/amparo-brazil-loud-bean",
+   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/f8c6a3ae-388b-4dd4-b72e-e7c2369dbf8f/46e12183-2027-44b4-a113-758fda35e40e-Photoroom.png",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 200,
+     "price": 10.0,
+     "in_stock": true,
+     "per_kg": 50.0
+    }
+   ],
+   "best_per_kg": 50.0,
+   "cheapest_bag": 10.0,
+   "first_seen": "2026-12-18",
+   "previous_per_kg": null,
+   "price_changed_on": null
+  },
+  {
    "id": "mokka:γουατεμ-λα-guatemala-santa-felisa-red-typica-washed",
    "roaster_id": "mokka",
    "roaster": "Mokka",
@@ -5668,7 +5668,7 @@
    "best_per_kg": 50.36,
    "cheapest_bag": 12.59,
    "first_seen": "2026-12-17",
-   "previous_per_kg": null,
+   "previous_per_kg": 50.36,
    "price_changed_on": null
   },
   {
@@ -6238,7 +6238,7 @@
    "best_per_kg": 54.0,
    "cheapest_bag": 19.0,
    "first_seen": "2026-11-01",
-   "previous_per_kg": 76.0,
+   "previous_per_kg": 54.0,
    "price_changed_on": "2026-12-17"
   },
   {
@@ -6370,6 +6370,36 @@
    "best_per_kg": 54.0,
    "cheapest_bag": 10.8,
    "first_seen": "2026-12-03",
+   "previous_per_kg": null,
+   "price_changed_on": null
+  },
+  {
+   "id": "foyer:san-miguel-guatemala-loud-bean",
+   "roaster_id": "foyer",
+   "roaster": "Foyer Espresso Bar",
+   "name": "San Miguel Guatemala - Loud Bean",
+   "origin": "Guatemala",
+   "region": "",
+   "type": "Single origin",
+   "process": "Washed",
+   "notes": "",
+   "taste": "Not stated",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://www.foyerespressobar.com/shop/p/san-miguel-guatemala-loud-bean",
+   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/316af5c4-8d41-4eb9-89b4-3114d9811c88/ffda1d6e-5cd5-41c2-a740-009500b26c34-Photoroom.png",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 200,
+     "price": 11.0,
+     "in_stock": true,
+     "per_kg": 55.0
+    }
+   ],
+   "best_per_kg": 55.0,
+   "cheapest_bag": 11.0,
+   "first_seen": "2026-12-18",
    "previous_per_kg": null,
    "price_changed_on": null
   },
@@ -6551,6 +6581,36 @@
    "cheapest_bag": 14.0,
    "first_seen": "2026-10-28",
    "previous_per_kg": 56.0,
+   "price_changed_on": null
+  },
+  {
+   "id": "conte:berry-ritual",
+   "roaster_id": "conte",
+   "roaster": "Conte",
+   "name": "BERRY RITUAL",
+   "origin": "Ethiopia",
+   "region": "",
+   "type": "Single origin",
+   "process": "Washed",
+   "notes": "Strawberry, blackberry, apricot, orange zest, honey, thyme, jasmine, floral tea",
+   "taste": "Fruity / floral",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://www.contecoffeeroasters.com/en/coffeeshop/origins-en/berry-ritual-2/",
+   "image": "https://www.contecoffeeroasters.com/wp-content/uploads/2026/09/2W3A1419-600x600.jpg",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 14.0,
+     "in_stock": true,
+     "per_kg": 56.0
+    }
+   ],
+   "best_per_kg": 56.0,
+   "cheapest_bag": 14.0,
+   "first_seen": "2026-12-18",
+   "previous_per_kg": null,
    "price_changed_on": null
   },
   {
@@ -6980,36 +7040,6 @@
    "price_changed_on": null
   },
   {
-   "id": "foyer:el-trebol-decaf-colombia-amoc",
-   "roaster_id": "foyer",
-   "roaster": "Foyer Espresso Bar",
-   "name": "El Trebol decaf Colombia - AMOC",
-   "origin": "Colombia",
-   "region": "",
-   "type": "Decaf",
-   "process": "Washed",
-   "notes": "",
-   "taste": "Not stated",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://www.foyerespressobar.com/shop/p/el-trebol-decaf-colombia-amoc",
-   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/6e73e954-7d23-403e-bd55-bb55781df167/DECAF-EL-TREBOLpng-705x705.png.webp",
-   "in_stock": false,
-   "options": [
-    {
-     "size_g": 240,
-     "price": 14.0,
-     "in_stock": false,
-     "per_kg": 58.33
-    }
-   ],
-   "best_per_kg": 58.33,
-   "cheapest_bag": 14.0,
-   "first_seen": "2026-12-16",
-   "previous_per_kg": 58.33,
-   "price_changed_on": null
-  },
-  {
    "id": "handpickers:gitesi-imbuto-314-rwanda",
    "roaster_id": "handpickers",
    "roaster": "Handpickers",
@@ -7097,36 +7127,6 @@
    "cheapest_bag": 11.8,
    "first_seen": "2026-12-03",
    "previous_per_kg": null,
-   "price_changed_on": null
-  },
-  {
-   "id": "mokka:γουατεμ-λα-guatemala-santa-felisa-red-pacamara-natural",
-   "roaster_id": "mokka",
-   "roaster": "Mokka",
-   "name": "Γουατεμάλα - Guatemala - Santa Felisa - Red Pacamara - Natural",
-   "origin": "Guatemala",
-   "region": "",
-   "type": "Single origin",
-   "process": "Natural",
-   "notes": "",
-   "taste": "Not stated",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://mokka.coffee/en/p/%ce%b3%ce%bf%cf%85%ce%b1%cf%84%ce%b5%ce%bc%ce%ac%ce%bb%ce%b1-guatemala-santa-felisa-red-pacamara-natural/",
-   "image": "https://mokka.coffee/wp-content/uploads/2021/03/Guatemala-Anabella_Meneses-Red_Pacamara-Natural.png",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 14.8,
-     "in_stock": true,
-     "per_kg": 59.2
-    }
-   ],
-   "best_per_kg": 59.2,
-   "cheapest_bag": 14.8,
-   "first_seen": "2026-10-28",
-   "previous_per_kg": 59.2,
    "price_changed_on": null
   },
   {
@@ -7582,6 +7582,36 @@
    "best_per_kg": 60.0,
    "cheapest_bag": 12.0,
    "first_seen": "2026-12-17",
+   "previous_per_kg": 60.0,
+   "price_changed_on": null
+  },
+  {
+   "id": "foyer:shanta-ethiopia-loud-bean",
+   "roaster_id": "foyer",
+   "roaster": "Foyer Espresso Bar",
+   "name": "Shanta Ethiopia - Loud Bean",
+   "origin": "Ethiopia",
+   "region": "",
+   "type": "Single origin",
+   "process": "Natural",
+   "notes": "",
+   "taste": "Not stated",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://www.foyerespressobar.com/shop/p/shanta-ethiopia-loud-bean",
+   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/4f46fd16-9a95-4d18-a6c1-868e65b0205f/c3108e61-f3ab-426f-9b79-dc044ad31faa-Photoroom.png",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 200,
+     "price": 12.0,
+     "in_stock": true,
+     "per_kg": 60.0
+    }
+   ],
+   "best_per_kg": 60.0,
+   "cheapest_bag": 12.0,
+   "first_seen": "2026-12-18",
    "previous_per_kg": null,
    "price_changed_on": null
   },
@@ -7800,36 +7830,6 @@
    "first_seen": "2026-10-28",
    "previous_per_kg": 61.92,
    "price_changed_on": "2026-10-29"
-  },
-  {
-   "id": "conte:sweet-velvet",
-   "roaster_id": "conte",
-   "roaster": "Conte",
-   "name": "SWEET VELVET",
-   "origin": "Rwanda",
-   "region": "",
-   "type": "Single origin",
-   "process": "Natural",
-   "notes": "Peach, cherry, milk chocolate, almond, toffee, cream",
-   "taste": "Balanced",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://www.contecoffeeroasters.com/en/coffeeshop/origins-en/sweet-velvet-2/",
-   "image": "https://www.contecoffeeroasters.com/wp-content/uploads/2026/11/sweet-velvet-front-view-600x600.jpg",
-   "in_stock": false,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 15.5,
-     "in_stock": false,
-     "per_kg": 62.0
-    }
-   ],
-   "best_per_kg": 62.0,
-   "cheapest_bag": 15.5,
-   "first_seen": "2026-11-27",
-   "previous_per_kg": 62.0,
-   "price_changed_on": null
   },
   {
    "id": "anana:kenya-kiamugumo-pb",
@@ -8140,7 +8140,7 @@
    "best_per_kg": 64.0,
    "cheapest_bag": 16.0,
    "first_seen": "2026-12-17",
-   "previous_per_kg": null,
+   "previous_per_kg": 64.0,
    "price_changed_on": null
   },
   {
@@ -9460,7 +9460,7 @@
    "best_per_kg": 70.0,
    "cheapest_bag": 17.5,
    "first_seen": "2026-12-17",
-   "previous_per_kg": null,
+   "previous_per_kg": 70.0,
    "price_changed_on": null
   },
   {
@@ -9683,6 +9683,36 @@
    "cheapest_bag": 18.0,
    "first_seen": "2026-11-01",
    "previous_per_kg": 70.0,
+   "price_changed_on": null
+  },
+  {
+   "id": "foyer:golba-ethiopia-loud-bean",
+   "roaster_id": "foyer",
+   "roaster": "Foyer Espresso Bar",
+   "name": "Golba Ethiopia - Loud Bean",
+   "origin": "Ethiopia",
+   "region": "",
+   "type": "Single origin",
+   "process": "Anaerobic",
+   "notes": "",
+   "taste": "Not stated",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://www.foyerespressobar.com/shop/p/golba-ethiopia-loud-bean",
+   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/fb0f3abc-d0fa-4a3a-b8fc-877c7f1605b3/5fc19d86-dd95-47f5-b351-15af697cd5de-Photoroom.png",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 200,
+     "price": 14.0,
+     "in_stock": true,
+     "per_kg": 70.0
+    }
+   ],
+   "best_per_kg": 70.0,
+   "cheapest_bag": 14.0,
+   "first_seen": "2026-12-18",
+   "previous_per_kg": null,
    "price_changed_on": null
   },
   {
@@ -10119,7 +10149,7 @@
    "best_per_kg": 72.5,
    "cheapest_bag": 14.5,
    "first_seen": "2026-12-17",
-   "previous_per_kg": null,
+   "previous_per_kg": 72.5,
    "price_changed_on": null
   },
   {
@@ -10999,6 +11029,36 @@
    "price_changed_on": null
   },
   {
+   "id": "foyer:kangocho-kenya-loud-bean",
+   "roaster_id": "foyer",
+   "roaster": "Foyer Espresso Bar",
+   "name": "Kangocho Kenya - Loud Bean",
+   "origin": "Kenya",
+   "region": "",
+   "type": "Single origin",
+   "process": "Washed",
+   "notes": "",
+   "taste": "Not stated",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://www.foyerespressobar.com/shop/p/kangocho-kenya-loud-bean",
+   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/54e9b789-666c-4342-b11f-216877e4d810/f1958fa0-f8b0-4b96-aed1-8d7777193da9-Photoroom.png",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 200,
+     "price": 16.0,
+     "in_stock": true,
+     "per_kg": 80.0
+    }
+   ],
+   "best_per_kg": 80.0,
+   "cheapest_bag": 16.0,
+   "first_seen": "2026-12-18",
+   "previous_per_kg": null,
+   "price_changed_on": null
+  },
+  {
    "id": "novelty:ethiopia-wubanchi",
    "roaster_id": "novelty",
    "roaster": "Novelty Coffee",
@@ -11563,36 +11623,6 @@
    "price_changed_on": null
   },
   {
-   "id": "conte:pi-a-colada",
-   "roaster_id": "conte",
-   "roaster": "Conte",
-   "name": "PIÑA COLADA",
-   "origin": "Ethiopia",
-   "region": "",
-   "type": "Single origin",
-   "process": "Anaerobic",
-   "notes": "Pineapple, blackberry, crisp green apple, lemon tea, bergamot, lavender, Parma violets, dark chocolate, toffee",
-   "taste": "Fruity / floral",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://www.contecoffeeroasters.com/en/coffeeshop/origins-en/pina-colada-2/",
-   "image": "https://www.contecoffeeroasters.com/wp-content/uploads/2026/09/earth-03-1.jpg",
-   "in_stock": false,
-   "options": [
-    {
-     "size_g": 200,
-     "price": 18.5,
-     "in_stock": false,
-     "per_kg": 92.5
-    }
-   ],
-   "best_per_kg": 92.5,
-   "cheapest_bag": 18.5,
-   "first_seen": "2026-10-28",
-   "previous_per_kg": 92.5,
-   "price_changed_on": null
-  },
-  {
    "id": "conte:rocket-flower",
    "roaster_id": "conte",
    "roaster": "Conte",
@@ -11725,33 +11755,33 @@
    "price_changed_on": "2026-12-08"
   },
   {
-   "id": "conte:apple-explosion",
-   "roaster_id": "conte",
-   "roaster": "Conte",
-   "name": "APPLE EXPLOSION",
+   "id": "foyer:el-encanto-colombia-loud-bean",
+   "roaster_id": "foyer",
+   "roaster": "Foyer Espresso Bar",
+   "name": "El Encanto Colombia - Loud Bean",
    "origin": "Colombia",
    "region": "",
    "type": "Single origin",
-   "process": "Honey",
-   "notes": "Yellow Fruit, Caramel, Milk Chocolate, Cream & Brown Sugar",
-   "taste": "Chocolate / nutty",
+   "process": "Natural",
+   "notes": "",
+   "taste": "Not stated",
    "roast": "Not stated",
    "roast_basis": "",
-   "url": "https://www.contecoffeeroasters.com/en/coffeeshop/origins-en/apple-explosion-2/",
-   "image": "https://www.contecoffeeroasters.com/wp-content/uploads/2026/11/choco-apple-explosion-front-view-03-600x600.jpg",
-   "in_stock": false,
+   "url": "https://www.foyerespressobar.com/shop/p/el-encanto-colombia-loud-bean",
+   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/b36ce143-fcbf-4bfa-b002-d6d0aef90c68/2e704eed-9122-4dfd-884b-bfabf51104a7-Photoroom.png",
+   "in_stock": true,
    "options": [
     {
      "size_g": 200,
      "price": 19.0,
-     "in_stock": false,
+     "in_stock": true,
      "per_kg": 95.0
     }
    ],
    "best_per_kg": 95.0,
    "cheapest_bag": 19.0,
-   "first_seen": "2026-11-12",
-   "previous_per_kg": 95.0,
+   "first_seen": "2026-12-18",
+   "previous_per_kg": null,
    "price_changed_on": null
   },
   {
@@ -11812,6 +11842,36 @@
    "cheapest_bag": 19.3,
    "first_seen": "2026-10-28",
    "previous_per_kg": 96.5,
+   "price_changed_on": null
+  },
+  {
+   "id": "conte:guava-banana-lactic",
+   "roaster_id": "conte",
+   "roaster": "Conte",
+   "name": "GUAVA BANANA LACTIC",
+   "origin": "Colombia",
+   "region": "",
+   "type": "Single origin",
+   "process": "Natural",
+   "notes": "Caramel, Banana, Peach, Tropical Fruits, Strawberry & Guava",
+   "taste": "Fruity / floral",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://www.contecoffeeroasters.com/en/coffeeshop/origins-en/guava-banana-lactic-2/",
+   "image": "https://www.contecoffeeroasters.com/wp-content/uploads/2026/12/guava-banana-lactic-front-view-600x600.jpg",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 200,
+     "price": 19.5,
+     "in_stock": true,
+     "per_kg": 97.5
+    }
+   ],
+   "best_per_kg": 97.5,
+   "cheapest_bag": 19.5,
+   "first_seen": "2026-12-18",
+   "previous_per_kg": null,
    "price_changed_on": null
   },
   {
@@ -11889,12 +11949,12 @@
    "roast_basis": "",
    "url": "https://www.foyerespressobar.com/shop/p/finca-la-riviera-colombia-tanat",
    "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/653ff846-2caf-40c5-9774-a9854e80a97d/PAQUETWEB-PBUBA-ESP.webp",
-   "in_stock": true,
+   "in_stock": false,
    "options": [
     {
      "size_g": 200,
      "price": 19.8,
-     "in_stock": true,
+     "in_stock": false,
      "per_kg": 99.0
     }
    ],
@@ -11979,12 +12039,12 @@
    "roast_basis": "",
    "url": "https://www.contecoffeeroasters.com/en/coffeeshop/origins-en/lila-pause-2/",
    "image": "https://www.contecoffeeroasters.com/wp-content/uploads/2026/11/choco-lila-pause-front-view-02-600x600.jpg",
-   "in_stock": true,
+   "in_stock": false,
    "options": [
     {
      "size_g": 200,
      "price": 20.0,
-     "in_stock": true,
+     "in_stock": false,
      "per_kg": 100.0
     }
    ],
@@ -12179,6 +12239,36 @@
    "first_seen": "2026-10-28",
    "previous_per_kg": 102.83,
    "price_changed_on": "2026-10-28"
+  },
+  {
+   "id": "foyer:loud-bean-bolivia-los-rodriguez",
+   "roaster_id": "foyer",
+   "roaster": "Foyer Espresso Bar",
+   "name": "Loud Bean - Bolivia Los Rodriguez",
+   "origin": "Bolivia",
+   "region": "",
+   "type": "Single origin",
+   "process": "Natural",
+   "notes": "",
+   "taste": "Not stated",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://www.foyerespressobar.com/shop/p/1rxat9etf3j9ulhiozuios6kh8zgle",
+   "image": "https://static1.squarespace.com/static/5e8dfa499db7b95a5c76529d/5e9385ab72f3495f04f520de/6b06c209fb01400e4e7397ee/1797515417547/",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 200,
+     "price": 21.0,
+     "in_stock": true,
+     "per_kg": 105.0
+    }
+   ],
+   "best_per_kg": 105.0,
+   "cheapest_bag": 21.0,
+   "first_seen": "2026-12-18",
+   "previous_per_kg": null,
+   "price_changed_on": null
   },
   {
    "id": "earth:las-quebraditas-sl-28-colombia",
@@ -12771,12 +12861,12 @@
    "roast_basis": "",
    "url": "https://www.foyerespressobar.com/shop/p/elto-hamasho-72h-ethiopia-tanat",
    "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/c9425e59-79e2-48df-97eb-5360fdb35688/PAQUETWEB-Elto-Hamasho-72h.webp",
-   "in_stock": true,
+   "in_stock": false,
    "options": [
     {
      "size_g": 200,
      "price": 26.8,
-     "in_stock": true,
+     "in_stock": false,
      "per_kg": 134.0
     }
    ],
@@ -13069,6 +13159,36 @@
    "price_changed_on": null
   },
   {
+   "id": "conte:sl28-02",
+   "roaster_id": "conte",
+   "roaster": "Conte",
+   "name": "SL28 02",
+   "origin": "Colombia",
+   "region": "",
+   "type": "Single origin",
+   "process": "Natural",
+   "notes": "Melon, orange blossom, ripe",
+   "taste": "Fruity / floral",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://www.contecoffeeroasters.com/en/coffeeshop/origins-en/sl28-02-2/",
+   "image": "https://www.contecoffeeroasters.com/wp-content/uploads/2026/11/sl28-02-front-view-600x600.jpg",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 200,
+     "price": 28.5,
+     "in_stock": true,
+     "per_kg": 142.5
+    }
+   ],
+   "best_per_kg": 142.5,
+   "cheapest_bag": 28.5,
+   "first_seen": "2026-12-18",
+   "previous_per_kg": null,
+   "price_changed_on": null
+  },
+  {
    "id": "conte:papayo-lovers",
    "roaster_id": "conte",
    "roaster": "Conte",
@@ -13083,12 +13203,12 @@
    "roast_basis": "",
    "url": "https://www.contecoffeeroasters.com/en/coffeeshop/origins-en/papayo-lovers/",
    "image": "https://www.contecoffeeroasters.com/wp-content/uploads/2026/11/papayo-lovers-front-view-600x600.jpg",
-   "in_stock": true,
+   "in_stock": false,
    "options": [
     {
      "size_g": 200,
      "price": 28.5,
-     "in_stock": true,
+     "in_stock": false,
      "per_kg": 142.5
     }
    ],
@@ -13671,7 +13791,7 @@
    "best_per_kg": 160.0,
    "cheapest_bag": 16.0,
    "first_seen": "2026-12-17",
-   "previous_per_kg": null,
+   "previous_per_kg": 160.0,
    "price_changed_on": null
   },
   {
@@ -14613,6 +14733,36 @@
    "best_per_kg": null,
    "cheapest_bag": 11.8,
    "first_seen": "2026-10-28",
+   "previous_per_kg": null,
+   "price_changed_on": null
+  },
+  {
+   "id": "conte:coco-butter",
+   "roaster_id": "conte",
+   "roaster": "Conte",
+   "name": "COCO BUTTER",
+   "origin": "Colombia",
+   "region": "",
+   "type": "Single origin",
+   "process": "Natural",
+   "notes": "Vanilla dough, coconut butter, violet,",
+   "taste": "Chocolate / nutty",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://www.contecoffeeroasters.com/en/coffeeshop/origins-en/coco-butter/",
+   "image": "https://www.contecoffeeroasters.com/wp-content/uploads/2026/11/coco-butter-front-view-600x600.jpg",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": null,
+     "price": 28.5,
+     "in_stock": true,
+     "per_kg": null
+    }
+   ],
+   "best_per_kg": null,
+   "cheapest_bag": 28.5,
+   "first_seen": "2026-12-18",
    "previous_per_kg": null,
    "price_changed_on": null
   },
