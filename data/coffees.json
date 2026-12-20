@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T10:05+00:00",
+ "generated_at": "2026-12-20T10:09+00:00",
  "roasters": [
   {
    "id": "kudu",
@@ -9,7 +9,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-20",
    "error": null,
    "coffees": 28,
    "cheapest_per_kg": 31.6,
@@ -23,7 +23,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-20",
    "error": null,
    "coffees": 15,
    "cheapest_per_kg": 37.69,
@@ -37,7 +37,7 @@
    "free_shipping_eur": 50,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-20",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 38.8,
@@ -51,7 +51,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-20",
    "error": null,
    "coffees": 8,
    "cheapest_per_kg": 34.0,
@@ -65,11 +65,11 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-20",
    "error": null,
    "coffees": 13,
-   "cheapest_per_kg": 42.48,
-   "median_per_kg": 54.0
+   "cheapest_per_kg": 36.1,
+   "median_per_kg": 46.08
   },
   {
    "id": "roastingwarehouse",
@@ -79,7 +79,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-20",
    "error": null,
    "coffees": 3,
    "cheapest_per_kg": 44.0,
@@ -93,7 +93,7 @@
    "free_shipping_eur": 35,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-20",
    "error": null,
    "coffees": 21,
    "cheapest_per_kg": 34.8,
@@ -107,7 +107,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-20",
    "error": null,
    "coffees": 18,
    "cheapest_per_kg": 40.0,
@@ -121,7 +121,7 @@
    "free_shipping_eur": 30,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-20",
    "error": null,
    "coffees": 28,
    "cheapest_per_kg": 38.0,
@@ -135,7 +135,7 @@
    "free_shipping_eur": 65,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-20",
    "error": null,
    "coffees": 10,
    "cheapest_per_kg": 32.0,
@@ -149,7 +149,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-20",
    "error": null,
    "coffees": 9,
    "cheapest_per_kg": 44.84,
@@ -163,7 +163,7 @@
    "free_shipping_eur": 20,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-20",
    "error": null,
    "coffees": 19,
    "cheapest_per_kg": 38.42,
@@ -177,7 +177,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-20",
    "error": null,
    "coffees": 16,
    "cheapest_per_kg": 33.2,
@@ -205,7 +205,7 @@
    "free_shipping_eur": 35,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-20",
    "error": null,
    "coffees": 15,
    "cheapest_per_kg": 52.0,
@@ -219,7 +219,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-20",
    "error": null,
    "coffees": 18,
    "cheapest_per_kg": 36.0,
@@ -233,7 +233,7 @@
    "free_shipping_eur": null,
    "note": "Shop API returns errors, so product pages are read instead.",
    "source": "live",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-20",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 28.0,
@@ -247,7 +247,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-20",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 35.0,
@@ -261,7 +261,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-20",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 33.92,
@@ -289,7 +289,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-20",
    "error": null,
    "coffees": 9,
    "cheapest_per_kg": 36.0,
@@ -303,7 +303,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-20",
    "error": null,
    "coffees": 15,
    "cheapest_per_kg": 40.0,
@@ -317,7 +317,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-20",
    "error": null,
    "coffees": 12,
    "cheapest_per_kg": 47.5,
@@ -331,7 +331,7 @@
    "free_shipping_eur": null,
    "note": "Café shop reselling international roasters (SEY, DAK, Coffee Collective and others).",
    "source": "live",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-20",
    "error": null,
    "coffees": 19,
    "cheapest_per_kg": 50.0,
@@ -345,7 +345,7 @@
    "free_shipping_eur": 50,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-20",
    "error": null,
    "coffees": 24,
    "cheapest_per_kg": 34.15,
@@ -359,7 +359,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-20",
    "error": null,
    "coffees": 33,
    "cheapest_per_kg": 37.24,
@@ -373,7 +373,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-20",
    "error": null,
    "coffees": 16,
    "cheapest_per_kg": 32.52,
@@ -401,7 +401,7 @@
    "free_shipping_eur": null,
    "note": "Drupal shop. Prices are the smallest (250 g) bag.",
    "source": "live",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-20",
    "error": null,
    "coffees": 12,
    "cheapest_per_kg": 25.0,
@@ -443,7 +443,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-20",
    "error": null,
    "coffees": 6,
    "cheapest_per_kg": 38.8,
@@ -2069,6 +2069,42 @@
    "price_changed_on": null
   },
   {
+   "id": "sortie:brazil-sul-de-minas",
+   "roaster_id": "sortie",
+   "roaster": "Sortie",
+   "name": "BRAZIL SUL DE MINAS",
+   "origin": "Brazil",
+   "region": "",
+   "type": "Single origin",
+   "process": "",
+   "notes": "Caramel • Milk chocolate • Nutty • Raisin",
+   "taste": "Chocolate / nutty",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://sortiecoffee.gr/products/brazil-sul-de-minas",
+   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/brazil-specialty-coffee_beans-thessaloniki_jpg.jpg?v=1772642943&width=480",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 10.03,
+     "in_stock": true,
+     "per_kg": 40.12
+    },
+    {
+     "size_g": 500,
+     "price": 18.05,
+     "in_stock": true,
+     "per_kg": 36.1
+    }
+   ],
+   "best_per_kg": 36.1,
+   "cheapest_bag": 10.03,
+   "first_seen": "2026-11-01",
+   "previous_per_kg": 42.48,
+   "price_changed_on": "2026-12-20"
+  },
+  {
    "id": "earth:bucaramanga-colombia",
    "roaster_id": "earth",
    "roaster": "Earth Coffee",
@@ -2396,6 +2432,42 @@
    "first_seen": "2026-10-28",
    "previous_per_kg": 38.0,
    "price_changed_on": null
+  },
+  {
+   "id": "sortie:decaf-brazil-santos",
+   "roaster_id": "sortie",
+   "roaster": "Sortie",
+   "name": "DECAF BRAZIL SANTOS",
+   "origin": "Brazil",
+   "region": "",
+   "type": "Decaf",
+   "process": "",
+   "notes": "Almonds • Caramel • Chocolate • Orange toffee",
+   "taste": "Chocolate / nutty",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://sortiecoffee.gr/products/decaf-santos",
+   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/decafeine-specialty-coffee_beans-thessaloniki_jpg.jpg?v=1772642566&width=480",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 10.62,
+     "in_stock": true,
+     "per_kg": 42.48
+    },
+    {
+     "size_g": 500,
+     "price": 19.12,
+     "in_stock": true,
+     "per_kg": 38.24
+    }
+   ],
+   "best_per_kg": 38.24,
+   "cheapest_bag": 10.62,
+   "first_seen": "2026-11-01",
+   "previous_per_kg": 45.0,
+   "price_changed_on": "2026-12-20"
   },
   {
    "id": "mokka:βραζιλ-α-brazil-fazenda-monte-alegre-bourbon",
@@ -2810,6 +2882,42 @@
    "first_seen": "2026-10-28",
    "previous_per_kg": 39.6,
    "price_changed_on": "2026-12-01"
+  },
+  {
+   "id": "sortie:kenya-aa",
+   "roaster_id": "sortie",
+   "roaster": "Sortie",
+   "name": "KENYA AA+",
+   "origin": "Kenya",
+   "region": "",
+   "type": "Single origin",
+   "process": "",
+   "notes": "Sugar Cane • Chamomile • Raisin • Blueberry • Cinnamon Hints",
+   "taste": "Balanced",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://sortiecoffee.gr/products/kenya-aa",
+   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/kenya-specialty-coffee_beans-thessaloniki_jpg.jpg?v=1772642987&width=480",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 11.05,
+     "in_stock": true,
+     "per_kg": 44.2
+    },
+    {
+     "size_g": 500,
+     "price": 19.89,
+     "in_stock": true,
+     "per_kg": 39.78
+    }
+   ],
+   "best_per_kg": 39.78,
+   "cheapest_bag": 11.05,
+   "first_seen": "2026-11-01",
+   "previous_per_kg": 46.8,
+   "price_changed_on": "2026-12-20"
   },
   {
    "id": "underdog:brazil-full-bloom",
@@ -3382,6 +3490,78 @@
    "price_changed_on": null
   },
   {
+   "id": "sortie:ethiopia-sidamo-moplaco",
+   "roaster_id": "sortie",
+   "roaster": "Sortie",
+   "name": "ETHIOPIA SIDAMO MOPLACO",
+   "origin": "Ethiopia",
+   "region": "",
+   "type": "Single origin",
+   "process": "",
+   "notes": "Yellow fruits • Orange blossom • Distinct sweetness • Lime",
+   "taste": "Fruity / floral",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://sortiecoffee.gr/products/ethiopia-sidamo-moplaco",
+   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/ethiopia-specialty-coffee_beans-thessaloniki_jpg.jpg?v=1772642591&width=480",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 11.47,
+     "in_stock": true,
+     "per_kg": 45.88
+    },
+    {
+     "size_g": 500,
+     "price": 20.65,
+     "in_stock": true,
+     "per_kg": 41.3
+    }
+   ],
+   "best_per_kg": 41.3,
+   "cheapest_bag": 11.47,
+   "first_seen": "2026-11-01",
+   "previous_per_kg": 48.6,
+   "price_changed_on": "2026-12-20"
+  },
+  {
+   "id": "sortie:costa-rica-la-pastora",
+   "roaster_id": "sortie",
+   "roaster": "Sortie",
+   "name": "COSTA RICA LA PASTORA",
+   "origin": "Costa Rica",
+   "region": "",
+   "type": "Single origin",
+   "process": "",
+   "notes": "Caramel • Citrus • Milk Chocolate • Red Apple",
+   "taste": "Balanced",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://sortiecoffee.gr/products/costa-rica-la-pastora",
+   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/costa_rica-specialty-coffee_beans-thessaloniki_jpg.jpg?v=1772642896&width=480",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 10.88,
+     "in_stock": true,
+     "per_kg": 43.52
+    },
+    {
+     "size_g": 500,
+     "price": 20.7,
+     "in_stock": true,
+     "per_kg": 41.4
+    }
+   ],
+   "best_per_kg": 41.4,
+   "cheapest_bag": 10.88,
+   "first_seen": "2026-11-01",
+   "previous_per_kg": 46.08,
+   "price_changed_on": "2026-12-20"
+  },
+  {
    "id": "novelty:nicaragua-el-acuerdo",
    "roaster_id": "novelty",
    "roaster": "Novelty Coffee",
@@ -3604,40 +3784,40 @@
    "price_changed_on": null
   },
   {
-   "id": "sortie:brazil-sul-de-minas",
+   "id": "sortie:sortie-blend",
    "roaster_id": "sortie",
    "roaster": "Sortie",
-   "name": "BRAZIL SUL DE MINAS",
-   "origin": "Brazil",
+   "name": "SORTIE BLEND",
+   "origin": "Blend",
    "region": "",
-   "type": "Single origin",
+   "type": "Blend",
    "process": "",
-   "notes": "Caramel • Milk chocolate • Nutty • Raisin",
-   "taste": "Chocolate / nutty",
+   "notes": "",
+   "taste": "Not stated",
    "roast": "Not stated",
    "roast_basis": "",
-   "url": "https://sortiecoffee.gr/products/brazil-sul-de-minas",
-   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/brazil-specialty-coffee_beans-thessaloniki_jpg.jpg?v=1772642943&width=480",
+   "url": "https://sortiecoffee.gr/products/sortie-blend",
+   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/sortie_blend-specialtybeans-coffeebeansthessaloniki.jpg?v=1790158102&width=480",
    "in_stock": true,
    "options": [
     {
      "size_g": 250,
-     "price": 11.8,
+     "price": 11.9,
      "in_stock": true,
-     "per_kg": 47.2
+     "per_kg": 47.6
     },
     {
      "size_g": 500,
-     "price": 21.24,
+     "price": 21.4,
      "in_stock": true,
-     "per_kg": 42.48
+     "per_kg": 42.8
     }
    ],
-   "best_per_kg": 42.48,
-   "cheapest_bag": 11.8,
+   "best_per_kg": 42.8,
+   "cheapest_bag": 11.9,
    "first_seen": "2026-11-01",
-   "previous_per_kg": 42.48,
-   "price_changed_on": "2026-11-30"
+   "previous_per_kg": 50.4,
+   "price_changed_on": "2026-12-20"
   },
   {
    "id": "taresso:tigrato-espresso-blend",
@@ -4389,42 +4569,6 @@
    "price_changed_on": null
   },
   {
-   "id": "sortie:decaf-brazil-santos",
-   "roaster_id": "sortie",
-   "roaster": "Sortie",
-   "name": "DECAF BRAZIL SANTOS",
-   "origin": "Brazil",
-   "region": "",
-   "type": "Decaf",
-   "process": "",
-   "notes": "Almonds • Caramel • Chocolate • Orange toffee",
-   "taste": "Chocolate / nutty",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://sortiecoffee.gr/products/decaf-santos",
-   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/decafeine-specialty-coffee_beans-thessaloniki_jpg.jpg?v=1772642566&width=480",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 12.5,
-     "in_stock": true,
-     "per_kg": 50.0
-    },
-    {
-     "size_g": 500,
-     "price": 22.5,
-     "in_stock": true,
-     "per_kg": 45.0
-    }
-   ],
-   "best_per_kg": 45.0,
-   "cheapest_bag": 12.5,
-   "first_seen": "2026-11-01",
-   "previous_per_kg": 45.0,
-   "price_changed_on": "2026-11-30"
-  },
-  {
    "id": "kudu:colombia-black-condor",
    "roaster_id": "kudu",
    "roaster": "Kudu",
@@ -4569,20 +4713,20 @@
    "price_changed_on": null
   },
   {
-   "id": "sortie:costa-rica-la-pastora",
+   "id": "sortie:guatemala",
    "roaster_id": "sortie",
    "roaster": "Sortie",
-   "name": "COSTA RICA LA PASTORA",
-   "origin": "Costa Rica",
+   "name": "GUATEMALA",
+   "origin": "Guatemala",
    "region": "",
    "type": "Single origin",
    "process": "",
-   "notes": "Caramel • Citrus • Milk Chocolate • Red Apple",
-   "taste": "Balanced",
+   "notes": "Cherry • Liqueur • Chocolate syrup • Melon • Passion fruit",
+   "taste": "Fruity / floral",
    "roast": "Not stated",
    "roast_basis": "",
-   "url": "https://sortiecoffee.gr/products/costa-rica-la-pastora",
-   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/costa_rica-specialty-coffee_beans-thessaloniki_jpg.jpg?v=1772642896&width=480",
+   "url": "https://sortiecoffee.gr/products/guatemala",
+   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/guatemala.heic?v=1792219727&width=480",
    "in_stock": true,
    "options": [
     {
@@ -4601,8 +4745,8 @@
    "best_per_kg": 46.08,
    "cheapest_bag": 12.8,
    "first_seen": "2026-11-01",
-   "previous_per_kg": 46.08,
-   "price_changed_on": "2026-11-30"
+   "previous_per_kg": 54.0,
+   "price_changed_on": "2026-12-20"
   },
   {
    "id": "taf:finca-guayabales-guatemala-single-estate",
@@ -4704,42 +4848,6 @@
    "first_seen": "2026-10-28",
    "previous_per_kg": 46.45,
    "price_changed_on": null
-  },
-  {
-   "id": "sortie:kenya-aa",
-   "roaster_id": "sortie",
-   "roaster": "Sortie",
-   "name": "KENYA AA+",
-   "origin": "Kenya",
-   "region": "",
-   "type": "Single origin",
-   "process": "",
-   "notes": "Sugar Cane • Chamomile • Raisin • Blueberry • Cinnamon Hints",
-   "taste": "Balanced",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://sortiecoffee.gr/products/kenya-aa",
-   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/kenya-specialty-coffee_beans-thessaloniki_jpg.jpg?v=1772642987&width=480",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 13.0,
-     "in_stock": true,
-     "per_kg": 52.0
-    },
-    {
-     "size_g": 500,
-     "price": 23.4,
-     "in_stock": true,
-     "per_kg": 46.8
-    }
-   ],
-   "best_per_kg": 46.8,
-   "cheapest_bag": 13.0,
-   "first_seen": "2026-11-01",
-   "previous_per_kg": 46.8,
-   "price_changed_on": "2026-11-30"
   },
   {
    "id": "delmocca:espresso-decaffeine",
@@ -5022,42 +5130,6 @@
    "first_seen": "2026-11-01",
    "previous_per_kg": 48.0,
    "price_changed_on": null
-  },
-  {
-   "id": "sortie:ethiopia-sidamo-moplaco",
-   "roaster_id": "sortie",
-   "roaster": "Sortie",
-   "name": "ETHIOPIA SIDAMO MOPLACO",
-   "origin": "Ethiopia",
-   "region": "",
-   "type": "Single origin",
-   "process": "",
-   "notes": "Yellow fruits • Orange blossom • Distinct sweetness • Lime",
-   "taste": "Fruity / floral",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://sortiecoffee.gr/products/ethiopia-sidamo-moplaco",
-   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/ethiopia-specialty-coffee_beans-thessaloniki_jpg.jpg?v=1772642591&width=480",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 13.5,
-     "in_stock": true,
-     "per_kg": 54.0
-    },
-    {
-     "size_g": 500,
-     "price": 24.3,
-     "in_stock": true,
-     "per_kg": 48.6
-    }
-   ],
-   "best_per_kg": 48.6,
-   "cheapest_bag": 13.5,
-   "first_seen": "2026-11-01",
-   "previous_per_kg": 48.6,
-   "price_changed_on": "2026-11-30"
   },
   {
    "id": "taresso:kenya-aa-plus",
@@ -5672,42 +5744,6 @@
    "price_changed_on": null
   },
   {
-   "id": "sortie:sortie-blend",
-   "roaster_id": "sortie",
-   "roaster": "Sortie",
-   "name": "SORTIE BLEND",
-   "origin": "Blend",
-   "region": "",
-   "type": "Blend",
-   "process": "",
-   "notes": "",
-   "taste": "Not stated",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://sortiecoffee.gr/products/sortie-blend",
-   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/sortie_blend-specialtybeans-coffeebeansthessaloniki.jpg?v=1790158102&width=480",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 14.0,
-     "in_stock": true,
-     "per_kg": 56.0
-    },
-    {
-     "size_g": 500,
-     "price": 25.2,
-     "in_stock": true,
-     "per_kg": 50.4
-    }
-   ],
-   "best_per_kg": 50.4,
-   "cheapest_bag": 14.0,
-   "first_seen": "2026-11-01",
-   "previous_per_kg": 50.4,
-   "price_changed_on": "2026-11-30"
-  },
-  {
    "id": "handpickers:black-condor-colombia",
    "roaster_id": "handpickers",
    "roaster": "Handpickers",
@@ -5802,6 +5838,42 @@
    "first_seen": "2026-10-28",
    "previous_per_kg": 51.6,
    "price_changed_on": "2026-12-01"
+  },
+  {
+   "id": "sortie:honduras-finca-la-chosa",
+   "roaster_id": "sortie",
+   "roaster": "Sortie",
+   "name": "HONDURAS FINCA LA CHOSA",
+   "origin": "Honduras",
+   "region": "",
+   "type": "Single origin",
+   "process": "",
+   "notes": "Pineapple • Lime • Milk Chocolate • Papaya • Mango • Winey Notes",
+   "taste": "Fruity / floral",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://sortiecoffee.gr/products/honduras-finca-la-chosa",
+   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/uuid_96C94193-AD12-4510-96A0-4A687965E3AC_code_001_library_3_type_1_mode_2_loc_true_cap_true.jpg?v=1796045254&width=480",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 14.4,
+     "in_stock": true,
+     "per_kg": 57.6
+    },
+    {
+     "size_g": 500,
+     "price": 25.92,
+     "in_stock": true,
+     "per_kg": 51.84
+    }
+   ],
+   "best_per_kg": 51.84,
+   "cheapest_bag": 14.4,
+   "first_seen": "2026-12-01",
+   "previous_per_kg": 61.2,
+   "price_changed_on": "2026-12-20"
   },
   {
    "id": "kudu:peru-huabal-gr1",
@@ -6170,42 +6242,6 @@
    "price_changed_on": "2026-12-01"
   },
   {
-   "id": "sortie:guatemala",
-   "roaster_id": "sortie",
-   "roaster": "Sortie",
-   "name": "GUATEMALA",
-   "origin": "Guatemala",
-   "region": "",
-   "type": "Single origin",
-   "process": "",
-   "notes": "Cherry • Liqueur • Chocolate syrup • Melon • Passion fruit",
-   "taste": "Fruity / floral",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://sortiecoffee.gr/products/guatemala",
-   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/guatemala.heic?v=1792219727&width=480",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 15.0,
-     "in_stock": true,
-     "per_kg": 60.0
-    },
-    {
-     "size_g": 500,
-     "price": 27.0,
-     "in_stock": true,
-     "per_kg": 54.0
-    }
-   ],
-   "best_per_kg": 54.0,
-   "cheapest_bag": 15.0,
-   "first_seen": "2026-11-01",
-   "previous_per_kg": 54.0,
-   "price_changed_on": "2026-12-03"
-  },
-  {
    "id": "sortie:rwanda-ab-coproca",
    "roaster_id": "sortie",
    "roaster": "Sortie",
@@ -6372,6 +6408,78 @@
    "first_seen": "2026-12-03",
    "previous_per_kg": null,
    "price_changed_on": null
+  },
+  {
+   "id": "sortie:colombia-finca-penas-blancas",
+   "roaster_id": "sortie",
+   "roaster": "Sortie",
+   "name": "COLOMBIA FINCA PENAS BLANCAS",
+   "origin": "Colombia",
+   "region": "",
+   "type": "Single origin",
+   "process": "",
+   "notes": "Starfruit • Yellow fruits • Juicy mouthfeel",
+   "taste": "Fruity / floral",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://sortiecoffee.gr/products/colombia-finca-penas-blancas-caturra",
+   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/colombia_finca_penas_caturra.heic?v=1796408048&width=480",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 15.2,
+     "in_stock": true,
+     "per_kg": 60.8
+    },
+    {
+     "size_g": 500,
+     "price": 27.36,
+     "in_stock": true,
+     "per_kg": 54.72
+    }
+   ],
+   "best_per_kg": 54.72,
+   "cheapest_bag": 15.2,
+   "first_seen": "2026-12-05",
+   "previous_per_kg": 68.4,
+   "price_changed_on": "2026-12-20"
+  },
+  {
+   "id": "sortie:colombia-finca-las-flores",
+   "roaster_id": "sortie",
+   "roaster": "Sortie",
+   "name": "COLOMBIA FINCA LAS FLORES",
+   "origin": "Colombia",
+   "region": "",
+   "type": "Single origin",
+   "process": "",
+   "notes": "Tropical fruits • Bubblegum • Chocolate syrup",
+   "taste": "Fruity / floral",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://sortiecoffee.gr/products/colombia-las-flores-obligon",
+   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/uuid_C8FAAD5D-09C1-49EB-99F9-9AF26C69318D_code_001_library_3_type_1_mode_2_loc_true_cap_true.jpg?v=1796046980&width=480",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 15.2,
+     "in_stock": true,
+     "per_kg": 60.8
+    },
+    {
+     "size_g": 500,
+     "price": 27.36,
+     "in_stock": true,
+     "per_kg": 54.72
+    }
+   ],
+   "best_per_kg": 54.72,
+   "cheapest_bag": 15.2,
+   "first_seen": "2026-12-16",
+   "previous_per_kg": 68.4,
+   "price_changed_on": "2026-12-20"
   },
   {
    "id": "foyer:san-miguel-guatemala-loud-bean",
@@ -6912,6 +7020,42 @@
    "first_seen": "2026-10-28",
    "previous_per_kg": 57.2,
    "price_changed_on": null
+  },
+  {
+   "id": "sortie:ethiopia-koke-shalaye",
+   "roaster_id": "sortie",
+   "roaster": "Sortie",
+   "name": "ETHIOPIA KOKE SHALAYE",
+   "origin": "Ethiopia",
+   "region": "",
+   "type": "Single origin",
+   "process": "",
+   "notes": "Pineapple • Lime • Milk Chocolate • Papaya • Mango • Winey Notes",
+   "taste": "Fruity / floral",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://sortiecoffee.gr/products/ethiopia-koke-shalaye",
+   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/ethiopio_koke.heic?v=1794830778&width=480",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 16.0,
+     "in_stock": true,
+     "per_kg": 64.0
+    },
+    {
+     "size_g": 500,
+     "price": 28.8,
+     "in_stock": true,
+     "per_kg": 57.6
+    }
+   ],
+   "best_per_kg": 57.6,
+   "cheapest_bag": 16.0,
+   "first_seen": "2026-11-16",
+   "previous_per_kg": 72.0,
+   "price_changed_on": "2026-12-20"
   },
   {
    "id": "kudu:papua-new-guinea-lahamenega-red-mountain",
@@ -7736,42 +7880,6 @@
    "price_changed_on": null
   },
   {
-   "id": "sortie:honduras-finca-la-chosa",
-   "roaster_id": "sortie",
-   "roaster": "Sortie",
-   "name": "HONDURAS FINCA LA CHOSA",
-   "origin": "Honduras",
-   "region": "",
-   "type": "Single origin",
-   "process": "",
-   "notes": "Pineapple • Lime • Milk Chocolate • Papaya • Mango • Winey Notes",
-   "taste": "Fruity / floral",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://sortiecoffee.gr/products/honduras-finca-la-chosa",
-   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/uuid_96C94193-AD12-4510-96A0-4A687965E3AC_code_001_library_3_type_1_mode_2_loc_true_cap_true.jpg?v=1796045254&width=480",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 17.0,
-     "in_stock": true,
-     "per_kg": 68.0
-    },
-    {
-     "size_g": 500,
-     "price": 30.6,
-     "in_stock": true,
-     "per_kg": 61.2
-    }
-   ],
-   "best_per_kg": 61.2,
-   "cheapest_bag": 17.0,
-   "first_seen": "2026-12-01",
-   "previous_per_kg": 61.2,
-   "price_changed_on": "2026-12-05"
-  },
-  {
    "id": "kolektiva:trip-to-guatemala-bolsa-de-las-mayas",
    "roaster_id": "kolektiva",
    "roaster": "Roasters Kolektiva",
@@ -8082,6 +8190,42 @@
    "first_seen": "2026-10-28",
    "previous_per_kg": 63.2,
    "price_changed_on": null
+  },
+  {
+   "id": "sortie:colombia-las-quebraditas",
+   "roaster_id": "sortie",
+   "roaster": "Sortie",
+   "name": "COLOMBIA LAS QUEBRADITAS",
+   "origin": "Colombia",
+   "region": "",
+   "type": "Single origin",
+   "process": "",
+   "notes": "Vanilla dough • Coconut • Butter • Violet • Banana",
+   "taste": "Balanced",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://sortiecoffee.gr/products/colombia-las-quebraditas-sudan-rume",
+   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/colombia-sudan.jpg_colombia_finca_penas_caturra.heic?v=1796408186&width=480",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 17.6,
+     "in_stock": true,
+     "per_kg": 70.4
+    },
+    {
+     "size_g": 500,
+     "price": 31.68,
+     "in_stock": true,
+     "per_kg": 63.36
+    }
+   ],
+   "best_per_kg": 63.36,
+   "cheapest_bag": 17.6,
+   "first_seen": "2026-12-05",
+   "previous_per_kg": 79.2,
+   "price_changed_on": "2026-12-20"
   },
   {
    "id": "handpickers:aa-githiha-096-kenya",
@@ -9272,78 +9416,6 @@
    "price_changed_on": null
   },
   {
-   "id": "sortie:colombia-finca-penas-blancas",
-   "roaster_id": "sortie",
-   "roaster": "Sortie",
-   "name": "COLOMBIA FINCA PENAS BLANCAS",
-   "origin": "Colombia",
-   "region": "",
-   "type": "Single origin",
-   "process": "",
-   "notes": "Starfruit • Yellow fruits • Juicy mouthfeel",
-   "taste": "Fruity / floral",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://sortiecoffee.gr/products/colombia-finca-penas-blancas-caturra",
-   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/colombia_finca_penas_caturra.heic?v=1796408048&width=480",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 19.0,
-     "in_stock": true,
-     "per_kg": 76.0
-    },
-    {
-     "size_g": 500,
-     "price": 34.2,
-     "in_stock": true,
-     "per_kg": 68.4
-    }
-   ],
-   "best_per_kg": 68.4,
-   "cheapest_bag": 19.0,
-   "first_seen": "2026-12-05",
-   "previous_per_kg": 68.4,
-   "price_changed_on": null
-  },
-  {
-   "id": "sortie:colombia-finca-las-flores",
-   "roaster_id": "sortie",
-   "roaster": "Sortie",
-   "name": "COLOMBIA FINCA LAS FLORES",
-   "origin": "Colombia",
-   "region": "",
-   "type": "Single origin",
-   "process": "",
-   "notes": "Tropical fruits • Bubblegum • Chocolate syrup",
-   "taste": "Fruity / floral",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://sortiecoffee.gr/products/colombia-las-flores-obligon",
-   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/uuid_C8FAAD5D-09C1-49EB-99F9-9AF26C69318D_code_001_library_3_type_1_mode_2_loc_true_cap_true.jpg?v=1796046980&width=480",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 19.0,
-     "in_stock": true,
-     "per_kg": 76.0
-    },
-    {
-     "size_g": 500,
-     "price": 34.2,
-     "in_stock": true,
-     "per_kg": 68.4
-    }
-   ],
-   "best_per_kg": 68.4,
-   "cheapest_bag": 19.0,
-   "first_seen": "2026-12-16",
-   "previous_per_kg": 68.4,
-   "price_changed_on": null
-  },
-  {
    "id": "dabov:by-dabov",
    "roaster_id": "dabov",
    "roaster": "Dabov (Bulgaria)",
@@ -9833,42 +9905,6 @@
    "first_seen": "2026-10-28",
    "previous_per_kg": null,
    "price_changed_on": null
-  },
-  {
-   "id": "sortie:ethiopia-koke-shalaye",
-   "roaster_id": "sortie",
-   "roaster": "Sortie",
-   "name": "ETHIOPIA KOKE SHALAYE",
-   "origin": "Ethiopia",
-   "region": "",
-   "type": "Single origin",
-   "process": "",
-   "notes": "Pineapple • Lime • Milk Chocolate • Papaya • Mango • Winey Notes",
-   "taste": "Fruity / floral",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://sortiecoffee.gr/products/ethiopia-koke-shalaye",
-   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/ethiopio_koke.heic?v=1794830778&width=480",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 20.0,
-     "in_stock": true,
-     "per_kg": 80.0
-    },
-    {
-     "size_g": 500,
-     "price": 36.0,
-     "in_stock": true,
-     "per_kg": 72.0
-    }
-   ],
-   "best_per_kg": 72.0,
-   "cheapest_bag": 20.0,
-   "first_seen": "2026-11-16",
-   "previous_per_kg": 72.0,
-   "price_changed_on": "2026-11-30"
   },
   {
    "id": "darg:honduras-alex-caceres-santa-barbara",
@@ -10618,42 +10654,6 @@
    "cheapest_bag": 19.0,
    "first_seen": "2026-12-16",
    "previous_per_kg": 79.17,
-   "price_changed_on": null
-  },
-  {
-   "id": "sortie:colombia-las-quebraditas",
-   "roaster_id": "sortie",
-   "roaster": "Sortie",
-   "name": "COLOMBIA LAS QUEBRADITAS",
-   "origin": "Colombia",
-   "region": "",
-   "type": "Single origin",
-   "process": "",
-   "notes": "Vanilla dough • Coconut • Butter • Violet • Banana",
-   "taste": "Balanced",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://sortiecoffee.gr/products/colombia-las-quebraditas-sudan-rume",
-   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/colombia-sudan.jpg_colombia_finca_penas_caturra.heic?v=1796408186&width=480",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 22.0,
-     "in_stock": true,
-     "per_kg": 88.0
-    },
-    {
-     "size_g": 500,
-     "price": 39.6,
-     "in_stock": true,
-     "per_kg": 79.2
-    }
-   ],
-   "best_per_kg": 79.2,
-   "cheapest_bag": 22.0,
-   "first_seen": "2026-12-05",
-   "previous_per_kg": 79.2,
    "price_changed_on": null
   },
   {
