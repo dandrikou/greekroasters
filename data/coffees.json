@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T10:09+00:00",
+ "generated_at": "2026-12-21T11:46+00:00",
  "roasters": [
   {
    "id": "kudu",
@@ -9,7 +9,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-21",
    "error": null,
    "coffees": 28,
    "cheapest_per_kg": 31.6,
@@ -23,7 +23,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-21",
    "error": null,
    "coffees": 15,
    "cheapest_per_kg": 37.69,
@@ -37,7 +37,7 @@
    "free_shipping_eur": 50,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-21",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 38.8,
@@ -51,7 +51,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-21",
    "error": null,
    "coffees": 8,
    "cheapest_per_kg": 34.0,
@@ -65,7 +65,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-21",
    "error": null,
    "coffees": 13,
    "cheapest_per_kg": 36.1,
@@ -79,7 +79,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-21",
    "error": null,
    "coffees": 3,
    "cheapest_per_kg": 44.0,
@@ -92,9 +92,9 @@
    "website": "https://www.sambacafe.gr",
    "free_shipping_eur": 35,
    "note": null,
-   "source": "live",
+   "source": "previous",
    "last_checked": "2026-12-20",
-   "error": null,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "coffees": 21,
    "cheapest_per_kg": 34.8,
    "median_per_kg": 68.0
@@ -107,7 +107,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-21",
    "error": null,
    "coffees": 18,
    "cheapest_per_kg": 40.0,
@@ -120,9 +120,9 @@
    "website": "https://www.krosscoffeeroasters.com",
    "free_shipping_eur": 30,
    "note": null,
-   "source": "live",
+   "source": "previous",
    "last_checked": "2026-12-20",
-   "error": null,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "coffees": 28,
    "cheapest_per_kg": 38.0,
    "median_per_kg": 150.0
@@ -134,9 +134,9 @@
    "website": "https://blackbartcoffee.com",
    "free_shipping_eur": 65,
    "note": null,
-   "source": "live",
+   "source": "previous",
    "last_checked": "2026-12-20",
-   "error": null,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "coffees": 10,
    "cheapest_per_kg": 32.0,
    "median_per_kg": 33.0
@@ -148,9 +148,9 @@
    "website": "https://area51coffeeroasters.com",
    "free_shipping_eur": 40,
    "note": null,
-   "source": "live",
+   "source": "previous",
    "last_checked": "2026-12-20",
-   "error": null,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "coffees": 9,
    "cheapest_per_kg": 44.84,
    "median_per_kg": 50.36
@@ -162,9 +162,9 @@
    "website": "https://www.taresso.com",
    "free_shipping_eur": 20,
    "note": null,
-   "source": "live",
+   "source": "previous",
    "last_checked": "2026-12-20",
-   "error": null,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "coffees": 19,
    "cheapest_per_kg": 38.42,
    "median_per_kg": 77.47
@@ -177,7 +177,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-21",
    "error": null,
    "coffees": 16,
    "cheapest_per_kg": 33.2,
@@ -205,9 +205,9 @@
    "free_shipping_eur": 35,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-21",
    "error": null,
-   "coffees": 15,
+   "coffees": 16,
    "cheapest_per_kg": 52.0,
    "median_per_kg": 70.0
   },
@@ -218,9 +218,9 @@
    "website": "https://cafeistas.com",
    "free_shipping_eur": null,
    "note": null,
-   "source": "live",
+   "source": "previous",
    "last_checked": "2026-12-20",
-   "error": null,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "coffees": 18,
    "cheapest_per_kg": 36.0,
    "median_per_kg": 50.0
@@ -232,9 +232,9 @@
    "website": "https://spiri.gr",
    "free_shipping_eur": null,
    "note": "Shop API returns errors, so product pages are read instead.",
-   "source": "live",
+   "source": "previous",
    "last_checked": "2026-12-20",
-   "error": null,
+   "error": "no products found",
    "coffees": 14,
    "cheapest_per_kg": 28.0,
    "median_per_kg": 50.0
@@ -246,9 +246,9 @@
    "website": "https://www.monogramroasters.gr",
    "free_shipping_eur": null,
    "note": null,
-   "source": "live",
+   "source": "previous",
    "last_checked": "2026-12-20",
-   "error": null,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "coffees": 14,
    "cheapest_per_kg": 35.0,
    "median_per_kg": 64.0
@@ -260,9 +260,9 @@
    "website": "https://delmocca.gr",
    "free_shipping_eur": null,
    "note": null,
-   "source": "live",
+   "source": "previous",
    "last_checked": "2026-12-20",
-   "error": null,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "coffees": 14,
    "cheapest_per_kg": 33.92,
    "median_per_kg": 40.68
@@ -289,7 +289,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-21",
    "error": null,
    "coffees": 9,
    "cheapest_per_kg": 36.0,
@@ -303,7 +303,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-21",
    "error": null,
    "coffees": 15,
    "cheapest_per_kg": 40.0,
@@ -317,7 +317,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-21",
    "error": null,
    "coffees": 12,
    "cheapest_per_kg": 47.5,
@@ -331,11 +331,11 @@
    "free_shipping_eur": null,
    "note": "Café shop reselling international roasters (SEY, DAK, Coffee Collective and others).",
    "source": "live",
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-21",
    "error": null,
-   "coffees": 19,
+   "coffees": 15,
    "cheapest_per_kg": 50.0,
-   "median_per_kg": 83.33
+   "median_per_kg": 80.0
   },
   {
    "id": "kolektiva",
@@ -344,9 +344,9 @@
    "website": "https://roasters-kolektiva.com",
    "free_shipping_eur": 50,
    "note": null,
-   "source": "live",
+   "source": "previous",
    "last_checked": "2026-12-20",
-   "error": null,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "coffees": 24,
    "cheapest_per_kg": 34.15,
    "median_per_kg": 61.6
@@ -358,9 +358,9 @@
    "website": "https://handpickerscoffee.gr",
    "free_shipping_eur": 40,
    "note": null,
-   "source": "live",
+   "source": "previous",
    "last_checked": "2026-12-20",
-   "error": null,
+   "error": "no products found",
    "coffees": 33,
    "cheapest_per_kg": 37.24,
    "median_per_kg": 61.92
@@ -372,9 +372,9 @@
    "website": "https://mokka.coffee",
    "free_shipping_eur": null,
    "note": null,
-   "source": "live",
+   "source": "previous",
    "last_checked": "2026-12-20",
-   "error": null,
+   "error": "no products found",
    "coffees": 16,
    "cheapest_per_kg": 32.52,
    "median_per_kg": 50.0
@@ -401,7 +401,7 @@
    "free_shipping_eur": null,
    "note": "Drupal shop. Prices are the smallest (250 g) bag.",
    "source": "live",
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-21",
    "error": null,
    "coffees": 12,
    "cheapest_per_kg": 25.0,
@@ -443,7 +443,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-21",
    "error": null,
    "coffees": 6,
    "cheapest_per_kg": 38.8,
@@ -2101,7 +2101,7 @@
    "best_per_kg": 36.1,
    "cheapest_bag": 10.03,
    "first_seen": "2026-11-01",
-   "previous_per_kg": 42.48,
+   "previous_per_kg": 36.1,
    "price_changed_on": "2026-12-20"
   },
   {
@@ -2466,7 +2466,7 @@
    "best_per_kg": 38.24,
    "cheapest_bag": 10.62,
    "first_seen": "2026-11-01",
-   "previous_per_kg": 45.0,
+   "previous_per_kg": 38.24,
    "price_changed_on": "2026-12-20"
   },
   {
@@ -2916,7 +2916,7 @@
    "best_per_kg": 39.78,
    "cheapest_bag": 11.05,
    "first_seen": "2026-11-01",
-   "previous_per_kg": 46.8,
+   "previous_per_kg": 39.78,
    "price_changed_on": "2026-12-20"
   },
   {
@@ -3522,7 +3522,7 @@
    "best_per_kg": 41.3,
    "cheapest_bag": 11.47,
    "first_seen": "2026-11-01",
-   "previous_per_kg": 48.6,
+   "previous_per_kg": 41.3,
    "price_changed_on": "2026-12-20"
   },
   {
@@ -3558,7 +3558,7 @@
    "best_per_kg": 41.4,
    "cheapest_bag": 10.88,
    "first_seen": "2026-11-01",
-   "previous_per_kg": 46.08,
+   "previous_per_kg": 41.4,
    "price_changed_on": "2026-12-20"
   },
   {
@@ -3816,7 +3816,7 @@
    "best_per_kg": 42.8,
    "cheapest_bag": 11.9,
    "first_seen": "2026-11-01",
-   "previous_per_kg": 50.4,
+   "previous_per_kg": 42.8,
    "price_changed_on": "2026-12-20"
   },
   {
@@ -4745,7 +4745,7 @@
    "best_per_kg": 46.08,
    "cheapest_bag": 12.8,
    "first_seen": "2026-11-01",
-   "previous_per_kg": 54.0,
+   "previous_per_kg": 46.08,
    "price_changed_on": "2026-12-20"
   },
   {
@@ -5872,7 +5872,7 @@
    "best_per_kg": 51.84,
    "cheapest_bag": 14.4,
    "first_seen": "2026-12-01",
-   "previous_per_kg": 61.2,
+   "previous_per_kg": 51.84,
    "price_changed_on": "2026-12-20"
   },
   {
@@ -6350,6 +6350,36 @@
    "price_changed_on": null
   },
   {
+   "id": "conte:choco-pop",
+   "roaster_id": "conte",
+   "roaster": "Conte",
+   "name": "CHOCO POP",
+   "origin": "Nicaragua",
+   "region": "",
+   "type": "Single origin",
+   "process": "Natural",
+   "notes": "Dark chocolate, creamy vanilla shake, strawberry, raspberry",
+   "taste": "Balanced",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://www.contecoffeeroasters.com/en/coffeeshop/origins-en/choco-pop-2/",
+   "image": "https://www.contecoffeeroasters.com/wp-content/uploads/2026/09/choco-pop-front-view-04-600x600.jpg",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 13.5,
+     "in_stock": true,
+     "per_kg": 54.0
+    }
+   ],
+   "best_per_kg": 54.0,
+   "cheapest_bag": 13.5,
+   "first_seen": "2026-12-21",
+   "previous_per_kg": null,
+   "price_changed_on": null
+  },
+  {
    "id": "cafeistas:sidama-bombe-ethiopia",
    "roaster_id": "cafeistas",
    "roaster": "Cafeistas",
@@ -6442,7 +6472,7 @@
    "best_per_kg": 54.72,
    "cheapest_bag": 15.2,
    "first_seen": "2026-12-05",
-   "previous_per_kg": 68.4,
+   "previous_per_kg": 54.72,
    "price_changed_on": "2026-12-20"
   },
   {
@@ -6478,7 +6508,7 @@
    "best_per_kg": 54.72,
    "cheapest_bag": 15.2,
    "first_seen": "2026-12-16",
-   "previous_per_kg": 68.4,
+   "previous_per_kg": 54.72,
    "price_changed_on": "2026-12-20"
   },
   {
@@ -7054,7 +7084,7 @@
    "best_per_kg": 57.6,
    "cheapest_bag": 16.0,
    "first_seen": "2026-11-16",
-   "previous_per_kg": 72.0,
+   "previous_per_kg": 57.6,
    "price_changed_on": "2026-12-20"
   },
   {
@@ -8224,7 +8254,7 @@
    "best_per_kg": 63.36,
    "cheapest_bag": 17.6,
    "first_seen": "2026-12-05",
-   "previous_per_kg": 79.2,
+   "previous_per_kg": 63.36,
    "price_changed_on": "2026-12-20"
   },
   {
@@ -10627,36 +10657,6 @@
    "price_changed_on": null
   },
   {
-   "id": "foyer:chiroso-colombia-amoc",
-   "roaster_id": "foyer",
-   "roaster": "Foyer Espresso Bar",
-   "name": "Chiroso Colombia - AMOC",
-   "origin": "Colombia",
-   "region": "",
-   "type": "Single origin",
-   "process": "Anaerobic",
-   "notes": "",
-   "taste": "Not stated",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://www.foyerespressobar.com/shop/p/chiroso-colombia-amoc",
-   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/02e2beb9-8a5f-498d-a15c-3eb285eaa5d5/057.png.webp",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 240,
-     "price": 19.0,
-     "in_stock": true,
-     "per_kg": 79.17
-    }
-   ],
-   "best_per_kg": 79.17,
-   "cheapest_bag": 19.0,
-   "first_seen": "2026-12-16",
-   "previous_per_kg": 79.17,
-   "price_changed_on": null
-  },
-  {
    "id": "underdog:indonesia-sarapan",
    "roaster_id": "underdog",
    "roaster": "The Underdog",
@@ -11149,36 +11149,6 @@
    "price_changed_on": null
   },
   {
-   "id": "foyer:pink-bourbon-colombia-amoc",
-   "roaster_id": "foyer",
-   "roaster": "Foyer Espresso Bar",
-   "name": "Pink Bourbon Colombia - AMOC",
-   "origin": "Colombia",
-   "region": "",
-   "type": "Single origin",
-   "process": "Anaerobic",
-   "notes": "",
-   "taste": "Not stated",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://www.foyerespressobar.com/shop/p/pink-bourbon-colombia-amoc",
-   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/5bf343b7-16d0-4bcd-aac2-f9d02cccfcbc/058.png.webp",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 240,
-     "price": 20.0,
-     "in_stock": true,
-     "per_kg": 83.33
-    }
-   ],
-   "best_per_kg": 83.33,
-   "cheapest_bag": 20.0,
-   "first_seen": "2026-12-16",
-   "previous_per_kg": 83.33,
-   "price_changed_on": null
-  },
-  {
    "id": "roosters:no-68-buenavista",
    "roaster_id": "roosters",
    "roaster": "The Roosters",
@@ -11577,12 +11547,12 @@
    "roast_basis": "",
    "url": "https://www.foyerespressobar.com/shop/p/gicherori-aa-kenya-tanat",
    "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/c4ad2b4c-2d30-48f2-895f-7463818a6f68/PAQUETWEB-GicheroriAAWashed.webp",
-   "in_stock": true,
+   "in_stock": false,
    "options": [
     {
      "size_g": 200,
      "price": 17.8,
-     "in_stock": true,
+     "in_stock": false,
      "per_kg": 89.0
     }
    ],
@@ -13129,36 +13099,6 @@
    "price_changed_on": null
   },
   {
-   "id": "foyer:macaron-colombia-dak",
-   "roaster_id": "foyer",
-   "roaster": "Foyer Espresso Bar",
-   "name": "Macaron Colombia - DAK",
-   "origin": "Colombia",
-   "region": "",
-   "type": "Single origin",
-   "process": "Anaerobic",
-   "notes": "Buttercream, Raspberry, Strawberry Jam",
-   "taste": "Balanced",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://www.foyerespressobar.com/shop/p/macaron-colombia-dak",
-   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/9c2a8139-c106-44e6-82fe-c597521c72b2/Macaron_Render_Front_89x89-2048x1434.png",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 200,
-     "price": 28.0,
-     "in_stock": true,
-     "per_kg": 140.0
-    }
-   ],
-   "best_per_kg": 140.0,
-   "cheapest_bag": 28.0,
-   "first_seen": "2026-12-05",
-   "previous_per_kg": 140.0,
-   "price_changed_on": null
-  },
-  {
    "id": "conte:sl28-02",
    "roaster_id": "conte",
    "roaster": "Conte",
@@ -13923,36 +13863,6 @@
    "best_per_kg": 200.0,
    "cheapest_bag": 20.0,
    "first_seen": "2026-11-01",
-   "previous_per_kg": 200.0,
-   "price_changed_on": null
-  },
-  {
-   "id": "foyer:typica-mejorado-colombia-amoc",
-   "roaster_id": "foyer",
-   "roaster": "Foyer Espresso Bar",
-   "name": "Typica Mejorado Colombia - AMOC",
-   "origin": "Colombia",
-   "region": "",
-   "type": "Single origin",
-   "process": "Anaerobic",
-   "notes": "",
-   "taste": "Not stated",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://www.foyerespressobar.com/shop/p/typica-mejorado-colombia-amoc",
-   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/b60aa97a-f5f6-426e-a007-15a903c82df6/template-typica-mejorado-edison.png.webp",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 100,
-     "price": 20.0,
-     "in_stock": true,
-     "per_kg": 200.0
-    }
-   ],
-   "best_per_kg": 200.0,
-   "cheapest_bag": 20.0,
-   "first_seen": "2026-12-16",
    "previous_per_kg": 200.0,
    "price_changed_on": null
   },
