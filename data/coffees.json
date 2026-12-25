@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T11:30+00:00",
+ "generated_at": "2026-12-25T11:35+00:00",
  "roasters": [
   {
    "id": "kudu",
@@ -9,7 +9,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "error": null,
    "coffees": 28,
    "cheapest_per_kg": 31.6,
@@ -23,7 +23,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "error": null,
    "coffees": 15,
    "cheapest_per_kg": 37.69,
@@ -37,7 +37,7 @@
    "free_shipping_eur": 50,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 38.8,
@@ -51,7 +51,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "error": null,
    "coffees": 8,
    "cheapest_per_kg": 34.0,
@@ -65,7 +65,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "error": null,
    "coffees": 13,
    "cheapest_per_kg": 36.1,
@@ -79,7 +79,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "error": null,
    "coffees": 3,
    "cheapest_per_kg": 44.0,
@@ -93,7 +93,7 @@
    "free_shipping_eur": 35,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "error": null,
    "coffees": 22,
    "cheapest_per_kg": 34.8,
@@ -107,7 +107,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "error": null,
    "coffees": 18,
    "cheapest_per_kg": 40.0,
@@ -121,7 +121,7 @@
    "free_shipping_eur": 30,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "error": null,
    "coffees": 26,
    "cheapest_per_kg": 38.0,
@@ -135,7 +135,7 @@
    "free_shipping_eur": 65,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "error": null,
    "coffees": 10,
    "cheapest_per_kg": 32.0,
@@ -149,7 +149,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "error": null,
    "coffees": 8,
    "cheapest_per_kg": 44.84,
@@ -163,7 +163,7 @@
    "free_shipping_eur": 20,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "error": null,
    "coffees": 19,
    "cheapest_per_kg": 38.42,
@@ -177,7 +177,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "error": null,
    "coffees": 16,
    "cheapest_per_kg": 33.2,
@@ -205,7 +205,7 @@
    "free_shipping_eur": 35,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 52.0,
@@ -219,7 +219,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "error": null,
    "coffees": 18,
    "cheapest_per_kg": 36.0,
@@ -233,7 +233,7 @@
    "free_shipping_eur": null,
    "note": "Shop API returns errors, so product pages are read instead.",
    "source": "live",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 28.0,
@@ -247,7 +247,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 35.0,
@@ -261,7 +261,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 33.92,
@@ -289,7 +289,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "error": null,
    "coffees": 9,
    "cheapest_per_kg": 36.0,
@@ -303,7 +303,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "error": null,
    "coffees": 15,
    "cheapest_per_kg": 40.0,
@@ -317,7 +317,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "error": null,
    "coffees": 12,
    "cheapest_per_kg": 47.5,
@@ -331,7 +331,7 @@
    "free_shipping_eur": null,
    "note": "Café shop reselling international roasters (SEY, DAK, Coffee Collective and others).",
    "source": "live",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "error": null,
    "coffees": 18,
    "cheapest_per_kg": 50.0,
@@ -345,7 +345,7 @@
    "free_shipping_eur": 50,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "error": null,
    "coffees": 23,
    "cheapest_per_kg": 34.15,
@@ -359,7 +359,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "error": null,
    "coffees": 32,
    "cheapest_per_kg": 37.24,
@@ -373,7 +373,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "error": null,
    "coffees": 16,
    "cheapest_per_kg": 32.52,
@@ -401,7 +401,7 @@
    "free_shipping_eur": null,
    "note": "Drupal shop. Prices are the smallest (250 g) bag.",
    "source": "live",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "error": null,
    "coffees": 12,
    "cheapest_per_kg": 25.0,
@@ -443,7 +443,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "error": null,
    "coffees": 6,
    "cheapest_per_kg": 38.8,
@@ -675,7 +675,7 @@
    "roast": "Not stated",
    "roast_basis": "",
    "url": "https://spiri.gr/shop/kafes-ellinikos-espresso-filtrou/blends/outlaw/",
-   "image": "https://spiri.gr/wp-content/uploads/2024/02/spiri-coffee-roasters.webp",
+   "image": "https://spiri.gr/wp-content/uploads/2026/12/spiri-outlaw-blend.webp",
    "in_stock": true,
    "options": [
     {
@@ -753,7 +753,7 @@
    "roast": "Not stated",
    "roast_basis": "",
    "url": "https://spiri.gr/shop/kafes-ellinikos-espresso-filtrou/blends/brazil/",
-   "image": "https://spiri.gr/wp-content/uploads/2024/02/BRAZIL.webp",
+   "image": "https://spiri.gr/wp-content/uploads/2026/12/spiri-brazil-mantiqueira-de-minas.webp",
    "in_stock": true,
    "options": [
     {
@@ -873,7 +873,7 @@
    "roast": "Not stated",
    "roast_basis": "",
    "url": "https://spiri.gr/shop/kafes-ellinikos-espresso-filtrou/blends/horizon/",
-   "image": "https://spiri.gr/wp-content/uploads/2024/02/HOUSE-BLEND-ARABICA.png",
+   "image": "https://spiri.gr/wp-content/uploads/2026/12/spiri-horizon-blend.webp",
    "in_stock": true,
    "options": [
     {
@@ -1022,7 +1022,7 @@
    "roast": "Not stated",
    "roast_basis": "",
    "url": "https://spiri.gr/shop/kafes-ellinikos-espresso-filtrou/blends/house/",
-   "image": "https://spiri.gr/wp-content/uploads/2024/02/HOUSE-BLEND-A.png",
+   "image": "https://spiri.gr/wp-content/uploads/2026/12/spiri-house-blend.webp",
    "in_stock": true,
    "options": [
     {
@@ -1364,7 +1364,7 @@
    "roast": "Not stated",
    "roast_basis": "",
    "url": "https://spiri.gr/shop/kafes-ellinikos-espresso-filtrou/monopoikiliaka/colombia-supremo/",
-   "image": "https://spiri.gr/wp-content/uploads/2024/02/colombia-sofia.webp",
+   "image": "https://spiri.gr/wp-content/uploads/2026/12/spiri-colombia-supremo.webp",
    "in_stock": true,
    "options": [
     {
@@ -1641,12 +1641,12 @@
    "roast_basis": "",
    "url": "https://motiv.coffee/products/mexico-chiapas-swiss-water-decaf",
    "image": "https://cdn.shopify.com/s/files/1/1021/9097/3305/files/mexico-decaf.jpg?v=1793199652&width=480",
-   "in_stock": true,
+   "in_stock": false,
    "options": [
     {
      "size_g": 250,
      "price": 8.5,
-     "in_stock": true,
+     "in_stock": false,
      "per_kg": 34.0
     }
    ],
@@ -1904,7 +1904,7 @@
    "roast": "Not stated",
    "roast_basis": "",
    "url": "https://spiri.gr/shop/kafes-ellinikos-espresso-filtrou/monopoikiliaka/decaf/",
-   "image": "https://spiri.gr/wp-content/uploads/2024/02/decaf-colombia.webp",
+   "image": "https://spiri.gr/wp-content/uploads/2026/12/spiri-decaf-colombia-tumbaga.webp",
    "in_stock": true,
    "options": [
     {
@@ -4122,7 +4122,7 @@
    "best_per_kg": 43.4,
    "cheapest_bag": 10.85,
    "first_seen": "2026-12-24",
-   "previous_per_kg": null,
+   "previous_per_kg": 43.4,
    "price_changed_on": null
   },
   {
@@ -5085,7 +5085,7 @@
    "roast": "Not stated",
    "roast_basis": "",
    "url": "https://spiri.gr/shop/kafes-ellinikos-espresso-filtrou/monopoikiliaka/brazil-mantiqueira/",
-   "image": "https://spiri.gr/wp-content/uploads/2026/11/brazil-mantiqueira-1200.webp",
+   "image": "https://spiri.gr/wp-content/uploads/2026/12/spiri-brazil-mantiqueira.webp",
    "in_stock": true,
    "options": [
     {
@@ -5421,7 +5421,7 @@
    "roast": "Not stated",
    "roast_basis": "",
    "url": "https://spiri.gr/shop/kafes-ellinikos-espresso-filtrou/monopoikiliaka/colombia-huila/",
-   "image": "https://spiri.gr/wp-content/uploads/2026/01/colombia-huila-1.webp",
+   "image": "https://spiri.gr/wp-content/uploads/2026/12/spiri-colombia-huila.webp",
    "in_stock": true,
    "options": [
     {
@@ -5451,7 +5451,7 @@
    "roast": "Not stated",
    "roast_basis": "",
    "url": "https://spiri.gr/shop/kafes-ellinikos-espresso-filtrou/monopoikiliaka/ethiopia-gagari/",
-   "image": "https://spiri.gr/wp-content/uploads/2025/10/coffe-ethiopia-gargari.webp",
+   "image": "https://spiri.gr/wp-content/uploads/2026/12/spiri-ethiopia-gediyo.webp",
    "in_stock": true,
    "options": [
     {
@@ -5744,6 +5744,36 @@
    "price_changed_on": null
   },
   {
+   "id": "spiri:peru",
+   "roaster_id": "spiri",
+   "roaster": "Spiri",
+   "name": "PERU",
+   "origin": "Peru",
+   "region": "",
+   "type": "Single origin",
+   "process": "Natural",
+   "notes": "",
+   "taste": "Not stated",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://spiri.gr/shop/kafes-ellinikos-espresso-filtrou/monopoikiliaka/peru/",
+   "image": "https://spiri.gr/wp-content/uploads/2026/12/spiri-peru.webp",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 12.6,
+     "in_stock": true,
+     "per_kg": 50.4
+    }
+   ],
+   "best_per_kg": 50.4,
+   "cheapest_bag": 12.6,
+   "first_seen": "2026-11-16",
+   "previous_per_kg": 56.0,
+   "price_changed_on": "2026-12-25"
+  },
+  {
    "id": "handpickers:black-condor-colombia",
    "roaster_id": "handpickers",
    "roaster": "Handpickers",
@@ -6009,7 +6039,7 @@
    "roast": "Not stated",
    "roast_basis": "",
    "url": "https://spiri.gr/shop/kafes-ellinikos-espresso-filtrou/monopoikiliaka/rwanta/",
-   "image": "https://spiri.gr/wp-content/uploads/2025/09/RWANDA.png",
+   "image": "https://spiri.gr/wp-content/uploads/2026/12/spiri-rwanda.webp",
    "in_stock": true,
    "options": [
     {
@@ -6752,36 +6782,6 @@
    "price_changed_on": null
   },
   {
-   "id": "spiri:peru",
-   "roaster_id": "spiri",
-   "roaster": "Spiri",
-   "name": "PERU",
-   "origin": "Peru",
-   "region": "",
-   "type": "Single origin",
-   "process": "Natural",
-   "notes": "",
-   "taste": "Not stated",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://spiri.gr/shop/kafes-ellinikos-espresso-filtrou/monopoikiliaka/peru/",
-   "image": "https://spiri.gr/wp-content/uploads/2026/11/peru-jaen-1800.webp",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 14.0,
-     "in_stock": true,
-     "per_kg": 56.0
-    }
-   ],
-   "best_per_kg": 56.0,
-   "cheapest_bag": 14.0,
-   "first_seen": "2026-11-16",
-   "previous_per_kg": 56.0,
-   "price_changed_on": "2026-11-17"
-  },
-  {
    "id": "valenio:guatemala-filter-espresso",
    "roaster_id": "valenio",
    "roaster": "Valenio",
@@ -7101,7 +7101,7 @@
    "roast": "Not stated",
    "roast_basis": "",
    "url": "https://spiri.gr/shop/kafes-ellinikos-espresso-filtrou/monopoikiliaka/bolivia/",
-   "image": "https://spiri.gr/wp-content/uploads/2026/08/bolivia-site.webp",
+   "image": "https://spiri.gr/wp-content/uploads/2026/12/spiri-bolivia.webp",
    "in_stock": true,
    "options": [
     {
@@ -7587,13 +7587,13 @@
    "origin": "Mexico",
    "region": "",
    "type": "Single origin",
-   "process": "Natural",
+   "process": "Anaerobic",
    "notes": "",
    "taste": "Not stated",
    "roast": "Not stated",
    "roast_basis": "",
    "url": "https://spiri.gr/shop/kafes-ellinikos-espresso-filtrou/monopoikiliaka/mexico/",
-   "image": "https://spiri.gr/wp-content/uploads/2025/09/MEXICO.png",
+   "image": "https://spiri.gr/wp-content/uploads/2026/12/spiri-mexico.webp",
    "in_stock": true,
    "options": [
     {
@@ -9225,7 +9225,7 @@
    "roast": "Not stated",
    "roast_basis": "",
    "url": "https://spiri.gr/shop/kafes-ellinikos-espresso-filtrou/monopoikiliaka/ethiopia-2/",
-   "image": "https://spiri.gr/wp-content/uploads/2025/09/ETHIOPIA.png",
+   "image": "https://spiri.gr/wp-content/uploads/2026/12/spiri-ethiopia.webp",
    "in_stock": true,
    "options": [
     {
@@ -12045,12 +12045,12 @@
    "roast_basis": "",
    "url": "https://www.foyerespressobar.com/shop/p/cream-donut-colombia-dak",
    "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/28caf594-2c6e-4d17-b18f-7a1451f4e023/Cream-Donut_Render_Front_89x89-2048x1434.png",
-   "in_stock": true,
+   "in_stock": false,
    "options": [
     {
      "size_g": 250,
      "price": 25.0,
-     "in_stock": true,
+     "in_stock": false,
      "per_kg": 100.0
     }
    ],
