@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T13:01+00:00",
+ "generated_at": "2026-12-29T12:31+00:00",
  "roasters": [
   {
    "id": "kudu",
@@ -9,7 +9,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "error": null,
    "coffees": 27,
    "cheapest_per_kg": 31.6,
@@ -23,7 +23,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "error": null,
    "coffees": 15,
    "cheapest_per_kg": 37.69,
@@ -37,7 +37,7 @@
    "free_shipping_eur": 50,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "error": null,
    "coffees": 14,
    "cheapest_per_kg": 38.8,
@@ -51,7 +51,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "error": null,
    "coffees": 8,
    "cheapest_per_kg": 34.0,
@@ -65,7 +65,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "error": null,
    "coffees": 13,
    "cheapest_per_kg": 36.1,
@@ -79,7 +79,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "error": null,
    "coffees": 3,
    "cheapest_per_kg": 44.0,
@@ -92,10 +92,10 @@
    "website": "https://www.sambacafe.gr",
    "free_shipping_eur": 35,
    "note": null,
-   "source": "previous",
-   "last_checked": "2026-12-27",
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sambacafe.gr/wp-json/wc/store/v1/products?per_page=100&page=1&category=coffee",
-   "coffees": 22,
+   "source": "live",
+   "last_checked": "2026-12-29",
+   "error": null,
+   "coffees": 23,
    "cheapest_per_kg": 34.8,
    "median_per_kg": 68.0
   },
@@ -107,7 +107,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "error": null,
    "coffees": 18,
    "cheapest_per_kg": 40.0,
@@ -120,9 +120,9 @@
    "website": "https://www.krosscoffeeroasters.com",
    "free_shipping_eur": 30,
    "note": null,
-   "source": "previous",
-   "last_checked": "2026-12-27",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "source": "live",
+   "last_checked": "2026-12-29",
+   "error": null,
    "coffees": 26,
    "cheapest_per_kg": 38.0,
    "median_per_kg": 150.0
@@ -135,7 +135,7 @@
    "free_shipping_eur": 65,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "error": null,
    "coffees": 10,
    "cheapest_per_kg": 32.0,
@@ -148,9 +148,9 @@
    "website": "https://area51coffeeroasters.com",
    "free_shipping_eur": 40,
    "note": null,
-   "source": "previous",
-   "last_checked": "2026-12-27",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "source": "live",
+   "last_checked": "2026-12-29",
+   "error": null,
    "coffees": 8,
    "cheapest_per_kg": 44.84,
    "median_per_kg": 50.36
@@ -162,9 +162,9 @@
    "website": "https://www.taresso.com",
    "free_shipping_eur": 20,
    "note": null,
-   "source": "previous",
-   "last_checked": "2026-12-27",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "source": "live",
+   "last_checked": "2026-12-29",
+   "error": null,
    "coffees": 19,
    "cheapest_per_kg": 38.42,
    "median_per_kg": 77.47
@@ -177,7 +177,7 @@
    "free_shipping_eur": 40,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "error": null,
    "coffees": 16,
    "cheapest_per_kg": 33.2,
@@ -205,9 +205,9 @@
    "free_shipping_eur": 35,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "error": null,
-   "coffees": 14,
+   "coffees": 15,
    "cheapest_per_kg": 52.0,
    "median_per_kg": 70.0
   },
@@ -218,9 +218,9 @@
    "website": "https://cafeistas.com",
    "free_shipping_eur": null,
    "note": null,
-   "source": "previous",
-   "last_checked": "2026-12-27",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "source": "live",
+   "last_checked": "2026-12-29",
+   "error": null,
    "coffees": 18,
    "cheapest_per_kg": 36.0,
    "median_per_kg": 50.0
@@ -232,9 +232,9 @@
    "website": "https://spiri.gr",
    "free_shipping_eur": null,
    "note": "Shop API returns errors, so product pages are read instead.",
-   "source": "previous",
-   "last_checked": "2026-12-27",
-   "error": "no products found",
+   "source": "live",
+   "last_checked": "2026-12-29",
+   "error": null,
    "coffees": 14,
    "cheapest_per_kg": 28.0,
    "median_per_kg": 50.0
@@ -246,9 +246,9 @@
    "website": "https://www.monogramroasters.gr",
    "free_shipping_eur": null,
    "note": null,
-   "source": "previous",
-   "last_checked": "2026-12-27",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "source": "live",
+   "last_checked": "2026-12-29",
+   "error": null,
    "coffees": 14,
    "cheapest_per_kg": 35.0,
    "median_per_kg": 64.0
@@ -260,9 +260,9 @@
    "website": "https://delmocca.gr",
    "free_shipping_eur": null,
    "note": null,
-   "source": "previous",
-   "last_checked": "2026-12-27",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "source": "live",
+   "last_checked": "2026-12-29",
+   "error": null,
    "coffees": 14,
    "cheapest_per_kg": 33.92,
    "median_per_kg": 40.68
@@ -289,7 +289,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "error": null,
    "coffees": 9,
    "cheapest_per_kg": 36.0,
@@ -303,7 +303,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "error": null,
    "coffees": 15,
    "cheapest_per_kg": 40.0,
@@ -317,7 +317,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "error": null,
    "coffees": 12,
    "cheapest_per_kg": 47.5,
@@ -331,9 +331,9 @@
    "free_shipping_eur": null,
    "note": "Café shop reselling international roasters (SEY, DAK, Coffee Collective and others).",
    "source": "live",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "error": null,
-   "coffees": 27,
+   "coffees": 25,
    "cheapest_per_kg": 50.0,
    "median_per_kg": 80.0
   },
@@ -345,7 +345,7 @@
    "free_shipping_eur": 50,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "error": null,
    "coffees": 23,
    "cheapest_per_kg": 34.15,
@@ -358,10 +358,10 @@
    "website": "https://handpickerscoffee.gr",
    "free_shipping_eur": 40,
    "note": null,
-   "source": "previous",
-   "last_checked": "2026-12-27",
-   "error": "no products found",
-   "coffees": 32,
+   "source": "live",
+   "last_checked": "2026-12-29",
+   "error": null,
+   "coffees": 31,
    "cheapest_per_kg": 37.24,
    "median_per_kg": 61.92
   },
@@ -372,12 +372,12 @@
    "website": "https://mokka.coffee",
    "free_shipping_eur": null,
    "note": null,
-   "source": "previous",
-   "last_checked": "2026-12-27",
-   "error": "no products found",
-   "coffees": 16,
+   "source": "live",
+   "last_checked": "2026-12-29",
+   "error": null,
+   "coffees": 18,
    "cheapest_per_kg": 32.52,
-   "median_per_kg": 50.0
+   "median_per_kg": 55.2
   },
   {
    "id": "dabov",
@@ -401,7 +401,7 @@
    "free_shipping_eur": null,
    "note": "Drupal shop. Prices are the smallest (250 g) bag.",
    "source": "live",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "error": null,
    "coffees": 12,
    "cheapest_per_kg": 25.0,
@@ -443,7 +443,7 @@
    "free_shipping_eur": null,
    "note": null,
    "source": "live",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "error": null,
    "coffees": 6,
    "cheapest_per_kg": 38.8,
@@ -2069,20 +2069,20 @@
    "price_changed_on": null
   },
   {
-   "id": "sortie:brazil-sul-de-minas",
+   "id": "sortie:brazil-mantiqueira",
    "roaster_id": "sortie",
    "roaster": "Sortie",
-   "name": "BRAZIL SUL DE MINAS",
+   "name": "BRAZIL MANTIQUEIRA",
    "origin": "Brazil",
    "region": "",
    "type": "Single origin",
    "process": "",
-   "notes": "Caramel • Milk chocolate • Nutty • Raisin",
+   "notes": "Hazelnut • Honey • Dried Fruits • Milk Chocolate",
    "taste": "Chocolate / nutty",
    "roast": "Not stated",
    "roast_basis": "",
-   "url": "https://sortiecoffee.gr/products/brazil-sul-de-minas",
-   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/brazil-specialty-coffee_beans-thessaloniki_jpg.jpg?v=1772642943&width=480",
+   "url": "https://sortiecoffee.gr/products/brazil-mantiqueira",
+   "image": "https://cdn.shopify.com/s/files/1/0901/0026/9386/files/brazil_Mantiqueira.heic?v=1798473666&width=480",
    "in_stock": true,
    "options": [
     {
@@ -2100,9 +2100,9 @@
    ],
    "best_per_kg": 36.1,
    "cheapest_bag": 10.03,
-   "first_seen": "2026-11-01",
-   "previous_per_kg": 36.1,
-   "price_changed_on": "2026-12-20"
+   "first_seen": "2026-12-29",
+   "previous_per_kg": null,
+   "price_changed_on": null
   },
   {
    "id": "earth:bucaramanga-colombia",
@@ -7154,6 +7154,36 @@
    "price_changed_on": null
   },
   {
+   "id": "mokka:ονδο-ρα-honduras-finca-la-piedrera-parainema-natural",
+   "roaster_id": "mokka",
+   "roaster": "Mokka",
+   "name": "Ονδούρα - Honduras - Finca La Piedrera - Parainema - Natural",
+   "origin": "Honduras",
+   "region": "",
+   "type": "Single origin",
+   "process": "Natural",
+   "notes": "",
+   "taste": "Not stated",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://mokka.coffee/en/p/%ce%bf%ce%bd%ce%b4%ce%bf%cf%8d%cf%81%ce%b1-honduras-finca-la-piedrera-parainema-natural/",
+   "image": "https://mokka.coffee/wp-content/uploads/2026/12/Honduras-Stven_Murcia-Finca_La_Piedrera-Parainema-Natural.png",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 14.6,
+     "in_stock": true,
+     "per_kg": 58.4
+    }
+   ],
+   "best_per_kg": 58.4,
+   "cheapest_bag": 14.6,
+   "first_seen": "2026-12-29",
+   "previous_per_kg": null,
+   "price_changed_on": null
+  },
+  {
    "id": "handpickers:gitesi-imbuto-314-rwanda",
    "roaster_id": "handpickers",
    "roaster": "Handpickers",
@@ -7240,6 +7270,36 @@
    "best_per_kg": 59.0,
    "cheapest_bag": 11.8,
    "first_seen": "2026-12-03",
+   "previous_per_kg": null,
+   "price_changed_on": null
+  },
+  {
+   "id": "mokka:γουατεμ-λα-guatemala-santa-felisa-red-pacamara-natural",
+   "roaster_id": "mokka",
+   "roaster": "Mokka",
+   "name": "Γουατεμάλα - Guatemala - Santa Felisa - Red Pacamara - Natural",
+   "origin": "Guatemala",
+   "region": "",
+   "type": "Single origin",
+   "process": "Natural",
+   "notes": "",
+   "taste": "Not stated",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://mokka.coffee/en/p/%ce%b3%ce%bf%cf%85%ce%b1%cf%84%ce%b5%ce%bc%ce%ac%ce%bb%ce%b1-guatemala-santa-felisa-red-pacamara-natural/",
+   "image": "https://mokka.coffee/wp-content/uploads/2021/03/Guatemala-Anabella_Meneses-Red_Pacamara-Natural.png",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": 250,
+     "price": 14.8,
+     "in_stock": true,
+     "per_kg": 59.2
+    }
+   ],
+   "best_per_kg": 59.2,
+   "cheapest_bag": 14.8,
+   "first_seen": "2026-12-29",
    "previous_per_kg": null,
    "price_changed_on": null
   },
@@ -8127,7 +8187,7 @@
     {
      "size_g": 250,
      "price": 17.6,
-     "in_stock": false,
+     "in_stock": true,
      "per_kg": 70.4
     },
     {
@@ -8758,12 +8818,12 @@
    "roast_basis": "",
    "url": "https://www.contecoffeeroasters.com/en/coffeeshop/origins-en/ruby-tropic-2/",
    "image": "https://www.contecoffeeroasters.com/wp-content/uploads/2026/11/ruby-tropic-front-view-600x600.jpg",
-   "in_stock": true,
+   "in_stock": false,
    "options": [
     {
      "size_g": 250,
      "price": 16.5,
-     "in_stock": true,
+     "in_stock": false,
      "per_kg": 66.0
     }
    ],
@@ -11437,36 +11497,6 @@
    "price_changed_on": null
   },
   {
-   "id": "handpickers:papayo-jungle-colombia",
-   "roaster_id": "handpickers",
-   "roaster": "Handpickers",
-   "name": "Papayo Jungle, Colombia",
-   "origin": "Colombia",
-   "region": "",
-   "type": "Single origin",
-   "process": "Natural",
-   "notes": "chocolate, mango, pomegranate",
-   "taste": "Fruity / floral",
-   "roast": "Not stated",
-   "roast_basis": "",
-   "url": "https://handpickerscoffee.gr/p/papayo-jungle-colombia",
-   "image": "https://handpickerscoffee.gr/wp-content/uploads/2026/07/papayo-jungle-colombia.jpg",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 21.85,
-     "in_stock": true,
-     "per_kg": 87.4
-    }
-   ],
-   "best_per_kg": 87.4,
-   "cheapest_bag": 21.85,
-   "first_seen": "2026-10-28",
-   "previous_per_kg": 87.4,
-   "price_changed_on": null
-  },
-  {
    "id": "kudu:costa-rica-cerro-buena-vista",
    "roaster_id": "kudu",
    "roaster": "Kudu",
@@ -11659,36 +11689,6 @@
    "price_changed_on": null
   },
   {
-   "id": "foyer:bekele-anaerobic-espresso-ethiopia-collective",
-   "roaster_id": "foyer",
-   "roaster": "Foyer Espresso Bar",
-   "name": "Bekele Anaerobic Espresso Ethiopia - Coffee Collective",
-   "origin": "Ethiopia",
-   "region": "",
-   "type": "Single origin",
-   "process": "Anaerobic",
-   "notes": "",
-   "taste": "Not stated",
-   "roast": "Medium",
-   "roast_basis": "Inferred: espresso roast",
-   "url": "https://www.foyerespressobar.com/shop/p/bekele-anaerobic-espresso-ethiopia-coffee-collective",
-   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/c5803f25-8274-4ab7-8df3-5d352f8c779f/4bf75681-256d-4bba-b3d3-e5841c7b7798.jpg",
-   "in_stock": true,
-   "options": [
-    {
-     "size_g": 250,
-     "price": 23.0,
-     "in_stock": true,
-     "per_kg": 92.0
-    }
-   ],
-   "best_per_kg": 92.0,
-   "cheapest_bag": 23.0,
-   "first_seen": "2026-12-26",
-   "previous_per_kg": 92.0,
-   "price_changed_on": null
-  },
-  {
    "id": "taresso:guatemala-sydra-finca-la-hermosa",
    "roaster_id": "taresso",
    "roaster": "Taresso",
@@ -11821,20 +11821,20 @@
    "price_changed_on": "2026-12-08"
   },
   {
-   "id": "foyer:el-encanto-colombia-loud-bean",
-   "roaster_id": "foyer",
-   "roaster": "Foyer Espresso Bar",
-   "name": "El Encanto Colombia - Loud Bean",
+   "id": "conte:apple-explosion",
+   "roaster_id": "conte",
+   "roaster": "Conte",
+   "name": "APPLE EXPLOSION",
    "origin": "Colombia",
    "region": "",
    "type": "Single origin",
-   "process": "Natural",
-   "notes": "",
-   "taste": "Not stated",
+   "process": "Honey",
+   "notes": "Yellow Fruit, Caramel, Milk Chocolate, Cream & Brown Sugar",
+   "taste": "Chocolate / nutty",
    "roast": "Not stated",
    "roast_basis": "",
-   "url": "https://www.foyerespressobar.com/shop/p/el-encanto-colombia-loud-bean",
-   "image": "https://images.squarespace-cdn.com/content/v1/5e8dfa499db7b95a5c76529d/b36ce143-fcbf-4bfa-b002-d6d0aef90c68/2e704eed-9122-4dfd-884b-bfabf51104a7-Photoroom.png",
+   "url": "https://www.contecoffeeroasters.com/en/coffeeshop/origins-en/apple-explosion-2/",
+   "image": "https://www.contecoffeeroasters.com/wp-content/uploads/2026/11/choco-apple-explosion-front-view-03-600x600.jpg",
    "in_stock": true,
    "options": [
     {
@@ -11846,8 +11846,8 @@
    ],
    "best_per_kg": 95.0,
    "cheapest_bag": 19.0,
-   "first_seen": "2026-12-18",
-   "previous_per_kg": 95.0,
+   "first_seen": "2026-12-29",
+   "previous_per_kg": null,
    "price_changed_on": null
   },
   {
@@ -12591,12 +12591,12 @@
    "roast_basis": "",
    "url": "https://www.contecoffeeroasters.com/en/coffeeshop/origins-en/bourbon-sidra-2/",
    "image": "https://www.contecoffeeroasters.com/wp-content/uploads/2026/09/fruity-02.jpg",
-   "in_stock": true,
+   "in_stock": false,
    "options": [
     {
      "size_g": 200,
      "price": 23.0,
-     "in_stock": true,
+     "in_stock": false,
      "per_kg": 115.0
     }
    ],
@@ -13047,18 +13047,18 @@
    "roast_basis": "",
    "url": "https://hueroastery.com/product/los-cedros-gesha/",
    "image": "https://hueroastery.com/wp-content/uploads/2026/11/Los-Cedros-Gesha-900x900.webp",
-   "in_stock": true,
+   "in_stock": false,
    "options": [
     {
      "size_g": 200,
      "price": 27.0,
-     "in_stock": true,
+     "in_stock": false,
      "per_kg": 135.0
     },
     {
      "size_g": 1000,
      "price": 135.0,
-     "in_stock": true,
+     "in_stock": false,
      "per_kg": 135.0
     }
    ],
@@ -13083,12 +13083,12 @@
    "roast_basis": "",
    "url": "https://hueroastery.com/product/penas-blancas-geisha/",
    "image": "https://hueroastery.com/wp-content/uploads/2026/06/Penas-Blancas-Geisha--900x900.webp",
-   "in_stock": true,
+   "in_stock": false,
    "options": [
     {
      "size_g": 200,
      "price": 27.0,
-     "in_stock": true,
+     "in_stock": false,
      "per_kg": 135.0
     },
     {
@@ -14619,6 +14619,36 @@
    "best_per_kg": null,
    "cheapest_bag": 12.9,
    "first_seen": "2026-11-14",
+   "previous_per_kg": null,
+   "price_changed_on": null
+  },
+  {
+   "id": "samba:califia-farms-oat-barista-blend",
+   "roaster_id": "samba",
+   "roaster": "Samba",
+   "name": "Califia Farms Oat Barista Blend",
+   "origin": "Blend",
+   "region": "",
+   "type": "Blend",
+   "process": "",
+   "notes": "",
+   "taste": "Not stated",
+   "roast": "Not stated",
+   "roast_basis": "",
+   "url": "https://www.sambacafe.gr/product/califia-farms-oat-barista-blend/",
+   "image": "https://www.sambacafe.gr/wp-content/uploads/2026/12/califia-300x300.webp",
+   "in_stock": true,
+   "options": [
+    {
+     "size_g": null,
+     "price": 4.9,
+     "in_stock": true,
+     "per_kg": null
+    }
+   ],
+   "best_per_kg": null,
+   "cheapest_bag": 4.9,
+   "first_seen": "2026-12-29",
    "previous_per_kg": null,
    "price_changed_on": null
   },
